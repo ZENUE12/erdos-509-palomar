@@ -1,0 +1,81 @@
+theorem Erdos509.erdos_509 : Erdos509.PolynomialCovering := _
+
+theorem Erdos509.polynomial_covering (p : Polynomial Complex) (hm : Polynomial.Monic p)
+  (hn : LE.le (OfNat.ofNat 1) (Polynomial.natDegree p)) (ε : Real) (hε : LT.lt (OfNat.ofNat 0) ε) :
+  Exists
+    (fun (k : Nat) =>
+    And (LE.le k (Polynomial.natDegree p))
+      (Exists
+        (fun (c : Fin k → Complex) =>
+        Exists
+          (fun (r : Fin k → Real) =>
+          And (forall (i : Fin k), LT.lt (OfNat.ofNat 0) (r i))
+            (And (LT.lt (Finset.sum Finset.univ (fun (i : Fin k) => r i)) (HMul.hMul (OfNat.ofNat 2) ε))
+              (forall (z : Complex),
+              LE.le (Norm.norm (Polynomial.eval z p)) (HPow.hPow ε (Polynomial.natDegree p)) → Exists
+                (fun (i : Fin k) => Membership.mem (Metric.closedBall (c i) (r i)) z))))))) :=
+  _
+
+theorem Erdos509.polynomial_covering_norm :
+  forall (p : Polynomial Complex),
+  Polynomial.Monic p → LE.le (OfNat.ofNat 1) (Polynomial.natDegree p) → (forall (ε : Real),
+  LT.lt (OfNat.ofNat 0) ε → Exists
+    (fun (k : Nat) =>
+    And (LE.le (OfNat.ofNat 1) k)
+      (And (LE.le k (Polynomial.natDegree p))
+        (Exists
+          (fun (c : Fin k → Complex) =>
+          Exists
+            (fun (r : Fin k → Real) =>
+            And (forall (i : Fin k), LT.lt (OfNat.ofNat 0) (r i))
+              (And (LT.lt (Finset.sum Finset.univ (fun (i : Fin k) => r i)) (HMul.hMul (OfNat.ofNat 2) ε))
+                (forall (z : Complex),
+                LE.le (Norm.norm (Polynomial.eval z p)) (HPow.hPow ε (Polynomial.natDegree p)) → Exists
+                  (fun (i : Fin k) => LE.le (Norm.norm (HSub.hSub z (c i))) (r i)))))))))) :=
+  _
+
+theorem Erdos509.polynomial_covering_literal : Erdos509.LiteralCovering := _
+
+theorem Erdos509.root_covering : Erdos509.RootCovering := _
+
+theorem Erdos509.unit_scale_sharp (C : Real) (hc : LT.lt C (OfNat.ofNat 2)) :
+  Exists
+    (fun (p : Polynomial Complex) =>
+    And (Polynomial.Monic p)
+      (And (LE.le (OfNat.ofNat 1) (Polynomial.natDegree p))
+        (forall (k : Nat) (c : Fin k → Complex) (r : Fin k → Real),
+        (forall (i : Fin k), LT.lt (OfNat.ofNat 0) (r i)) → (forall (z : Complex),
+          Membership.mem (Erdos509.closedSublevel p (OfNat.ofNat 1)) z → Exists
+            (fun (i : Fin k) => Membership.mem (Metric.closedBall (c i) (r i)) z)) →
+        LT.lt C (Finset.sum Finset.univ (fun (i : Fin k) => r i))))) :=
+  _
+
+theorem Erdos509.polynomialCovering_explicit_iff :
+  Iff Erdos509.PolynomialCovering
+    (forall (p : Polynomial Complex),
+    Polynomial.Monic p → LE.le (OfNat.ofNat 1) (Polynomial.natDegree p) → (forall (ε : Real),
+    LT.lt (OfNat.ofNat 0) ε → Exists
+      (fun (k : Nat) =>
+      And (LE.le (OfNat.ofNat 1) k)
+        (And (LE.le k (Polynomial.natDegree p))
+          (Exists
+            (fun (c : Fin k → Complex) =>
+            Exists
+              (fun (r : Fin k → Real) =>
+              And (forall (i : Fin k), LT.lt (OfNat.ofNat 0) (r i))
+                (And (LT.lt (Finset.sum Finset.univ (fun (i : Fin k) => r i)) (HMul.hMul (OfNat.ofNat 2) ε))
+                  (forall (z : Complex),
+                  LE.le (Norm.norm (Polynomial.eval z p)) (HPow.hPow ε (Polynomial.natDegree p)) → Exists
+                    (fun (i : Fin k) => LE.le (Norm.norm (HSub.hSub z (c i))) (r i))))))))))) :=
+  _
+
+theorem Erdos509.polynomialCovering_literal_iff : Iff Erdos509.PolynomialCovering Erdos509.LiteralCovering := _
+
+theorem Erdos509.polynomialCovering_root_iff : Iff Erdos509.PolynomialCovering Erdos509.RootCovering := _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

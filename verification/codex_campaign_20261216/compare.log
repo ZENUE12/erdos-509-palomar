@@ -1,0 +1,4 @@
+independent statement decoded ['Classical.choice', 'Quot.sound', 'propext']
+Matching definition trees and statement ['Erdos509.HasDiskCover', 'Erdos509.PolynomialCovering', 'Erdos509.closedSublevel', 'Erdos509.polynomialCovering_explicit_iff']
+Exact theorem type ['const', 'Erdos509.PolynomialCovering', []]
+Axioms ['Classical.choice', 'Quot.sound', 'propext'] unsafe [] export sha256 5887c6847dbd7cb06863d447d8d0da89574b45af809cbec20d26ae20e6fa0dec

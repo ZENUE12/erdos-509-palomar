@@ -1,0 +1,481 @@
+'CoveringObstacle.strict_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Obstacle.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Obstacle.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Barrier.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Barrier.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Barrier.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Barrier.solved_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.single_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.regularized_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.scaledLog_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.forcing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.height_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.recovered_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.recovered_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.averaged_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.hinge_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.convex_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.exists_regularized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.intLog_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.intLog_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.intHeight_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.averaged_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.averaged_interval_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.rightLog_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.rightLog_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.rightLog_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.intervalPotential_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.log_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.log_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.compact_weak_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.obstacle_of_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.exists_obstacle_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.RealObstacle.strict_of_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.flat_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.flat_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.exists_real_obstacle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.HingeSpline.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.convex_of_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.supported_of_gap_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.match_from_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.simultaneous_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.simultaneous_matching_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.positive_component_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.finite_component_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.merged_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.matching_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.wave_lsin_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.kernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.weighted_kernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.angular_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.weighted_angular_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.constant_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.Arc.contracted_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.closeGaps_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.compact_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.single_interval_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.matched_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.matched_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.RealObstacle.log_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.matched_log_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.continuous_mix_log_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringObstacle.Exact.matched_restriction_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.ProductBound.of_image_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.ProductBound.of_image_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.ProductBound.of_image_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniform_product_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.ProductBound.choose_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.closedSublevel_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomialCovering_explicit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.natDegree_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.monic_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.norm_eval_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.div_mem_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.of_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomialCovering_iff_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.subset_eval_image_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.card_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.component_has_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.compact_closedSublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.closedSublevel_eq_rootPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.connected_rootPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.compact_rootPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.compact_root_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.exists_norm_one_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.choose_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.lens_inter_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.compact_closedLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.preserve_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.monic_lensPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.natDegree_lensPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.eval_lensPolynomial_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.radial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.contract_closedLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.contract_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.derivative_eval_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.regular_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.choose_regular_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.cover_inside_openFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.cover_closedLens_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.of_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.of_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.merge_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.connected_in_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.HasDiskCover.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.enclosing_center_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.enclosing_center_of_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.universal_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.simultaneous_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomialCovering_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.product_root_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.productBound_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.nonempty_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.allocate_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.smaller_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.cover_from_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.cover_of_productSplit_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.cover_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.weak_cover_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+polynomialCovering_of_productSplit : ProductSplit → PolynomialCovering
+'Erdos509.polynomialCovering_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.sum_re_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.rotate_to_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.split_from_far_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.productSplit_of_normalizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomialCovering_of_normalizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.assign_closed_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.assign_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.isCompact_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.subset_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.isConnected_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.isCompact_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.continuous_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.sweep_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.slab_eq_of_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.assign_swept_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.norm_sub_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.ProductBound.of_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.normalized_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.normalizedSplit_of_fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+polynomialCovering_of_fiberSplit : FiberSplit → PolynomialCovering
+'Erdos509.polynomialCovering_of_fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenteredExclusion.vertical_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenteredExclusion.source_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenteredExclusion.whole_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CenteredExclusion.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.slope_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.action_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.convex_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.convex_zero_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.divergence_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.hinge_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.integral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.curvature_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoveringAction.Column.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.hinges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.exterior_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.box_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.contDiffAt_Dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.contDiffAt_Dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dx_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dy_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.lap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.weightQ_subharmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.radQ_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.softLog_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.softLog_lap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.softLog_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.green_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.green_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.edges_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.massFlux_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.flux_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.softLog_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Charge.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Charge.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Trial.energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Charge.mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.pairing_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Trial.interaction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.HasTrials.productBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Alignment.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.unswept_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Alignment.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Alignment.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Alignment.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Alignment.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_from_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+polynomial_from_sources : MarginSource → TrialConstruction → PolynomialCovering
+'Erdos509.continuous_height_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.continuous_intLog_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.uniformMixture_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.segmentLaw_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.flatLaw_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.flatLaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.shadow_segmentLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.segmentLaw_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.continuous_raw_segmentLaw_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.segmentLaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.raw_map_lineAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.restrict_segmentLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.restrict_flatLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.raw_segmentLaw_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.mix_flatLaw_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.lineAt_dist_add_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.height_le_log_of_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.flatLaw_ae_ne_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.raw_segmentFamily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.mix_shadow_segmentFamily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.paperSource_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.average_lt_of_prod_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.shadow_segmentFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.center_shadow_segmentFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.continuous_raw_segmentFamily_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Family.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Family.Dx_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Family.lap_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.FarField.kernel_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.FarField.kernel_integrable_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.FarField.potential_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.FarField.bounded_sublevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Strip.strip_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.potential_diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.vertical_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.zero_column_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.projected_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.exterior_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.v_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.v_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.lap_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.family_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.u_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.v_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.u_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.v_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.v_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.gap_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.lap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.lap_sqrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.green_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.green_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.lap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.lap_cosh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dxy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.mixed_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.mixed_comm_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dx_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.smoothAt_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.zero_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.determinant_of_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dxx_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dxy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dyy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.InverseAt.low_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.InverseAt.high_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Second.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Second.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Second.low_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Second.high_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.lowMap_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.highMap_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.harmonic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Joukowsky.source_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.pull_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.pull_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Joukowsky.pole_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Joukowsky.factor_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Joukowsky.exterior.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Joukowsky.exterior.profile_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.disk_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.level_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.level_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.contours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.focal_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.focal_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.green_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.green_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Uncut.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Uncut.det_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Uncut.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.splice_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.splice_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.splice_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.high_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Patch.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Patch.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.cut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.smooth_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.negDet_at_lower_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.smooth_affine_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+@glued_chart : ∀ {α : Type u_3} {β : Type u_4} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β] {μ : Measure α}
+  {ν : Measure β} {p : Sources μ ν} {F : Scalar} [IsFiniteMeasure ν] {c H : ℝ},
+  p.Model →
+    (∀ (z : Point), |z.1| ≤ 1 ∨ p.v z.1 0 ≤ z.2 → ∀ᶠ (w : Point) in 𝓝 z, ContDiffAt ℝ ∞ F w) →
+      (∀ (z : Point), |z.1| ≤ 1 ∨ p.v z.1 0 ≤ z.2 → H ≤ |z.1| ∨ H ≤ z.2 → F =ᶠ[𝓝 z] Cut.affine (μ.real univ) c) →
+        (∀ (x s : ℝ), |x| ≤ 1 → s ≤ p.v x 0 → F =ᶠ[𝓝 (x, s)] fun x => 0) →
+          (∀ (x s : ℝ), p.v x 0 < s → 0 ≤ negDet F (x, s)) →
+            (∀ z ∉ slit, 0 ≤ composed F p.vPt z * lap (composed F p.vPt) z) → Nonempty (p.Chart c)
+'LocalComparison.Sources.glued_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.green_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.low_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Cut.high_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Patch.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Patch.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Patch.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Patch.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.vertical_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.squared_inverse_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.squared_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.green_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.UncutMap.physical_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.uncut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.neglog_yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.level_yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.level_xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.kern_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.tangent_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.tangent_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.level_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Ellipse.high_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@high_exists : ∀ {m : ℝ},
+  0 < m →
+    ∀ (σ : Measure ℝ) [IsFiniteMeasure σ], (∀ᵐ (a : ℝ) ∂σ, |a| ≤ 1) → ∀ {η : ℝ}, 0 < η → η ≤ 1 → ∃ T ρ, High m σ η T ρ
+'LocalComparison.Smooth.prim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.smooth_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Dy_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.sub_eq_of_Dy_Dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.dy_dy_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.Exterior.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.Exterior.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.Exterior.J_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.smooth_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.Action.smooth_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Chart.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Chart.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.strip_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.defect_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Chart.primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.density_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.flow_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.flow_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.density_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.density_at_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.energy_on_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.source_gradient_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.source_value_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.RadialEstimate.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.sourcePotential_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.radial_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.radial_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Chart.affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.Primitives.vanishingFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Smooth.VanishingFlux.edges_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@trial_of_primitives : ∀ {α : Type u_1} {β : Type u_2} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β]
+  {μ : Measure α} {ν : Measure β} [IsFiniteMeasure μ] [IsFiniteMeasure ν] {p : Sources μ ν} {c : ℝ} {S : Set Point}
+  (a : p.Chart c),
+  p.Model →
+    p.Planar S → ∀ (b : Primitives a), Integrable b.Φ plane → ∫ (z : ℝ × ℝ), b.Φ z ∂plane ≤ 0 → Nonempty (Trial S c)
+'LocalComparison.Sources.Chart.trial_of_primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.chart_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalComparison.Sources.hasTrials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.trialConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Erdos509.erdos_509 : PolynomialCovering :=
+polynomialCovering_of_fiberSplit fiberSplit
+polynomial_covering : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k ≤ p.natDegree,
+            ∃ c r,
+              (∀ (i : Fin k), 0 < r i) ∧
+                ∑ i, r i < 2 * ε ∧
+                  ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, z ∈ Metric.closedBall (c i) (r i)
+def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : ℂ[X]),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((eval z p).re ^ 2 + (eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+Erdos509.polynomialCovering_literal_iff : PolynomialCovering ↔ LiteralCovering
+'Erdos509.polynomialCovering_literal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomialCovering_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Erdos509.closedSublevel : Polynomial ℂ → ℝ → Set ℂ :=
+fun p ε => {z | ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree}
+def Erdos509.HasDiskCover : Set ℂ → ℕ → ℝ → Prop :=
+fun K n budget =>
+  ∃ k ≤ n, ∃ c r, (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < budget ∧ ∀ z ∈ K, ∃ i, z ∈ Metric.closedBall (c i) (r i)
+def Erdos509.PolynomialCovering : Prop :=
+∀ (p : Polynomial ℂ),
+  p.Monic → 1 ≤ p.natDegree → ∀ (ε : ℝ), 0 < ε → HasDiskCover (closedSublevel p ε) p.natDegree (2 * ε)
+def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : Polynomial ℂ),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((Polynomial.eval z p).re ^ 2 + (Polynomial.eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+def Erdos509.RootCovering : Prop :=
+∀ (n : ℕ),
+  0 < n →
+    ∀ (a : Fin n → ℂ) (ε : ℝ),
+      0 < ε →
+        ∃ k,
+          0 < k ∧
+            k ≤ n ∧
+              ∃ c r,
+                (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ∏ i, ‖z - a i‖ ≤ ε ^ n → ∃ i, ‖z - c i‖ ≤ r i
+polynomial_covering_norm : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k,
+            1 ≤ k ∧
+              k ≤ p.natDegree ∧
+                ∃ c r,
+                  (∀ (i : Fin k), 0 < r i) ∧
+                    ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, ‖z - c i‖ ≤ r i
+unit_scale_sharp : ∀ C < 2,
+  ∃ p,
+    p.Monic ∧
+      1 ≤ p.natDegree ∧
+        ∀ (k : ℕ) (c : Fin k → ℂ) (r : Fin k → ℝ),
+          (∀ (i : Fin k), 0 < r i) → (∀ z ∈ closedSublevel p 1, ∃ i, z ∈ Metric.closedBall (c i) (r i)) → C < ∑ i, r i
+'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_covering_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.root_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_covering_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

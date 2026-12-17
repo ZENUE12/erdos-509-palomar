@@ -1,0 +1,6 @@
+'challenge_iff_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'challenge_to_formal_conjectures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sublevel_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'solution_is_challenge_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+EQUIVALENCE PROBE PASSED: 4 results proved with exactly [propext, Classical.choice, Quot.sound]
+exit=0

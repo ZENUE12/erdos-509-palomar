@@ -1,0 +1,236 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 509: covering polynomial sublevel sets by disks of total radius less than 2"
+  description: >-
+    A Lean 4 / Mathlib proof that for every monic complex polynomial f of
+    degree n ≥ 1 and every ε > 0, the closed sublevel set {z ∈ ℂ : |f(z)| ≤ εⁿ}
+    is covered by at most n closed Euclidean disks of strictly positive radii
+    whose radii sum to strictly less than 2ε. At ε = 1 this gives an affirmative
+    answer, with a strict bound, to Erdős Problem 509, which asks whether
+    {z : |f(z)| ≤ 1} can be covered by closed disks with radii summing to at
+    most 2. Previously known bounds include 2e (Cartan) and 2.59 (Pommerenke),
+    and the bound 2 for connected sublevel sets (Pommerenke). The development
+    also proves that the constant 2 cannot be lowered uniformly over all
+    degrees for finite covers by closed disks, and proves the Formal Conjectures statement of the problem from a
+    transcription of its definitions. The proof uses logarithmic potentials of
+    projected measures, a convex-order matching of real intervals, a smooth
+    energy comparison and a strong induction on the number of connected
+    pieces. It was produced with substantial AI assistance and has not had
+    external human specialist review. The compact-set inequality relating
+    covering cost and logarithmic capacity is not claimed.
+  authors:
+    - "Zhu Jiaqi"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Zhu Jiaqi"
+
+classification:
+  arxiv: ["math.CV"]
+  msc2020: ["30C10", "30C85", "31A15"]
+
+sources:
+  - title: >-
+      Lean proof, first presented in this repository, of the polynomial
+      disk-covering theorem answering Erdős Problem 509 with the strict
+      bound 2ε and at most deg f disks
+    type: original-proof
+    relationship: other
+    note: >-
+      No earlier complete answer to Problem 509 was found in a literature
+      search, but that search was not exhaustive, so novelty is not claimed. An
+      informal account is in docs/TECHNICAL_NOTE.tex and docs/PROOF_GUIDE.md.
+  - title: "Erdős Problem #509"
+    type: other
+    id: "https://www.erdosproblems.com/509"
+    location: "https://www.erdosproblems.com/509"
+    relationship: background
+    note: >-
+      Source of the problem statement: for monic non-constant f ∈ ℂ[z], can
+      {z : |f(z)| ≤ 1} be covered by closed discs whose radii sum to at most 2?
+      The original references of Erdős are those listed on that page.
+    author_endorsement: not-contacted
+  - title: "Formal Conjectures, FormalConjectures/ErdosProblems/509.lean"
+    type: other
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/2f040ce97763173acd1c9057de4584b724545bb9/FormalConjectures/ErdosProblems/509.lean"
+    location: "https://github.com/google-deepmind/formal-conjectures"
+    relationship: background
+    license: "Apache-2.0"
+    note: >-
+      The community Lean statement of the problem. Erdos509Proof/FormalConjecturesBridge.lean
+      transcribes its structure BoundedDiscCover and its statement erdos_509
+      (revision 77fb06af3eb469516ed713f80bc559ffa86dbd49, mathematically unchanged
+      at 2f040ce9) and proves them; this is a transcription in this repository's
+      toolchain, not a build inside the upstream repository.
+  - title: >-
+      Sur les systèmes de fonctions holomorphes à variétés linéaires lacunaires
+      et leurs applications
+    authors:
+      - "Henri Cartan"
+    type: paper
+    location: "http://www.numdam.org/article/ASENS_1928_3_45__255_0.pdf"
+    relationship: background
+    note: "Source of the earlier bound 2e (Cartan's lemma)."
+  - title: "Metric properties of polynomials"
+    authors: ["P. Erdős", "F. Herzog", "G. Piranian"]
+    type: paper
+    location: "J. Analyse Math. 6 (1958), 125–148"
+    relationship: background
+    note: "Early source of the covering questions for polynomial lemniscates."
+  - title: "Some unsolved problems"
+    authors: ["P. Erdős"]
+    type: paper
+    location: "Magyar Tud. Akad. Mat. Kutató Int. Közl. 6 (1961), 221–254"
+    relationship: background
+    note: "Erdős's question whether 2e can be replaced by 2."
+  - title: "Extremal problems on polynomials"
+    authors: ["P. Erdős"]
+    type: paper
+    location: "Approximation Theory II, Academic Press, 1976, 347–355"
+    relationship: background
+    note: "Restates the question."
+  - title: "On some problems by Erdős, Herzog and Piranian"
+    authors: ["Ch. Pommerenke"]
+    type: paper
+    location: "Michigan Math. J. 6 (1959), 221–225"
+    relationship: background
+    note: "The bound 2 when the sublevel set is connected."
+  - title: "Einige Sätze über die Kapazität ebener Mengen"
+    authors: ["Ch. Pommerenke"]
+    type: paper
+    location: "Math. Ann. 141 (1960), 143–152"
+    relationship: background
+    note: "The general bound 2.59."
+  - title: "Research Problems in Function Theory (Problem 4.7)"
+    authors: ["W. K. Hayman", "E. F. Lingham"]
+    type: book
+    id: "arXiv:1809.07200"
+    relationship: background
+    note: "Lists the problem."
+  - title: "Erdos-509 (public repository)"
+    authors: ["K. Cooke"]
+    type: other
+    location: "https://github.com/kmcooke22/Erdos-509"
+    relationship: background
+    note: "Recent public, unrefereed work reporting bounds down to 2.172 (accessed 16 December 2026); not used in this proof."
+
+related_formalizations:
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000005"
+    relationship: independent
+    note: >-
+      Palomar entry linked by Formal Conjectures (commit 2f040ce9) as a formal
+      proof of the Cartan variant erdos_509.variants.Cartan_bound (bound 2e).
+      This repository proves a transcription of that variant independently, as
+      a corollary of the main theorem.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/2f040ce97763173acd1c9057de4584b724545bb9/FormalConjectures/ErdosProblems/509.lean"
+    relationship: other
+    note: >-
+      Statement-only formalization (with sorry) of the problem and its Cartan and
+      Pommerenke variants. This repository proves a transcription of those
+      statements.
+
+status:
+  scope: >-
+    Formalized and proved: for monic f ∈ ℂ[X] with natDegree f ≥ 1 and ε > 0,
+    there are k ≤ natDegree f closed balls in ℂ with positive radii, total radius
+    < 2ε, covering {z | ‖f.eval z‖ ≤ ε ^ natDegree f}
+    (ErdosProblem509.erdos_509, checked by Comparator). Also proved in the
+    development: uniform sharpness of the constant 2 (Erdos509.unit_scale_sharp),
+    equivalent coordinate and root-list formulations, and the transcribed
+    Formal Conjectures statement with its three variants. Not formalized and not
+    claimed: the inequality H(K) ≤ 2·cap(K) for general compact K, and the
+    degree-dependent bound 2^(1−1/n). All proved declarations use only propext,
+    Classical.choice and Quot.sound.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models:
+        - "OpenAI Codex (agentic coding model; exact version not recorded)"
+        - "ChatGPT (OpenAI; exact version not recorded)"
+        - "Anthropic Claude Opus models via Claude Code (Claude Opus 5.5 for the Palomar conversion)"
+      framework: "OpenAI Codex agent; Anthropic Claude Code"
+      tool_setup: >-
+        Codex agents (one lead and three helpers) wrote the informal argument
+        and all 147 Lean modules, including new proof steps, and ran the builds.
+        ChatGPT audited the informal argument. Claude Code reviewed the
+        informal argument, independently rebuilt the proof, wrote the Formal
+        Conjectures bridge and the documentation, and carried out this
+        conversion to Lean's module system and the Palomar layout. Aider
+        (v0.86.2, with the OpenAI model openai/gpt-6.2-sol) was tried briefly on
+        2026-12-17: of two API connectivity tests one failed and one succeeded,
+        and in two short working sessions it proposed a conversion script that
+        was created empty and never used. Aider made no contribution to the
+        mathematics, the Lean proof, the scripts or the documentation; its only
+        change in this repository is the .aider* line in .gitignore.
+      cost:
+        wall_time: "About 1.5 hours of wall-clock agent time for the Lean formalisation (one lead and three helper agents, per the session records), plus several sessions of review and packaging"
+        spend_usd: "not tracked"
+        hardware: "local machine (WSL2, 8 logical CPUs, 7.7 GiB RAM) and model APIs"
+      prompting_notes: >-
+        The human author set the target statement, verification standards and
+        release decisions, and directed the AI systems. The AI systems are not
+        authors.
+  spend_usd: "not tracked"
+  notes: >-
+    AI-assisted mathematical discovery, formalization and proof engineering,
+    directed by the human author, who personally ran a fresh clean build of the
+    original proof (6475 jobs, exit 0, only the standard axioms). The original
+    development was also replayed by leanchecker-paranoid, lean4lean and NanoDa.
+    The Palomar version ports the same 147 modules to Lean's module system.
+    Besides the new module headers and imports (including 8 documented extra
+    imports), every module body is byte-identical to the original except for
+    two documented equivalent proof repairs in MatchPrimitiveTail.lean, which
+    supply explicit arguments to deriv_const and leave every statement
+    unchanged (provenance/BODY_REPAIRS.json). scripts/check_port_fidelity.py
+    re-checks this against the original sources.
+
+fidelity:
+  divergences: >-
+    None known that weaken the problem. The Challenge is stronger than the
+    question as posed: it holds for every ε > 0 at level εⁿ, uses at most
+    deg f disks, and has a strict bound < 2ε. It uses a finite family indexed by
+    Fin k rather than an arbitrary index type with a summable radius sequence.
+    The Formal Conjectures form, with arbitrary index type and tsum ≤ 2, is
+    derived in Erdos509Proof/FormalConjecturesBridge.lean.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "ChatGPT (OpenAI): audit of the informal argument"
+    - "Anthropic Claude: independent review of the informal argument, rebuild of the original proof, and four reviewer passes on this snapshot"
+  notes: >-
+    Machine-checked by the Lean kernel and by Comparator's independent kernels.
+    The statement was audited by AI systems against erdosproblems.com/509 and
+    the Formal Conjectures statement. No external human specialist peer review
+    has been completed. Palomar registration is not peer review.
+
+alignment:
+  namespace: "ErdosProblem509"
+  statements:
+    - source: "Erdős Problem #509 (erdosproblems.com/509)"
+      lean: "ErdosProblem509.erdos_509"
+      module: "Challenge / Solution"
+      status: "proved"
+      note: >-
+        Strict, scale-free strengthening of the question; at ε = 1 it gives a
+        cover by at most deg f closed disks with radius sum < 2.
+    - source: "Formal Conjectures erdos_509 and variants"
+      lean: "Erdos509.Official.erdos_509"
+      module: "Erdos509Proof.FormalConjecturesBridge"
+      status: "proved (transcribed statement; not compared by Comparator)"
+      note: "Transcription of the upstream definitions, proved from the main theorem at ε = 1."
+    - source: "Uniform sharpness of the constant 2"
+      lean: "Erdos509.unit_scale_sharp"
+      module: "Erdos509Proof.Sharp"
+      status: "proved (not compared by Comparator)"
+      note: "For every C < 2 some monic polynomial's unit sublevel set needs total radius > C in every finite cover by closed disks of positive radii."
+
+acknowledgements: >-
+  Mathlib and the Lean FRO toolchain; Formal Conjectures (Apache-2.0) for the
+  community statement of the problem; erdosproblems.com, maintained by Thomas
+  Bloom.

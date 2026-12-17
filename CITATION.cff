@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "A formal Lean proof of Erdős Problem 509 for monic polynomial sublevel sets"
+type: software
+version: "1.1.0"
+authors:
+  - family-names: "Zhu"
+    given-names: "Jiaqi"
+license: Apache-2.0
+# Optional additions after publication: orcid, affiliation, doi (Zenodo), date-released.
+keywords:
+  - Erdős problems
+  - polynomial lemniscates
+  - disk covering
+  - Lean 4
+  - Mathlib
+  - formal verification
+abstract: >-
+  A complete Lean 4 / Mathlib proof that for every monic complex polynomial p
+  of degree n ≥ 1 and every ε > 0 the set {z : |p(z)| ≤ εⁿ} is covered by at
+  most n closed disks of positive radii whose radii sum to strictly less than
+  2ε, and that the constant 2 is uniformly sharp for finite covers. At ε = 1 this answers
+  Erdős Problem 509. The proof uses only Lean's standard axioms. Produced with
+  substantial AI assistance; see AI_DISCLOSURE.md.

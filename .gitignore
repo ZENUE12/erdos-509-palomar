@@ -1,0 +1,21 @@
+# Lake / Lean build output and fetched dependencies
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+*.trace
+*.c
+# local logs from reproduction runs
+/build.log
+/erdos509.log
+/official509.log
+/out/
+# editor / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+.aider*
+/.cache/
+/docbuild/.lake/

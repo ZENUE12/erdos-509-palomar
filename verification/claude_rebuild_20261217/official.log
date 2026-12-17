@@ -1,0 +1,5 @@
+'Erdos509.Official.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Official.erdos_509_Cartan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Official.erdos_509_Pommerenke_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.Official.erdos_509_Pommerenke_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+erdos_509 : ∀ (f : ℂ[X]), f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)

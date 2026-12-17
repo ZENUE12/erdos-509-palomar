@@ -1,0 +1,33 @@
+Wed Dec 16 17:18:48 UTC 2026
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+<ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1
+f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7  inputs/lean-toolchain
+67a445a079e3d68b769b0096b9185c2d11dac813c6aaacd1db9d2205a8cab98e  inputs/lake-manifest.json
+mathlib 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 31ce06eaadf4a200c0e1407c5f10953cf606b8f8 True
+plausible 0d8633efc105d6b15b59a8103614ae0291ee8827 0d8633efc105d6b15b59a8103614ae0291ee8827 True
+LeanSearchClient 146200e1ecbf7397e361475b5c0905adc5fe0670 146200e1ecbf7397e361475b5c0905adc5fe0670 True
+importGraph cf947504529b8e2ee114e852133d13e4ac923e9b cf947504529b8e2ee114e852133d13e4ac923e9b True
+proofwidgets 197b8bdfd8bbfea6dff6ac04170a710b231c3aaa 197b8bdfd8bbfea6dff6ac04170a710b231c3aaa True
+aesop 637fdbb8689a3387a82568b07355231f892144d7 637fdbb8689a3387a82568b07355231f892144d7 True
+Qq ad0c9f87cfe7b41b93446472004724a1646a22f4 ad0c9f87cfe7b41b93446472004724a1646a22f4 True
+batteries 87486d547af639cb39c01f0d2f8025aa47d7dde1 87486d547af639cb39c01f0d2f8025aa47d7dde1 True
+Cli c830de39b67d5d447d854a4e390fff9bb0a9c897 c830de39b67d5d447d854a4e390fff9bb0a9c897 True
+8728
+-rwxr-xr-x 1 user user     9040 Nov 18 19:31 <ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean
+-rwxr-xr-x 1 user user 36897680 Nov 18 19:32 <ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean4lean
+-rwxr-xr-x 1 user user    71568 Nov 18 19:31 <ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1/bin/leanchecker
+-rwxr-xr-x 1 user user 15178960 Nov 18 19:31 <ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1/bin/leanchecker-paranoid
+-rwxr-xr-x 1 user user   655248 Nov 18 19:31 <ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1/bin/leanexport
+-rwxr-xr-x 1 user user  1352760 Nov 18 19:35 <ELAN_HOME>/toolchains/leanprover--lean4---v4.37.0-rc1/bin/nanoda_bin
+28:* `isCompact_closure_of_isTightMeasureSet`: Given a tight set of probability measures, its closure
+138:      (fun x ↦ by simp [o]) isCompact_univ (fun x ↦ by simp [o])
+553:lemma isCompact_closure_of_isTightMeasureSet {S : Set (ProbabilityMeasure E)}
+277:private lemma integral_log_from_zero_aux {b : ℝ} (ht : 0 < b) :
+282:    (fa := 0) (fb := b * log b - b) (hint := intervalIntegrable_log')]
+291:@[deprecated "use `integral_log_from_zero_aux` instead" (since := "2026-11-12")]
+292:lemma integral_log_from_zero_of_pos {b : ℝ} (ht : 0 < b) :
+294:  integral_log_from_zero_aux ht
+297:lemma integral_log_from_zero {b : ℝ} : ∫ s in 0..b, log s = b * log b - b := by
+302:      integral_log_from_zero_aux (Left.neg_pos_iff.mpr h), log_neg_eq_log]
+305:  · exact integral_log_from_zero_aux h

@@ -1,0 +1,41 @@
+original: 373 lines; ported: 372 lines
+--- <TMP>	2026-12-18 00:47:37.718524179 +0800
++++ <TMP>	2026-12-18 00:47:37.722483937 +0800
+@@ -292,7 +292,7 @@
+                                 (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                                   (@OfNat.ofNat.{0} Real (nat_lit 2)
+                                     (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+-                                      Erdos509.PolynomialCovering._proof_1))
++                                      Erdos509.LiteralCovering._proof_1))
+                                   ε))
+                               (∀ (z : Complex),
+                                 @LE.le.{0} Real Real.instLE
+@@ -351,8 +351,7 @@
+                           (@Finset.univ.{0} (Fin k) (Fin.fintype k)) fun (i : Fin k) => r i)
+                         (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                           (@OfNat.ofNat.{0} Real (nat_lit 2)
+-                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast
+-                              Erdos509.PolynomialCovering._proof_1))
++                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast Erdos509.RootCovering._proof_1))
+                           ε))
+                       (∀ (z : Complex),
+                         @LE.le.{0} Real Real.instLE
+auxiliary constants (original build):
+Erdos509.PolynomialCovering._proof_1 : (1 + 1).AtLeastTwo
+  warning: `Erdos509.PolynomialCovering._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+auxiliary constants (ported build):
+Erdos509.LiteralCovering._proof_1 : (1 + 1).AtLeastTwo
+  warning: `Erdos509.LiteralCovering._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+Erdos509.PolynomialCovering._proof_1 : (1 + 1).AtLeastTwo
+  warning: `Erdos509.PolynomialCovering._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+Erdos509.RootCovering._proof_1 : (1 + 1).AtLeastTwo
+  warning: `Erdos509.RootCovering._proof_1` refers to an auto-generated auxiliary declaration. These are not stable across refactors; consider using a different approach.
+
+Note: This linter can be disabled with `set_option linter.auxLemma false`
+STATEMENTS IDENTICAL MODULO AUXILIARY PROOF NAMES: 19 declaration types and 5 definition bodies (pp.all); every auxiliary constant involved proves: (1 + 1).AtLeastTwo

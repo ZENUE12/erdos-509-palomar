@@ -1,0 +1,661 @@
+✔ [6471/6775] Built Erdos509Proof.Target (7.5s)
+⚠ [6473/6775] Built Challenge (7.4s)
+warning: Challenge.lean:50:8: declaration uses `sorry`
+ℹ [6476/6775] Built Erdos509Proof.AuditStatement (2.6s)
+info: Erdos509Proof/AuditStatement.lean:19:0: 'Erdos509.closedSublevel_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditStatement.lean:40:0: 'Erdos509.polynomialCovering_explicit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6478/6775] Built Erdos509Proof.Certificate (2.6s)
+ℹ [6480/6775] Built Erdos509Proof.AuditDisk (2.9s)
+info: Erdos509Proof/AuditDisk.lean:68:0: 'Erdos509.HasDiskCover.iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDisk.lean:69:0: 'Erdos509.HasDiskCover.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDisk.lean:70:0: 'Erdos509.HasDiskCover.of_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDisk.lean:71:0: 'Erdos509.HasDiskCover.of_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDisk.lean:72:0: 'Erdos509.HasDiskCover.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6482/6775] Built Erdos509Proof.Sharp (3.2s)
+info: Erdos509Proof/Sharp.lean:96:0: 'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6484/6775] Built Erdos509Proof.Normalized (2.4s)
+ℹ [6486/6775] Built Erdos509Proof.AuditLiteral (2.6s)
+info: Erdos509Proof/AuditLiteral.lean:51:0: @[expose] def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : ℂ[X]),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((eval z p).re ^ 2 + (eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+info: Erdos509Proof/AuditLiteral.lean:52:0: Erdos509.polynomialCovering_literal_iff : PolynomialCovering ↔ LiteralCovering
+info: Erdos509Proof/AuditLiteral.lean:53:0: 'Erdos509.polynomialCovering_literal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6488/6775] Built Erdos509Proof.AuditScale (2.7s)
+info: Erdos509Proof/AuditScale.lean:75:0: 'Erdos509.natDegree_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditScale.lean:76:0: 'Erdos509.monic_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditScale.lean:77:0: 'Erdos509.norm_eval_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditScale.lean:78:0: 'Erdos509.div_mem_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditScale.lean:79:0: 'Erdos509.HasDiskCover.of_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditScale.lean:80:0: 'Erdos509.polynomialCovering_iff_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6490/6775] Built Erdos509Proof.AuditMerge (3.0s)
+info: Erdos509Proof/AuditMerge.lean:35:0: 'Erdos509.merge_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMerge.lean:78:0: 'Erdos509.HasDiskCover.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMerge.lean:103:0: 'Erdos509.connected_in_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMerge.lean:136:0: 'Erdos509.HasDiskCover.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMerge.lean:137:0: 'Erdos509.HasDiskCover.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6492/6775] Built Erdos509Proof.Fiber (2.3s)
+ℹ [6494/6775] Built Erdos509Proof.Obstacle (14s)
+info: Erdos509Proof/Obstacle.lean:268:0: 'CoveringObstacle.strict_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:269:0: 'CoveringObstacle.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:270:0: 'CoveringObstacle.Obstacle.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:271:0: 'CoveringObstacle.Obstacle.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:492:0: 'CoveringObstacle.Barrier.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:493:0: 'CoveringObstacle.Barrier.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:494:0: 'CoveringObstacle.Barrier.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:495:0: 'CoveringObstacle.Barrier.solved_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:752:0: 'CoveringObstacle.Exact.single_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:753:0: 'CoveringObstacle.Exact.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:808:0: 'CoveringObstacle.Exact.regularized_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:915:0: 'CoveringObstacle.Exact.scaledLog_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:961:0: 'CoveringObstacle.Exact.forcing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:962:0: 'CoveringObstacle.Exact.height_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:1155:0: 'CoveringObstacle.Exact.recovered_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:1156:0: 'CoveringObstacle.Exact.recovered_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:1186:0: 'CoveringObstacle.Exact.averaged_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:1326:0: 'CoveringObstacle.Exact.hinge_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:1327:0: 'CoveringObstacle.Exact.convex_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Obstacle.lean:1372:0: 'CoveringObstacle.Exact.exists_regularized' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6496/6775] Built Erdos509Proof.AuditSimilarity (2.5s)
+info: Erdos509Proof/AuditSimilarity.lean:39:0: 'Erdos509.ProductBound.of_image_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSimilarity.lean:56:0: 'Erdos509.ProductBound.of_image_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSimilarity.lean:57:0: 'Erdos509.ProductBound.of_image_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6498/6775] Built Erdos509Proof.AuditPoly (2.5s)
+info: Erdos509Proof/AuditPoly.lean:36:0: 'Erdos509.subset_eval_image_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPoly.lean:112:0: 'Erdos509.card_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPoly.lean:113:0: 'Erdos509.component_has_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPoly.lean:114:0: 'Erdos509.compact_closedSublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPoly.lean:115:0: 'Erdos509.closedSublevel_eq_rootPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPoly.lean:116:0: 'Erdos509.connected_rootPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPoly.lean:117:0: 'Erdos509.compact_rootPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6500/6775] Built Erdos509Proof.Comparison (15s)
+info: Erdos509Proof/Comparison.lean:339:0: 'CenteredExclusion.vertical_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:604:0: 'CenteredExclusion.source_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:605:0: 'CenteredExclusion.whole_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:606:0: 'CenteredExclusion.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:756:0: 'CoveringAction.Column.slope_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:757:0: 'CoveringAction.Column.action_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:758:0: 'CoveringAction.Column.convex_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:759:0: 'CoveringAction.Column.convex_zero_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:760:0: 'CoveringAction.divergence_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:824:0: 'CoveringAction.hinge_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:825:0: 'CoveringAction.integral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1006:0: 'CoveringAction.Column.curvature_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1007:0: 'CoveringAction.Column.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1008:0: 'CoveringAction.Column.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1009:0: 'CoveringAction.Column.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1149:0: 'LocalComparison.Sources.hinges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1150:0: 'LocalComparison.Sources.exterior_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1193:0: 'LocalComparison.Sources.on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1292:0: 'LocalComparison.energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1293:0: 'LocalComparison.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Comparison.lean:1294:0: 'LocalComparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6502/6775] Built Erdos509Proof.AuditHelly (3.0s)
+info: Erdos509Proof/AuditHelly.lean:39:0: 'Erdos509.enclosing_center_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditHelly.lean:65:0: 'Erdos509.enclosing_center_of_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditHelly.lean:113:0: 'Erdos509.universal_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditHelly.lean:152:0: 'Erdos509.finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditHelly.lean:153:0: 'Erdos509.simultaneous_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6504/6775] Built Erdos509Proof.AuditFiberBasics (2.6s)
+info: Erdos509Proof/AuditFiberBasics.lean:52:0: 'Erdos509.isCompact_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiberBasics.lean:53:0: 'Erdos509.subset_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiberBasics.lean:54:0: 'Erdos509.isConnected_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiberBasics.lean:55:0: 'Erdos509.isCompact_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiberBasics.lean:56:0: 'Erdos509.continuous_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6506/6775] Built Erdos509Proof.MatchWeak (3.1s)
+info: Erdos509Proof/MatchWeak.lean:121:0: 'CoveringObstacle.Exact.compact_weak_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6508/6775] Built Erdos509Proof.MatchConvex (3.4s)
+info: Erdos509Proof/MatchConvex.lean:210:0: 'CoveringObstacle.Exact.HingeSpline.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchConvex.lean:211:0: 'CoveringObstacle.Exact.convex_of_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6510/6775] Built Erdos509Proof.MatchArcBasic (3.4s)
+info: Erdos509Proof/MatchArcBasic.lean:149:0: 'CoveringObstacle.Exact.Arc.wave_lsin_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6511/6775] Built Erdos509Proof.AuditProduct (2.9s)
+info: Erdos509Proof/AuditProduct.lean:47:0: 'Erdos509.product_root_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditProduct.lean:48:0: 'Erdos509.productBound_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditProduct.lean:49:0: 'Erdos509.nonempty_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6513/6775] Built Erdos509Proof.Kernel (3.6s)
+info: Erdos509Proof/Kernel.lean:124:0: 'CoveringObstacle.Exact.intLog_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Kernel.lean:125:0: 'CoveringObstacle.Exact.intLog_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6516/6775] Built Erdos509Proof.AuditMargin (3.7s)
+info: Erdos509Proof/AuditMargin.lean:34:0: 'Erdos509.uniform_product_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMargin.lean:53:0: 'Erdos509.ProductBound.choose_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6518/6775] Built Erdos509Proof.AuditCut (4.2s)
+info: Erdos509Proof/AuditCut.lean:45:0: 'Erdos509.compact_root_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditCut.lean:104:0: 'Erdos509.exists_norm_one_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditCut.lean:105:0: 'Erdos509.choose_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditCut.lean:161:0: 'Erdos509.lens_inter_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditCut.lean:162:0: 'Erdos509.compact_closedLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditCut.lean:163:0: 'Erdos509.preserve_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6520/6775] Built Erdos509Proof.MatchGap (3.3s)
+info: Erdos509Proof/MatchGap.lean:214:0: 'CoveringObstacle.Exact.supported_of_gap_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchGap.lean:215:0: 'CoveringObstacle.Exact.match_from_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6521/6775] Built Erdos509Proof.ColData (3.3s)
+ℹ [6524/6775] Built Erdos509Proof.MatchArcKernel (3.2s)
+info: Erdos509Proof/MatchArcKernel.lean:137:0: 'CoveringObstacle.Exact.Arc.kernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchArcKernel.lean:138:0: 'CoveringObstacle.Exact.Arc.weighted_kernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6526/6775] Built Erdos509Proof.ColStrip (4.5s)
+info: Erdos509Proof/ColStrip.lean:104:0: 'LocalComparison.Strip.strip_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6528/6775] Built Erdos509Proof.RootForm (3.6s)
+info: Erdos509Proof/RootForm.lean:43:0: 'Erdos509.polynomialCovering_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6530/6775] Built Erdos509Proof.HeightAverage (3.3s)
+info: Erdos509Proof/HeightAverage.lean:78:0: 'CoveringObstacle.Exact.intHeight_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6532/6775] Built Erdos509Proof.ColScale (4.4s)
+info: Erdos509Proof/ColScale.lean:134:0: 'LocalComparison.FarField.kernel_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColScale.lean:135:0: 'LocalComparison.FarField.kernel_integrable_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6534/6775] Built Erdos509Proof.GreenBox (3.1s)
+info: Erdos509Proof/GreenBox.lean:75:0: 'LocalComparison.Smooth.box_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6536/6775] Built Erdos509Proof.MatchIntervals (2.9s)
+info: Erdos509Proof/MatchIntervals.lean:101:0: 'CoveringObstacle.Exact.simultaneous_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchIntervals.lean:102:0: 'CoveringObstacle.Exact.simultaneous_matching_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6538/6775] Built Erdos509Proof.AuditPower (4.1s)
+info: Erdos509Proof/AuditPower.lean:85:0: 'Erdos509.monic_lensPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPower.lean:86:0: 'Erdos509.natDegree_lensPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPower.lean:87:0: 'Erdos509.eval_lensPolynomial_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPower.lean:88:0: 'Erdos509.radial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPower.lean:121:0: 'Erdos509.contract_closedLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPower.lean:122:0: 'Erdos509.contract_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6540/6775] Built Erdos509Proof.ColDeriv (3.2s)
+info: Erdos509Proof/ColDeriv.lean:147:0: 'LocalComparison.Smooth.contDiffAt_Dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColDeriv.lean:148:0: 'LocalComparison.Smooth.contDiffAt_Dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColDeriv.lean:149:0: 'LocalComparison.Smooth.Dx_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColDeriv.lean:150:0: 'LocalComparison.Smooth.Dy_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColDeriv.lean:151:0: 'LocalComparison.Smooth.lap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6542/6775] Built Erdos509Proof.MixedAverage (3.4s)
+info: Erdos509Proof/MixedAverage.lean:76:0: 'CoveringObstacle.Exact.averaged_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MixedAverage.lean:77:0: 'CoveringObstacle.Exact.averaged_interval_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6544/6775] Built Erdos509Proof.MatchArcFubini (3.7s)
+info: Erdos509Proof/MatchArcFubini.lean:133:0: 'CoveringObstacle.Exact.Arc.angular_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchArcFubini.lean:134:0: 'CoveringObstacle.Exact.Arc.weighted_angular_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchArcFubini.lean:187:0: 'CoveringObstacle.Exact.Arc.constant_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchArcFubini.lean:188:0: 'CoveringObstacle.Exact.Arc.contracted_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6546/6775] Built Erdos509Proof.ColFrame (3.6s)
+info: Erdos509Proof/ColFrame.lean:115:0: 'LocalComparison.FarField.potential_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColFrame.lean:116:0: 'LocalComparison.FarField.bounded_sublevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6548/6775] Built Erdos509Proof.AuditRegular (3.3s)
+info: Erdos509Proof/AuditRegular.lean:51:0: 'Erdos509.derivative_eval_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditRegular.lean:52:0: 'Erdos509.regular_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditRegular.lean:53:0: 'Erdos509.choose_regular_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditRegular.lean:83:0: 'Erdos509.cover_inside_openFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditRegular.lean:84:0: 'Erdos509.cover_closedLens_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6550/6775] Built Erdos509Proof.MatchOpen (3.3s)
+info: Erdos509Proof/MatchOpen.lean:140:0: 'CoveringObstacle.Exact.positive_component_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchOpen.lean:141:0: 'CoveringObstacle.Exact.finite_component_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6552/6775] Built Erdos509Proof.GreenPair (3.3s)
+info: Erdos509Proof/GreenPair.lean:98:0: 'LocalComparison.Smooth.green_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/GreenPair.lean:99:0: 'LocalComparison.Smooth.green_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6554/6775] Built Erdos509Proof.RadialProfile (3.6s)
+info: Erdos509Proof/RadialProfile.lean:128:0: 'LocalComparison.Smooth.weightQ_subharmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/RadialProfile.lean:129:0: 'LocalComparison.Smooth.radQ_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6556/6775] Built Erdos509Proof.ColMixed (3.7s)
+info: Erdos509Proof/ColMixed.lean:52:0: 'LocalComparison.Smooth.mixed_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColMixed.lean:53:0: 'LocalComparison.Smooth.mixed_comm_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6558/6775] Built Erdos509Proof.MeanLog (4.1s)
+info: Erdos509Proof/MeanLog.lean:86:0: 'CoveringObstacle.Exact.rightLog_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MeanLog.lean:87:0: 'CoveringObstacle.Exact.rightLog_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6560/6775] Built Erdos509Proof.ColMix (4.4s)
+info: Erdos509Proof/ColMix.lean:169:0: 'LocalComparison.Smooth.Family.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColMix.lean:170:0: 'LocalComparison.Smooth.Family.Dx_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColMix.lean:171:0: 'LocalComparison.Smooth.Family.lap_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6562/6775] Built Erdos509Proof.AuditAssembly (2.7s)
+info: Erdos509Proof/AuditAssembly.lean:30:0: 'Erdos509.polynomialCovering_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6564/6775] Built Erdos509Proof.MatchClosed (3.1s)
+info: Erdos509Proof/MatchClosed.lean:118:0: 'CoveringObstacle.Exact.merged_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6566/6775] Built Erdos509Proof.ColRegular (5.2s)
+info: Erdos509Proof/ColRegular.lean:129:0: 'LocalComparison.Sources.potential_diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColRegular.lean:130:0: 'LocalComparison.Sources.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColRegular.lean:131:0: 'LocalComparison.Sources.vertical_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColRegular.lean:132:0: 'LocalComparison.Sources.zero_column_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6568/6775] Built Erdos509Proof.RadialLog (4.2s)
+info: Erdos509Proof/RadialLog.lean:172:0: 'LocalComparison.Smooth.softLog_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/RadialLog.lean:173:0: 'LocalComparison.Smooth.softLog_lap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/RadialLog.lean:174:0: 'LocalComparison.Smooth.softLog_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6570/6775] Built Erdos509Proof.RecoverLog (3.2s)
+info: Erdos509Proof/RecoverLog.lean:118:0: 'CoveringObstacle.Exact.rightLog_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6572/6775] Built Erdos509Proof.AuditInduction (2.8s)
+info: Erdos509Proof/AuditInduction.lean:52:0: 'Erdos509.allocate_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditInduction.lean:53:0: 'Erdos509.smaller_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditInduction.lean:54:0: 'Erdos509.cover_from_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditInduction.lean:100:0: 'Erdos509.cover_of_productSplit_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditInduction.lean:101:0: 'Erdos509.cover_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditInduction.lean:120:0: 'Erdos509.weak_cover_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditInduction.lean:121:0: polynomialCovering_of_productSplit : ProductSplit → PolynomialCovering
+info: Erdos509Proof/AuditInduction.lean:122:0: 'Erdos509.polynomialCovering_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6574/6775] Built Erdos509Proof.ColConcave (2.5s)
+info: Erdos509Proof/ColConcave.lean:108:0: 'LocalComparison.Sources.projected_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6576/6775] Built Erdos509Proof.MatchComponents (2.7s)
+info: Erdos509Proof/MatchComponents.lean:68:0: 'CoveringObstacle.Exact.matching_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6578/6775] Built Erdos509Proof.TruePotential (2.3s)
+info: Erdos509Proof/TruePotential.lean:98:0: 'CoveringObstacle.Exact.intervalPotential_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/TruePotential.lean:99:0: 'CoveringObstacle.Exact.log_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/TruePotential.lean:100:0: 'CoveringObstacle.Exact.log_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6580/6775] Built Erdos509Proof.BoundaryFlux (3.1s)
+info: Erdos509Proof/BoundaryFlux.lean:89:0: 'LocalComparison.Smooth.edges_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6582/6775] Built Erdos509Proof.MatchCompress (2.1s)
+info: Erdos509Proof/MatchCompress.lean:85:0: 'CoveringObstacle.Exact.closeGaps_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6583/6775] Built Erdos509Proof.AuditOrient (2.4s)
+info: Erdos509Proof/AuditOrient.lean:37:0: 'Erdos509.sum_re_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditOrient.lean:38:0: 'Erdos509.rotate_to_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditOrient.lean:78:0: 'Erdos509.split_from_far_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditOrient.lean:98:0: 'Erdos509.productSplit_of_normalizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditOrient.lean:99:0: 'Erdos509.polynomialCovering_of_normalizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6586/6775] Built Erdos509Proof.ColExterior (2.4s)
+info: Erdos509Proof/ColExterior.lean:172:0: 'LocalComparison.Sources.exterior_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColExterior.lean:173:0: 'LocalComparison.Sources.v_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColExterior.lean:174:0: 'LocalComparison.Sources.v_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6588/6775] Built Erdos509Proof.ObstacleLimit (2.6s)
+info: Erdos509Proof/ObstacleLimit.lean:109:0: 'CoveringObstacle.Exact.obstacle_of_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6590/6775] Built Erdos509Proof.AuditAssign (3.1s)
+info: Erdos509Proof/AuditAssign.lean:51:0: 'Erdos509.assign_closed_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditAssign.lean:52:0: 'Erdos509.assign_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6592/6775] Built Erdos509Proof.MatchLength (3.5s)
+info: Erdos509Proof/MatchLength.lean:90:0: 'CoveringObstacle.Exact.compact_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchLength.lean:91:0: 'CoveringObstacle.Exact.single_interval_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchLength.lean:92:0: 'CoveringObstacle.Exact.matched_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchLength.lean:93:0: 'CoveringObstacle.Exact.matched_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6594/6775] Built Erdos509Proof.FluxLimit (3.7s)
+info: Erdos509Proof/FluxLimit.lean:133:0: 'LocalComparison.Smooth.massFlux_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/FluxLimit.lean:134:0: 'LocalComparison.Smooth.flux_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6596/6775] Built Erdos509Proof.ColHarmonic (3.5s)
+info: Erdos509Proof/ColHarmonic.lean:111:0: 'LocalComparison.Smooth.lap_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColHarmonic.lean:112:0: 'LocalComparison.Smooth.family_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6598/6775] Built Erdos509Proof.RealObstacle (2.7s)
+info: Erdos509Proof/RealObstacle.lean:87:0: 'CoveringObstacle.Exact.exists_obstacle_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/RealObstacle.lean:88:0: 'CoveringObstacle.Exact.RealObstacle.strict_of_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6600/6775] Built Erdos509Proof.AuditSweep (2.1s)
+info: Erdos509Proof/AuditSweep.lean:64:0: 'Erdos509.sweep_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSweep.lean:65:0: 'Erdos509.slab_eq_of_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSweep.lean:66:0: 'Erdos509.assign_swept_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6602/6775] Built Erdos509Proof.MatchEndpoints (2.3s)
+info: Erdos509Proof/MatchEndpoints.lean:120:0: 'CoveringObstacle.Exact.RealObstacle.log_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchEndpoints.lean:121:0: 'CoveringObstacle.Exact.matched_log_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6604/6775] Built Erdos509Proof.RadialTails (2.6s)
+info: Erdos509Proof/RadialTails.lean:94:0: 'LocalComparison.Smooth.softLog_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6606/6775] Built Erdos509Proof.ColPotential (2.4s)
+info: Erdos509Proof/ColPotential.lean:130:0: 'LocalComparison.Sources.u_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColPotential.lean:131:0: 'LocalComparison.Sources.v_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColPotential.lean:132:0: 'LocalComparison.Sources.u_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColPotential.lean:133:0: 'LocalComparison.Sources.v_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColPotential.lean:134:0: 'LocalComparison.Sources.v_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColPotential.lean:135:0: 'LocalComparison.Sources.gap_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6608/6775] Built Erdos509Proof.FlatBarrier (3.3s)
+info: Erdos509Proof/FlatBarrier.lean:99:0: 'CoveringObstacle.Exact.flat_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/FlatBarrier.lean:100:0: 'CoveringObstacle.Exact.flat_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6610/6775] Built Erdos509Proof.AuditFiber (3.1s)
+info: Erdos509Proof/AuditFiber.lean:23:0: 'Erdos509.norm_sub_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiber.lean:24:0: 'Erdos509.ProductBound.of_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiber.lean:32:0: 'Erdos509.normalized_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiber.lean:55:0: 'Erdos509.normalizedSplit_of_fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditFiber.lean:56:0: polynomialCovering_of_fiberSplit : FiberSplit → PolynomialCovering
+info: Erdos509Proof/AuditFiber.lean:57:0: 'Erdos509.polynomialCovering_of_fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6612/6775] Built Erdos509Proof.MatchPotential (3.2s)
+info: Erdos509Proof/MatchPotential.lean:129:0: 'CoveringObstacle.Exact.continuous_mix_log_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPotential.lean:130:0: 'CoveringObstacle.Exact.matched_restriction_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6614/6775] Built Erdos509Proof.ColInverse (2.9s)
+✔ [6616/6775] Built Erdos509Proof.ColChart (3.1s)
+ℹ [6618/6775] Built Erdos509Proof.ColLap (3.1s)
+info: Erdos509Proof/ColLap.lean:102:0: 'LocalComparison.Smooth.lap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColLap.lean:103:0: 'LocalComparison.Smooth.lap_sqrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6620/6775] Built Erdos509Proof.GreenCharge (3.3s)
+info: Erdos509Proof/GreenCharge.lean:110:0: 'LocalComparison.Smooth.Charge.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/GreenCharge.lean:111:0: 'LocalComparison.Smooth.Charge.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/GreenCharge.lean:112:0: 'LocalComparison.Smooth.Trial.energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6622/6775] Built Erdos509Proof.ExistReal (4.2s)
+info: Erdos509Proof/ExistReal.lean:91:0: 'CoveringObstacle.Exact.exists_real_obstacle' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6624/6775] Built Erdos509Proof.ColEllipse (3.4s)
+✔ [6626/6775] Built Erdos509Proof.ColCut (3.5s)
+ℹ [6628/6775] Built Erdos509Proof.ColMaximum (4.7s)
+info: Erdos509Proof/ColMaximum.lean:129:0: 'LocalComparison.Smooth.harmonic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6630/6775] Built Erdos509Proof.ChargeMean (4.6s)
+info: Erdos509Proof/ChargeMean.lean:94:0: 'LocalComparison.Smooth.Charge.mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ChargeMean.lean:95:0: 'LocalComparison.Smooth.pairing_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6632/6775] Built Erdos509Proof.MatchPrimitiveBase (4.7s)
+info: Erdos509Proof/MatchPrimitiveBase.lean:109:0: 'LocalComparison.Smooth.prim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPrimitiveBase.lean:110:0: 'LocalComparison.Smooth.smooth_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPrimitiveBase.lean:111:0: 'LocalComparison.Smooth.Dy_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPrimitiveBase.lean:112:0: 'LocalComparison.Smooth.sub_eq_of_Dy_Dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6634/6775] Built Erdos509Proof.MatchLocalInverse (4.0s)
+info: Erdos509Proof/MatchLocalInverse.lean:92:0: 'LocalComparison.Smooth.vertical_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6635/6775] Built Erdos509Proof.AuditComposite (5.5s)
+info: Erdos509Proof/AuditComposite.lean:46:0: 'LocalComparison.Smooth.Dx_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditComposite.lean:47:0: 'LocalComparison.Smooth.Dy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditComposite.lean:48:0: 'LocalComparison.Smooth.smoothAt_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditComposite.lean:49:0: 'LocalComparison.Smooth.zero_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6638/6775] Built Erdos509Proof.PaperSource (2.0s)
+ℹ [6640/6775] Built Erdos509Proof.DiscreteEnergy (3.2s)
+info: Erdos509Proof/DiscreteEnergy.lean:78:0: 'LocalComparison.Smooth.Trial.interaction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6641/6775] Built Erdos509Proof.EHighBase (4.7s)
+info: Erdos509Proof/EHighBase.lean:154:0: 'LocalComparison.Smooth.Ellipse.level_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EHighBase.lean:155:0: 'LocalComparison.Smooth.Ellipse.level_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6644/6775] Built Erdos509Proof.ColJoukowsky (3.8s)
+info: Erdos509Proof/ColJoukowsky.lean:124:0: 'LocalComparison.Smooth.Joukowsky.source_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6645/6775] Built Erdos509Proof.MatchPrimitiveEq (3.0s)
+info: Erdos509Proof/MatchPrimitiveEq.lean:109:0: 'LocalComparison.Smooth.Action.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPrimitiveEq.lean:110:0: 'LocalComparison.Smooth.Action.dy_dy_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6646/6775] Built Erdos509Proof.ColFocus (5.3s)
+info: Erdos509Proof/ColFocus.lean:160:0: 'LocalComparison.Smooth.Ellipse.green_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColFocus.lean:161:0: 'LocalComparison.Smooth.Ellipse.green_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColFocus.lean:162:0: 'LocalComparison.Smooth.Ellipse.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6649/6775] Built Erdos509Proof.MatchCut (4.4s)
+info: Erdos509Proof/MatchCut.lean:144:0: 'LocalComparison.Smooth.cut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchCut.lean:145:0: 'LocalComparison.Smooth.smooth_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6652/6775] Built Erdos509Proof.MatchInverse (3.7s)
+info: Erdos509Proof/MatchInverse.lean:133:0: 'LocalComparison.Sources.squared_inverse_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchInverse.lean:134:0: 'LocalComparison.Sources.squared_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6653/6775] Built Erdos509Proof.AuditSourceTail (4.6s)
+info: Erdos509Proof/AuditSourceTail.lean:100:0: 'LocalComparison.Smooth.source_gradient_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSourceTail.lean:101:0: 'LocalComparison.Smooth.source_value_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6654/6775] Built Erdos509Proof.AuditHeight (2.6s)
+info: Erdos509Proof/AuditHeight.lean:58:0: 'Erdos509.continuous_height_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditHeight.lean:59:0: 'Erdos509.continuous_intLog_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6655/6775] Built Erdos509Proof.AuditMixture (3.1s)
+info: Erdos509Proof/AuditMixture.lean:68:0: 'Erdos509.uniformMixture_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMixture.lean:69:0: 'Erdos509.uniformMixture_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMixture.lean:70:0: 'Erdos509.uniformMixture_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMixture.lean:71:0: 'Erdos509.uniformMixture_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMixture.lean:72:0: 'Erdos509.uniformMixture_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMixture.lean:73:0: 'Erdos509.uniformMixture_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditMixture.lean:74:0: 'Erdos509.uniformMixture_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6659/6775] Built Erdos509Proof.AuditDivergence (3.9s)
+info: Erdos509Proof/AuditDivergence.lean:154:0: 'LocalComparison.Sources.Primitives.density_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDivergence.lean:155:0: 'LocalComparison.Sources.Primitives.flow_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDivergence.lean:156:0: 'LocalComparison.Sources.Primitives.flow_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDivergence.lean:157:0: 'LocalComparison.Sources.Primitives.density_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditDivergence.lean:158:0: 'LocalComparison.Sources.Primitives.density_at_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6662/6775] Built Erdos509Proof.ColLift (3.2s)
+info: Erdos509Proof/ColLift.lean:116:0: 'LocalComparison.Sources.pull_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColLift.lean:117:0: 'LocalComparison.Sources.pull_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6663/6775] Built Erdos509Proof.TrialProduct (3.8s)
+info: Erdos509Proof/TrialProduct.lean:91:0: 'LocalComparison.Smooth.HasTrials.productBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6664/6775] Built Erdos509Proof.MatchPrimitiveTail (3.5s)
+info: Erdos509Proof/MatchPrimitiveTail.lean:152:0: 'LocalComparison.Smooth.Action.Exterior.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPrimitiveTail.lean:153:0: 'LocalComparison.Smooth.Action.Exterior.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPrimitiveTail.lean:154:0: 'LocalComparison.Smooth.Action.Exterior.J_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6667/6775] Built Erdos509Proof.EHighDiff (4.1s)
+info: Erdos509Proof/EHighDiff.lean:133:0: 'LocalComparison.Smooth.Ellipse.neglog_yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EHighDiff.lean:134:0: 'LocalComparison.Smooth.Ellipse.level_yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EHighDiff.lean:135:0: 'LocalComparison.Smooth.Ellipse.level_xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6670/6775] Built Erdos509Proof.EGreenTail (3.1s)
+info: Erdos509Proof/EGreenTail.lean:59:0: 'LocalComparison.Sources.green_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6671/6775] Built Erdos509Proof.ColUncut (2.8s)
+ℹ [6672/6775] Built Erdos509Proof.ColScalar (3.2s)
+info: Erdos509Proof/ColScalar.lean:114:0: 'LocalComparison.Smooth.lap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColScalar.lean:115:0: 'LocalComparison.Smooth.lap_cosh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColScalar.lean:116:0: 'LocalComparison.Smooth.Dxy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6676/6775] Built Erdos509Proof.MatchHeight (3.0s)
+info: Erdos509Proof/MatchHeight.lean:95:0: 'LocalComparison.Sources.green_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6678/6775] Built Erdos509Proof.AuditPotentialTail (3.1s)
+info: Erdos509Proof/AuditPotentialTail.lean:76:0: 'LocalComparison.Smooth.RadialEstimate.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPotentialTail.lean:77:0: 'LocalComparison.Smooth.sourcePotential_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPotentialTail.lean:96:0: 'LocalComparison.Sources.radial_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditPotentialTail.lean:97:0: 'LocalComparison.Sources.radial_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6679/6775] Built Erdos509Proof.AuditSegmentBasics (2.9s)
+info: Erdos509Proof/AuditSegmentBasics.lean:65:0: 'Erdos509.segmentLaw_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBasics.lean:66:0: 'Erdos509.flatLaw_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBasics.lean:67:0: 'Erdos509.flatLaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBasics.lean:68:0: 'Erdos509.shadow_segmentLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBasics.lean:69:0: 'Erdos509.segmentLaw_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6681/6775] Built Erdos509Proof.AuditEnergy (2.9s)
+info: Erdos509Proof/AuditEnergy.lean:51:0: 'LocalComparison.Sources.Primitives.energy_on_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditEnergy.lean:52:0: 'LocalComparison.Sources.Primitives.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6684/6775] Built Erdos509Proof.ColCharge (3.9s)
+info: Erdos509Proof/ColCharge.lean:139:0: 'LocalComparison.Smooth.Joukowsky.pole_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColCharge.lean:140:0: 'LocalComparison.Smooth.Joukowsky.factor_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6685/6775] Built Erdos509Proof.Alignment (3.8s)
+info: Erdos509Proof/Alignment.lean:132:0: 'Erdos509.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Alignment.lean:133:0: 'Erdos509.Alignment.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Alignment.lean:134:0: 'Erdos509.unswept_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6688/6775] Built Erdos509Proof.MatchVertical (4.3s)
+info: Erdos509Proof/MatchVertical.lean:121:0: 'LocalComparison.Smooth.Action.smooth_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchVertical.lean:122:0: 'LocalComparison.Smooth.Action.smooth_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6689/6775] Built Erdos509Proof.EHighEstimate (4.2s)
+info: Erdos509Proof/EHighEstimate.lean:97:0: 'LocalComparison.Smooth.Ellipse.kern_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EHighEstimate.lean:98:0: 'LocalComparison.Smooth.Ellipse.tangent_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6692/6775] Built Erdos509Proof.EGreenFoci (3.7s)
+info: Erdos509Proof/EGreenFoci.lean:62:0: 'LocalComparison.Smooth.Ellipse.focal_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EGreenFoci.lean:63:0: 'LocalComparison.Smooth.Ellipse.focal_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6693/6775] Built Erdos509Proof.ColChain (3.7s)
+info: Erdos509Proof/ColChain.lean:116:0: 'LocalComparison.Smooth.determinant_of_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColChain.lean:117:0: 'LocalComparison.Smooth.Dxx_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColChain.lean:118:0: 'LocalComparison.Smooth.Dxy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColChain.lean:119:0: 'LocalComparison.Smooth.Dyy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6696/6775] Built Erdos509Proof.MatchRaw (3.8s)
+info: Erdos509Proof/MatchRaw.lean:94:0: 'LocalComparison.Smooth.UncutMap.physical_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6698/6775] Built Erdos509Proof.AuditAffine (3.9s)
+info: Erdos509Proof/AuditAffine.lean:56:0: 'LocalComparison.Sources.Chart.affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6700/6775] Built Erdos509Proof.AuditSegment (3.7s)
+info: Erdos509Proof/AuditSegment.lean:84:0: 'Erdos509.continuous_raw_segmentLaw_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegment.lean:85:0: 'Erdos509.segmentLaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegment.lean:86:0: 'Erdos509.raw_map_lineAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegment.lean:87:0: 'Erdos509.restrict_segmentLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegment.lean:88:0: 'Erdos509.restrict_flatLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6702/6775] Built Erdos509Proof.ColCharges (3.3s)
+info: Erdos509Proof/ColCharges.lean:84:0: 'LocalComparison.Smooth.Joukowsky.exterior.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColCharges.lean:85:0: 'LocalComparison.Smooth.Joukowsky.exterior.profile_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6704/6775] Built Erdos509Proof.ProjectionGap (3.4s)
+info: Erdos509Proof/ProjectionGap.lean:117:0: 'Erdos509.Alignment.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6706/6775] Built Erdos509Proof.MatchChart (3.2s)
+info: Erdos509Proof/MatchChart.lean:74:0: 'LocalComparison.Sources.Chart.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchChart.lean:75:0: 'LocalComparison.Sources.Chart.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6708/6775] Built Erdos509Proof.ColProfiles (2.7s)
+ℹ [6710/6775] Built Erdos509Proof.MatchUncut (2.5s)
+info: Erdos509Proof/MatchUncut.lean:33:0: 'LocalComparison.Sources.uncut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6712/6775] Built Erdos509Proof.EHighMix (3.5s)
+info: Erdos509Proof/EHighMix.lean:83:0: 'LocalComparison.Smooth.Ellipse.tangent_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EHighMix.lean:84:0: 'LocalComparison.Smooth.Ellipse.level_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6713/6775] Built Erdos509Proof.EGreen (3.3s)
+info: Erdos509Proof/EGreen.lean:81:0: 'LocalComparison.Smooth.Ellipse.green_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EGreen.lean:82:0: 'LocalComparison.Smooth.Ellipse.green_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6714/6775] Built Erdos509Proof.AuditSegmentBounds (3.1s)
+info: Erdos509Proof/AuditSegmentBounds.lean:89:0: 'Erdos509.raw_segmentLaw_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBounds.lean:90:0: 'Erdos509.mix_flatLaw_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBounds.lean:91:0: 'Erdos509.lineAt_dist_add_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBounds.lean:92:0: 'Erdos509.height_le_log_of_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSegmentBounds.lean:93:0: 'Erdos509.flatLaw_ae_ne_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6718/6775] Built Erdos509Proof.AuditFluxBound (3.6s)
+info: Erdos509Proof/AuditFluxBound.lean:113:0: 'LocalComparison.Sources.Primitives.vanishingFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6719/6775] Built Erdos509Proof.ESign (3.1s)
+info: Erdos509Proof/ESign.lean:63:0: 'LocalComparison.Smooth.Cut.low_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ESign.lean:64:0: 'LocalComparison.Smooth.Cut.high_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6722/6775] Built Erdos509Proof.ColRepresentation (3.5s)
+info: Erdos509Proof/ColRepresentation.lean:91:0: 'LocalComparison.Sources.disk_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6724/6775] Built Erdos509Proof.MatchPlane (3.2s)
+info: Erdos509Proof/MatchPlane.lean:79:0: 'LocalComparison.Sources.strip_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/MatchPlane.lean:80:0: 'LocalComparison.Sources.defect_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6726/6775] Built Erdos509Proof.ColTangential (3.8s)
+info: Erdos509Proof/ColTangential.lean:130:0: 'LocalComparison.Smooth.InverseAt.low_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColTangential.lean:131:0: 'LocalComparison.Smooth.InverseAt.high_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6728/6775] Built Erdos509Proof.AuditSplice (3.0s)
+info: Erdos509Proof/AuditSplice.lean:78:0: 'LocalComparison.Smooth.Cut.splice_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSplice.lean:79:0: 'LocalComparison.Smooth.Cut.splice_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSplice.lean:80:0: 'LocalComparison.Smooth.Cut.splice_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSplice.lean:81:0: 'LocalComparison.Smooth.Cut.high_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6730/6775] Built Erdos509Proof.LocalPair (4.4s)
+info: Erdos509Proof/LocalPair.lean:128:0: 'Erdos509.Alignment.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6732/6775] Built Erdos509Proof.AuditSource (3.4s)
+info: Erdos509Proof/AuditSource.lean:104:0: 'Erdos509.raw_segmentFamily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSource.lean:105:0: 'Erdos509.mix_shadow_segmentFamily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSource.lean:106:0: 'Erdos509.paperSource_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSource.lean:107:0: 'Erdos509.average_lt_of_prod_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSource.lean:108:0: 'Erdos509.shadow_segmentFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSource.lean:109:0: 'Erdos509.center_shadow_segmentFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditSource.lean:110:0: 'Erdos509.continuous_raw_segmentFamily_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6734/6775] Built Erdos509Proof.AuditEdges (3.2s)
+info: Erdos509Proof/AuditEdges.lean:83:0: 'LocalComparison.Smooth.VanishingFlux.edges_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6736/6775] Built Erdos509Proof.MatchPrimitives (3.1s)
+info: Erdos509Proof/MatchPrimitives.lean:39:0: 'LocalComparison.Sources.Chart.primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6738/6775] Built Erdos509Proof.ColOval (3.2s)
+info: Erdos509Proof/ColOval.lean:129:0: 'LocalComparison.Sources.contours' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6740/6775] Built Erdos509Proof.EHigh (4.9s)
+info: Erdos509Proof/EHigh.lean:64:0: 'LocalComparison.Smooth.Ellipse.high_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/EHigh.lean:65:0: @high_exists : ∀ {m : ℝ},
+  0 < m →
+    ∀ (σ : Measure ℝ) [IsFiniteMeasure σ], (∀ᵐ (a : ℝ) ∂σ, |a| ≤ 1) → ∀ {η : ℝ}, 0 < η → η ≤ 1 → ∃ T ρ, High m σ η T ρ
+ℹ [6742/6775] Built Erdos509Proof.ColHessian (2.0s)
+info: Erdos509Proof/ColHessian.lean:129:0: 'LocalComparison.Smooth.Second.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColHessian.lean:130:0: 'LocalComparison.Smooth.Second.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColHessian.lean:131:0: 'LocalComparison.Smooth.Second.low_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColHessian.lean:132:0: 'LocalComparison.Smooth.Second.high_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6744/6775] Built Erdos509Proof.AuditGlue (2.9s)
+info: Erdos509Proof/AuditGlue.lean:33:0: 'LocalComparison.Smooth.negDet_at_lower_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditGlue.lean:34:0: 'LocalComparison.Smooth.smooth_affine_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/AuditGlue.lean:101:0: @glued_chart : ∀ {α : Type u_3} {β : Type u_4} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β] {μ : Measure α}
+  {ν : Measure β} {p : Sources μ ν} {F : Scalar} [IsFiniteMeasure ν] {c H : ℝ},
+  p.Model →
+    (∀ (z : Point), |z.1| ≤ 1 ∨ p.v z.1 0 ≤ z.2 → ∀ᶠ (w : Point) in 𝓝 z, ContDiffAt ℝ ∞ F w) →
+      (∀ (z : Point), |z.1| ≤ 1 ∨ p.v z.1 0 ≤ z.2 → H ≤ |z.1| ∨ H ≤ z.2 → F =ᶠ[𝓝 z] Cut.affine (μ.real univ) c) →
+        (∀ (x s : ℝ), |x| ≤ 1 → s ≤ p.v x 0 → F =ᶠ[𝓝 (x, s)] fun x => 0) →
+          (∀ (x s : ℝ), p.v x 0 < s → 0 ≤ negDet F (x, s)) →
+            (∀ z ∉ slit, 0 ≤ composed F p.vPt z * lap (composed F p.vPt) z) → Nonempty (p.Chart c)
+info: Erdos509Proof/AuditGlue.lean:102:0: 'LocalComparison.Sources.glued_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6746/6775] Built Erdos509Proof.RealModel (3.0s)
+info: Erdos509Proof/RealModel.lean:127:0: 'Erdos509.Alignment.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6748/6775] Built Erdos509Proof.AuditTrial (1.7s)
+info: Erdos509Proof/AuditTrial.lean:39:0: @trial_of_primitives : ∀ {α : Type u_1} {β : Type u_2} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β]
+  {μ : Measure α} {ν : Measure β} [IsFiniteMeasure μ] [IsFiniteMeasure ν] {p : Sources μ ν} {c : ℝ} {S : Set Point}
+  (a : p.Chart c),
+  p.Model →
+    p.Planar S → ∀ (b : Primitives a), Integrable b.Φ plane → ∫ (z : ℝ × ℝ), b.Φ z ∂plane ≤ 0 → Nonempty (Trial S c)
+info: Erdos509Proof/AuditTrial.lean:40:0: 'LocalComparison.Sources.Chart.trial_of_primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6750/6775] Built Erdos509Proof.ColCurvature (1.5s)
+info: Erdos509Proof/ColCurvature.lean:84:0: 'LocalComparison.Smooth.Cut.lowMap_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColCurvature.lean:85:0: 'LocalComparison.Smooth.Cut.highMap_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6752/6775] Built Erdos509Proof.PlanarModel (1.8s)
+info: Erdos509Proof/PlanarModel.lean:106:0: 'Erdos509.Alignment.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6754/6775] Built Erdos509Proof.ColActive (1.4s)
+info: Erdos509Proof/ColActive.lean:88:0: 'LocalComparison.Sources.Uncut.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColActive.lean:89:0: 'LocalComparison.Sources.Uncut.det_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColActive.lean:90:0: 'LocalComparison.Sources.Uncut.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6756/6775] Built Erdos509Proof.Assemble (1.2s)
+info: Erdos509Proof/Assemble.lean:39:0: 'Erdos509.polynomial_from_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Assemble.lean:40:0: polynomial_from_sources : MarginSource → TrialConstruction → PolynomialCovering
+ℹ [6758/6775] Built Erdos509Proof.ColPatch (1.3s)
+info: Erdos509Proof/ColPatch.lean:94:0: 'LocalComparison.Sources.Patch.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColPatch.lean:95:0: 'LocalComparison.Sources.Patch.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6760/6775] Built Erdos509Proof.ColGlue (1.2s)
+info: Erdos509Proof/ColGlue.lean:89:0: 'LocalComparison.Sources.Patch.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColGlue.lean:90:0: 'LocalComparison.Sources.Patch.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColGlue.lean:91:0: 'LocalComparison.Sources.Patch.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColGlue.lean:92:0: 'LocalComparison.Sources.Patch.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6762/6775] Built Erdos509Proof.ColTrial (1.2s)
+info: Erdos509Proof/ColTrial.lean:54:0: 'LocalComparison.Sources.chart_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/ColTrial.lean:55:0: 'LocalComparison.Sources.hasTrials' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6764/6775] Built Erdos509Proof.Closed509 (1.1s)
+info: Erdos509Proof/Closed509.lean:36:0: 'Erdos509.trialConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Closed509.lean:37:0: 'Erdos509.fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Closed509.lean:38:0: 'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Closed509.lean:39:0: 'Erdos509.polynomial_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Closed509.lean:40:0: theorem Erdos509.erdos_509 : PolynomialCovering :=
+polynomialCovering_of_fiberSplit fiberSplit
+info: Erdos509Proof/Closed509.lean:41:0: polynomial_covering : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k ≤ p.natDegree,
+            ∃ c r,
+              (∀ (i : Fin k), 0 < r i) ∧
+                ∑ i, r i < 2 * ε ∧
+                  ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, z ∈ Metric.closedBall (c i) (r i)
+ℹ [6766/6775] Built Erdos509Proof.Scope509 (1.5s)
+info: Erdos509Proof/Scope509.lean:33:0: @[expose] def Erdos509.closedSublevel : Polynomial ℂ → ℝ → Set ℂ :=
+fun p ε => {z | ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree}
+info: Erdos509Proof/Scope509.lean:34:0: @[expose] def Erdos509.HasDiskCover : Set ℂ → ℕ → ℝ → Prop :=
+fun K n budget =>
+  ∃ k ≤ n, ∃ c r, (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < budget ∧ ∀ z ∈ K, ∃ i, z ∈ Metric.closedBall (c i) (r i)
+info: Erdos509Proof/Scope509.lean:35:0: @[expose] def Erdos509.PolynomialCovering : Prop :=
+∀ (p : Polynomial ℂ),
+  p.Monic → 1 ≤ p.natDegree → ∀ (ε : ℝ), 0 < ε → HasDiskCover (closedSublevel p ε) p.natDegree (2 * ε)
+info: Erdos509Proof/Scope509.lean:36:0: @[expose] def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : Polynomial ℂ),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((Polynomial.eval z p).re ^ 2 + (Polynomial.eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+info: Erdos509Proof/Scope509.lean:37:0: @[expose] def Erdos509.RootCovering : Prop :=
+∀ (n : ℕ),
+  0 < n →
+    ∀ (a : Fin n → ℂ) (ε : ℝ),
+      0 < ε →
+        ∃ k,
+          0 < k ∧
+            k ≤ n ∧
+              ∃ c r,
+                (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ∏ i, ‖z - a i‖ ≤ ε ^ n → ∃ i, ‖z - c i‖ ≤ r i
+info: Erdos509Proof/Scope509.lean:38:0: polynomial_covering_norm : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k,
+            1 ≤ k ∧
+              k ≤ p.natDegree ∧
+                ∃ c r,
+                  (∀ (i : Fin k), 0 < r i) ∧
+                    ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, ‖z - c i‖ ≤ r i
+info: Erdos509Proof/Scope509.lean:39:0: unit_scale_sharp : ∀ C < 2,
+  ∃ p,
+    p.Monic ∧
+      1 ≤ p.natDegree ∧
+        ∀ (k : ℕ) (c : Fin k → ℂ) (r : Fin k → ℝ),
+          (∀ (i : Fin k), 0 < r i) → (∀ z ∈ closedSublevel p 1, ∃ i, z ∈ Metric.closedBall (c i) (r i)) → C < ∑ i, r i
+info: Erdos509Proof/Scope509.lean:40:0: 'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Scope509.lean:41:0: 'Erdos509.polynomial_covering_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Scope509.lean:42:0: 'Erdos509.root_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Scope509.lean:43:0: 'Erdos509.polynomial_covering_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/Scope509.lean:44:0: 'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6768/6775] Built Solution (1.4s)
+ℹ [6771/6775] Built Erdos509Proof.FormalConjecturesBridge (1.7s)
+info: Erdos509Proof/FormalConjecturesBridge.lean:127:0: 'Erdos509.Official.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/FormalConjecturesBridge.lean:128:0: 'Erdos509.Official.erdos_509_Cartan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/FormalConjecturesBridge.lean:129:0: 'Erdos509.Official.erdos_509_Pommerenke_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/FormalConjecturesBridge.lean:130:0: 'Erdos509.Official.erdos_509_Pommerenke_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509Proof/FormalConjecturesBridge.lean:131:0: erdos_509 : ∀ (f : ℂ[X]), f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+✔ [6773/6775] Built Erdos509Proof (1.5s)
+Build completed successfully (6775 jobs).
+	Command being timed: "nice -n 10 lake build"
+	User time (seconds): 437.34
+	System time (seconds): 97.51
+	Percent of CPU this job got: 607%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:28.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1420468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 35266
+	Minor (reclaiming a frame) page faults: 5159683
+	Voluntary context switches: 387885
+	Involuntary context switches: 327567
+	Swaps: 0
+	File system inputs: 2273208
+	File system outputs: 688032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

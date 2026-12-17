@@ -1,0 +1,16 @@
+[
+  {
+    "module": "MatchPrimitiveTail",
+    "old": "⟨hn.mono (fun _ hw => (Dx_congr hw).trans (deriv_const _ _)),",
+    "new": "⟨hn.mono (fun w hw => (Dx_congr hw).trans (deriv_const w.1 (w.2 / m + c))),",
+    "category": "equivalent proof repair",
+    "reason": "Lemma `derivs`: the original left both arguments of `deriv_const` to unification, which under the module system would have to unfold the @[no_expose] `fderiv` (Lean reports 118 attempted unfoldings). The repair supplies the point and the constant explicitly; the lemma statement is unchanged."
+  },
+  {
+    "module": "MatchPrimitiveTail",
+    "old": "  (Dx_congr hn).trans (deriv_const _ _)\n",
+    "new": "  (Dx_congr hn).trans (deriv_const x ((s - L) * (1 / m) ^ 2))\n",
+    "category": "equivalent proof repair",
+    "reason": "Lemma `dx_Q_horizontal`: same cause and same repair as above; the statement is unchanged."
+  }
+]

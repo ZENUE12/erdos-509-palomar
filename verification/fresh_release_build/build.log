@@ -1,0 +1,784 @@
+⚠ [6470/6475] Built Erdos509 (128s)
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Stieltjes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.LevyProkhorovMetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyPathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.Ring.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Radon` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Arcosh` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.DerivativeTest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Erdos509.lean:436:0: 'CoveringObstacle.strict_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:437:0: 'CoveringObstacle.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:438:0: 'CoveringObstacle.Obstacle.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:439:0: 'CoveringObstacle.Obstacle.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:660:0: 'CoveringObstacle.Barrier.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:661:0: 'CoveringObstacle.Barrier.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:662:0: 'CoveringObstacle.Barrier.solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:663:0: 'CoveringObstacle.Barrier.solved_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:920:0: 'CoveringObstacle.Exact.single_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:921:0: 'CoveringObstacle.Exact.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:976:0: 'CoveringObstacle.Exact.regularized_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1083:0: 'CoveringObstacle.Exact.scaledLog_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1129:0: 'CoveringObstacle.Exact.forcing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1130:0: 'CoveringObstacle.Exact.height_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1323:0: 'CoveringObstacle.Exact.recovered_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1324:0: 'CoveringObstacle.Exact.recovered_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1354:0: 'CoveringObstacle.Exact.averaged_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1494:0: 'CoveringObstacle.Exact.hinge_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1495:0: 'CoveringObstacle.Exact.convex_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1540:0: 'CoveringObstacle.Exact.exists_regularized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1666:0: 'CoveringObstacle.Exact.intLog_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1667:0: 'CoveringObstacle.Exact.intLog_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1747:0: 'CoveringObstacle.Exact.intHeight_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1825:0: 'CoveringObstacle.Exact.averaged_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1826:0: 'CoveringObstacle.Exact.averaged_interval_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1914:0: 'CoveringObstacle.Exact.rightLog_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:1915:0: 'CoveringObstacle.Exact.rightLog_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2035:0: 'CoveringObstacle.Exact.rightLog_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2135:0: 'CoveringObstacle.Exact.intervalPotential_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2136:0: 'CoveringObstacle.Exact.log_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2137:0: 'CoveringObstacle.Exact.log_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2258:0: 'CoveringObstacle.Exact.compact_weak_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2369:0: 'CoveringObstacle.Exact.obstacle_of_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2458:0: 'CoveringObstacle.Exact.exists_obstacle_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2459:0: 'CoveringObstacle.Exact.RealObstacle.strict_of_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2560:0: 'CoveringObstacle.Exact.flat_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2561:0: 'CoveringObstacle.Exact.flat_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2654:0: 'CoveringObstacle.Exact.exists_real_obstacle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2901:0: 'CoveringObstacle.Exact.HingeSpline.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:2902:0: 'CoveringObstacle.Exact.convex_of_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3118:0: 'CoveringObstacle.Exact.supported_of_gap_coincidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3119:0: 'CoveringObstacle.Exact.match_from_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3223:0: 'CoveringObstacle.Exact.simultaneous_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3224:0: 'CoveringObstacle.Exact.simultaneous_matching_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3365:0: 'CoveringObstacle.Exact.positive_component_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3366:0: 'CoveringObstacle.Exact.finite_component_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3487:0: 'CoveringObstacle.Exact.merged_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3558:0: 'CoveringObstacle.Exact.matching_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3707:0: 'CoveringObstacle.Exact.Arc.wave_lsin_pair_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3847:0: 'CoveringObstacle.Exact.Arc.kernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3848:0: 'CoveringObstacle.Exact.Arc.weighted_kernel_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3984:0: 'CoveringObstacle.Exact.Arc.angular_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:3985:0: 'CoveringObstacle.Exact.Arc.weighted_angular_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4038:0: 'CoveringObstacle.Exact.Arc.constant_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4039:0: 'CoveringObstacle.Exact.Arc.contracted_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4126:0: 'CoveringObstacle.Exact.closeGaps_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4219:0: 'CoveringObstacle.Exact.compact_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4220:0: 'CoveringObstacle.Exact.single_interval_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4221:0: 'CoveringObstacle.Exact.matched_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4222:0: 'CoveringObstacle.Exact.matched_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4344:0: 'CoveringObstacle.Exact.RealObstacle.log_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4345:0: 'CoveringObstacle.Exact.matched_log_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4477:0: 'CoveringObstacle.Exact.continuous_mix_log_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4478:0: 'CoveringObstacle.Exact.matched_restriction_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4520:0: 'Erdos509.ProductBound.of_image_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4537:0: 'Erdos509.ProductBound.of_image_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4538:0: 'Erdos509.ProductBound.of_image_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4573:0: 'Erdos509.uniform_product_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4592:0: 'Erdos509.ProductBound.choose_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4612:0: 'Erdos509.closedSublevel_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4633:0: 'Erdos509.polynomialCovering_explicit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4709:0: 'Erdos509.natDegree_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4710:0: 'Erdos509.monic_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4711:0: 'Erdos509.norm_eval_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4712:0: 'Erdos509.div_mem_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4713:0: 'Erdos509.HasDiskCover.of_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4714:0: 'Erdos509.polynomialCovering_iff_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4749:0: 'Erdos509.subset_eval_image_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4825:0: 'Erdos509.card_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4826:0: 'Erdos509.component_has_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4827:0: 'Erdos509.compact_closedSublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4828:0: 'Erdos509.closedSublevel_eq_rootPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4829:0: 'Erdos509.connected_rootPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4830:0: 'Erdos509.compact_rootPiece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4873:0: 'Erdos509.compact_root_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4932:0: 'Erdos509.exists_norm_one_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4933:0: 'Erdos509.choose_lens' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4989:0: 'Erdos509.lens_inter_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4990:0: 'Erdos509.compact_closedLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:4991:0: 'Erdos509.preserve_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5075:0: 'Erdos509.monic_lensPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5076:0: 'Erdos509.natDegree_lensPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5077:0: 'Erdos509.eval_lensPolynomial_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5078:0: 'Erdos509.radial_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5111:0: 'Erdos509.contract_closedLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5112:0: 'Erdos509.contract_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5162:0: 'Erdos509.derivative_eval_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5163:0: 'Erdos509.regular_unitPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5164:0: 'Erdos509.choose_regular_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5194:0: 'Erdos509.cover_inside_openFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5195:0: 'Erdos509.cover_closedLens_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5263:0: 'Erdos509.HasDiskCover.iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5264:0: 'Erdos509.HasDiskCover.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5265:0: 'Erdos509.HasDiskCover.of_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5266:0: 'Erdos509.HasDiskCover.of_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5267:0: 'Erdos509.HasDiskCover.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5304:0: 'Erdos509.merge_disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5347:0: 'Erdos509.HasDiskCover.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5372:0: 'Erdos509.connected_in_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5405:0: 'Erdos509.HasDiskCover.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5406:0: 'Erdos509.HasDiskCover.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5445:0: 'Erdos509.enclosing_center_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5471:0: 'Erdos509.enclosing_center_of_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5519:0: 'Erdos509.universal_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5558:0: 'Erdos509.finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5559:0: 'Erdos509.simultaneous_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5589:0: 'Erdos509.polynomialCovering_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5636:0: 'Erdos509.product_root_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5637:0: 'Erdos509.productBound_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5638:0: 'Erdos509.nonempty_rootIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5690:0: 'Erdos509.allocate_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5691:0: 'Erdos509.smaller_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5692:0: 'Erdos509.cover_from_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5738:0: 'Erdos509.cover_of_productSplit_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5739:0: 'Erdos509.cover_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5758:0: 'Erdos509.weak_cover_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5759:0: polynomialCovering_of_productSplit : ProductSplit → PolynomialCovering
+info: Erdos509.lean:5760:0: 'Erdos509.polynomialCovering_of_productSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5797:0: 'Erdos509.sum_re_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5798:0: 'Erdos509.rotate_to_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5838:0: 'Erdos509.split_from_far_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5858:0: 'Erdos509.productSplit_of_normalizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5859:0: 'Erdos509.polynomialCovering_of_normalizedSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5911:0: 'Erdos509.assign_closed_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5912:0: 'Erdos509.assign_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5965:0: 'Erdos509.isCompact_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5966:0: 'Erdos509.subset_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5967:0: 'Erdos509.isConnected_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5968:0: 'Erdos509.isCompact_slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:5969:0: 'Erdos509.continuous_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6033:0: 'Erdos509.sweep_iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6034:0: 'Erdos509.slab_eq_of_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6035:0: 'Erdos509.assign_swept_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6059:0: 'Erdos509.norm_sub_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6060:0: 'Erdos509.ProductBound.of_normZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6068:0: 'Erdos509.normalized_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6091:0: 'Erdos509.normalizedSplit_of_fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6092:0: polynomialCovering_of_fiberSplit : FiberSplit → PolynomialCovering
+info: Erdos509.lean:6093:0: 'Erdos509.polynomialCovering_of_fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6421:0: 'CenteredExclusion.vertical_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6686:0: 'CenteredExclusion.source_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6687:0: 'CenteredExclusion.whole_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6688:0: 'CenteredExclusion.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6838:0: 'CoveringAction.Column.slope_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6839:0: 'CoveringAction.Column.action_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6840:0: 'CoveringAction.Column.convex_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6841:0: 'CoveringAction.Column.convex_zero_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6842:0: 'CoveringAction.divergence_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6906:0: 'CoveringAction.hinge_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:6907:0: 'CoveringAction.integral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7088:0: 'CoveringAction.Column.curvature_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7089:0: 'CoveringAction.Column.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7090:0: 'CoveringAction.Column.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7091:0: 'CoveringAction.Column.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7231:0: 'LocalComparison.Sources.hinges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7232:0: 'LocalComparison.Sources.exterior_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7275:0: 'LocalComparison.Sources.on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7374:0: 'LocalComparison.energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7375:0: 'LocalComparison.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7376:0: 'LocalComparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7544:0: 'LocalComparison.Smooth.box_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7692:0: 'LocalComparison.Smooth.contDiffAt_Dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7693:0: 'LocalComparison.Smooth.contDiffAt_Dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7694:0: 'LocalComparison.Smooth.Dx_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7695:0: 'LocalComparison.Smooth.Dy_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7696:0: 'LocalComparison.Smooth.lap_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7828:0: 'LocalComparison.Smooth.weightQ_subharmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:7829:0: 'LocalComparison.Smooth.radQ_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8002:0: 'LocalComparison.Smooth.softLog_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8003:0: 'LocalComparison.Smooth.softLog_lap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8004:0: 'LocalComparison.Smooth.softLog_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8103:0: 'LocalComparison.Smooth.green_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8104:0: 'LocalComparison.Smooth.green_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8193:0: 'LocalComparison.Smooth.edges_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8328:0: 'LocalComparison.Smooth.massFlux_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8329:0: 'LocalComparison.Smooth.flux_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8425:0: 'LocalComparison.Smooth.softLog_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8537:0: 'LocalComparison.Smooth.Charge.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8538:0: 'LocalComparison.Smooth.Charge.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8539:0: 'LocalComparison.Smooth.Trial.energy_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8635:0: 'LocalComparison.Smooth.Charge.mean_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8636:0: 'LocalComparison.Smooth.pairing_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8716:0: 'LocalComparison.Smooth.Trial.interaction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8808:0: 'LocalComparison.Smooth.HasTrials.productBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8939:0: 'Erdos509.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8940:0: 'Erdos509.Alignment.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:8941:0: 'Erdos509.unswept_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9059:0: 'Erdos509.Alignment.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9189:0: 'Erdos509.Alignment.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9318:0: 'Erdos509.Alignment.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9426:0: 'Erdos509.Alignment.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9467:0: 'Erdos509.polynomial_from_sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9468:0: polynomial_from_sources : MarginSource → TrialConstruction → PolynomialCovering
+info: Erdos509.lean:9528:0: 'Erdos509.continuous_height_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9529:0: 'Erdos509.continuous_intLog_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9597:0: 'Erdos509.uniformMixture_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9598:0: 'Erdos509.uniformMixture_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9599:0: 'Erdos509.uniformMixture_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9600:0: 'Erdos509.uniformMixture_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9601:0: 'Erdos509.uniformMixture_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9602:0: 'Erdos509.uniformMixture_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9603:0: 'Erdos509.uniformMixture_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9669:0: 'Erdos509.segmentLaw_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9670:0: 'Erdos509.flatLaw_diffuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9671:0: 'Erdos509.flatLaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9672:0: 'Erdos509.shadow_segmentLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9673:0: 'Erdos509.segmentLaw_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9758:0: 'Erdos509.continuous_raw_segmentLaw_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9759:0: 'Erdos509.segmentLaw_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9760:0: 'Erdos509.raw_map_lineAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9761:0: 'Erdos509.restrict_segmentLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9762:0: 'Erdos509.restrict_flatLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9853:0: 'Erdos509.raw_segmentLaw_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9854:0: 'Erdos509.mix_flatLaw_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9855:0: 'Erdos509.lineAt_dist_add_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9856:0: 'Erdos509.height_le_log_of_add_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9857:0: 'Erdos509.flatLaw_ae_ne_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9963:0: 'Erdos509.raw_segmentFamily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9964:0: 'Erdos509.mix_shadow_segmentFamily_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9965:0: 'Erdos509.paperSource_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9966:0: 'Erdos509.average_lt_of_prod_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9967:0: 'Erdos509.shadow_segmentFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9968:0: 'Erdos509.center_shadow_segmentFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:9969:0: 'Erdos509.continuous_raw_segmentFamily_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10139:0: 'LocalComparison.Smooth.Family.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10140:0: 'LocalComparison.Smooth.Family.Dx_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10141:0: 'LocalComparison.Smooth.Family.lap_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10281:0: 'LocalComparison.FarField.kernel_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10282:0: 'LocalComparison.FarField.kernel_integrable_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10403:0: 'LocalComparison.FarField.potential_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10404:0: 'LocalComparison.FarField.bounded_sublevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10514:0: 'LocalComparison.Strip.strip_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10647:0: 'LocalComparison.Sources.potential_diff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10648:0: 'LocalComparison.Sources.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10649:0: 'LocalComparison.Sources.vertical_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10650:0: 'LocalComparison.Sources.zero_column_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10763:0: 'LocalComparison.Sources.projected_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10940:0: 'LocalComparison.Sources.exterior_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10941:0: 'LocalComparison.Sources.v_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:10942:0: 'LocalComparison.Sources.v_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11058:0: 'LocalComparison.Smooth.lap_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11059:0: 'LocalComparison.Smooth.family_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11194:0: 'LocalComparison.Sources.u_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11195:0: 'LocalComparison.Sources.v_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11196:0: 'LocalComparison.Sources.u_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11197:0: 'LocalComparison.Sources.v_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11198:0: 'LocalComparison.Sources.v_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11199:0: 'LocalComparison.Sources.gap_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11434:0: 'LocalComparison.Smooth.lap_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11435:0: 'LocalComparison.Smooth.lap_sqrad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11597:0: 'LocalComparison.Smooth.Ellipse.green_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11598:0: 'LocalComparison.Smooth.Ellipse.green_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11599:0: 'LocalComparison.Smooth.Ellipse.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11717:0: 'LocalComparison.Smooth.lap_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11718:0: 'LocalComparison.Smooth.lap_cosh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11719:0: 'LocalComparison.Smooth.Dxy_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11776:0: 'LocalComparison.Smooth.mixed_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11777:0: 'LocalComparison.Smooth.mixed_comm_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11824:0: 'LocalComparison.Smooth.Dx_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11825:0: 'LocalComparison.Smooth.Dy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11826:0: 'LocalComparison.Smooth.smoothAt_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11827:0: 'LocalComparison.Smooth.zero_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11943:0: 'LocalComparison.Smooth.determinant_of_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11944:0: 'LocalComparison.Smooth.Dxx_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11945:0: 'LocalComparison.Smooth.Dxy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:11946:0: 'LocalComparison.Smooth.Dyy_composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12231:0: 'LocalComparison.Smooth.InverseAt.low_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12232:0: 'LocalComparison.Smooth.InverseAt.high_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12367:0: 'LocalComparison.Smooth.Second.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12368:0: 'LocalComparison.Smooth.Second.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12369:0: 'LocalComparison.Smooth.Second.low_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12370:0: 'LocalComparison.Smooth.Second.high_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12458:0: 'LocalComparison.Smooth.Cut.lowMap_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12459:0: 'LocalComparison.Smooth.Cut.highMap_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12590:0: 'LocalComparison.Smooth.harmonic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12719:0: 'LocalComparison.Smooth.Joukowsky.source_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12840:0: 'LocalComparison.Sources.pull_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12841:0: 'LocalComparison.Sources.pull_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12985:0: 'LocalComparison.Smooth.Joukowsky.pole_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:12986:0: 'LocalComparison.Smooth.Joukowsky.factor_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13075:0: 'LocalComparison.Smooth.Joukowsky.exterior.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13076:0: 'LocalComparison.Smooth.Joukowsky.exterior.profile_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13173:0: 'LocalComparison.Sources.disk_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13332:0: 'LocalComparison.Smooth.Ellipse.level_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13333:0: 'LocalComparison.Smooth.Ellipse.level_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13462:0: 'LocalComparison.Sources.contours' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13529:0: 'LocalComparison.Smooth.Ellipse.focal_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13530:0: 'LocalComparison.Smooth.Ellipse.focal_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13613:0: 'LocalComparison.Smooth.Ellipse.green_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13614:0: 'LocalComparison.Smooth.Ellipse.green_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13702:0: 'LocalComparison.Sources.Uncut.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13703:0: 'LocalComparison.Sources.Uncut.det_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13704:0: 'LocalComparison.Sources.Uncut.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13785:0: 'LocalComparison.Smooth.Cut.splice_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13786:0: 'LocalComparison.Smooth.Cut.splice_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13787:0: 'LocalComparison.Smooth.Cut.splice_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13788:0: 'LocalComparison.Smooth.Cut.high_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13883:0: 'LocalComparison.Sources.Patch.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:13884:0: 'LocalComparison.Sources.Patch.affine_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14030:0: 'LocalComparison.Smooth.cut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14031:0: 'LocalComparison.Smooth.smooth_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14066:0: 'LocalComparison.Smooth.negDet_at_lower_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14067:0: 'LocalComparison.Smooth.smooth_affine_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14134:0: @glued_chart : ∀ {α : Type u_3} {β : Type u_4} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β] {μ : Measure α}
+  {ν : Measure β} {p : Sources μ ν} {F : Scalar} [IsFiniteMeasure ν] {c H : ℝ},
+  p.Model →
+    (∀ (z : Point), |z.1| ≤ 1 ∨ p.v z.1 0 ≤ z.2 → ∀ᶠ (w : Point) in 𝓝 z, ContDiffAt ℝ ∞ F w) →
+      (∀ (z : Point), |z.1| ≤ 1 ∨ p.v z.1 0 ≤ z.2 → H ≤ |z.1| ∨ H ≤ z.2 → F =ᶠ[𝓝 z] Cut.affine (μ.real univ) c) →
+        (∀ (x s : ℝ), |x| ≤ 1 → s ≤ p.v x 0 → F =ᶠ[𝓝 (x, s)] fun x => 0) →
+          (∀ (x s : ℝ), p.v x 0 < s → 0 ≤ negDet F (x, s)) →
+            (∀ z ∉ slit, 0 ≤ composed F p.vPt z * lap (composed F p.vPt) z) → Nonempty (p.Chart c)
+info: Erdos509.lean:14135:0: 'LocalComparison.Sources.glued_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14197:0: 'LocalComparison.Sources.green_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14262:0: 'LocalComparison.Smooth.Cut.low_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14263:0: 'LocalComparison.Smooth.Cut.high_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14351:0: 'LocalComparison.Sources.Patch.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14352:0: 'LocalComparison.Sources.Patch.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14353:0: 'LocalComparison.Sources.Patch.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14354:0: 'LocalComparison.Sources.Patch.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14447:0: 'LocalComparison.Smooth.vertical_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14582:0: 'LocalComparison.Sources.squared_inverse_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14583:0: 'LocalComparison.Sources.squared_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14679:0: 'LocalComparison.Sources.green_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14774:0: 'LocalComparison.Smooth.UncutMap.physical_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14809:0: 'LocalComparison.Sources.uncut_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14944:0: 'LocalComparison.Smooth.Ellipse.neglog_yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14945:0: 'LocalComparison.Smooth.Ellipse.level_yy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:14946:0: 'LocalComparison.Smooth.Ellipse.level_xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15045:0: 'LocalComparison.Smooth.Ellipse.kern_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15046:0: 'LocalComparison.Smooth.Ellipse.tangent_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15131:0: 'LocalComparison.Smooth.Ellipse.tangent_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15132:0: 'LocalComparison.Smooth.Ellipse.level_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15198:0: 'LocalComparison.Smooth.Ellipse.high_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15199:0: @high_exists : ∀ {m : ℝ},
+  0 < m →
+    ∀ (σ : Measure ℝ) [IsFiniteMeasure σ], (∀ᵐ (a : ℝ) ∂σ, |a| ≤ 1) → ∀ {η : ℝ}, 0 < η → η ≤ 1 → ∃ T ρ, High m σ η T ρ
+info: Erdos509.lean:15309:0: 'LocalComparison.Smooth.prim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15310:0: 'LocalComparison.Smooth.smooth_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15311:0: 'LocalComparison.Smooth.Dy_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15312:0: 'LocalComparison.Smooth.sub_eq_of_Dy_Dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15422:0: 'LocalComparison.Smooth.Action.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15423:0: 'LocalComparison.Smooth.Action.dy_dy_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15577:0: 'LocalComparison.Smooth.Action.Exterior.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15578:0: 'LocalComparison.Smooth.Action.Exterior.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15579:0: 'LocalComparison.Smooth.Action.Exterior.J_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15703:0: 'LocalComparison.Smooth.Action.smooth_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15704:0: 'LocalComparison.Smooth.Action.smooth_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15780:0: 'LocalComparison.Sources.Chart.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15781:0: 'LocalComparison.Sources.Chart.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15863:0: 'LocalComparison.Sources.strip_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15864:0: 'LocalComparison.Sources.defect_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:15905:0: 'LocalComparison.Sources.Chart.primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16062:0: 'LocalComparison.Sources.Primitives.density_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16063:0: 'LocalComparison.Sources.Primitives.flow_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16064:0: 'LocalComparison.Sources.Primitives.flow_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16065:0: 'LocalComparison.Sources.Primitives.density_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16066:0: 'LocalComparison.Sources.Primitives.density_at_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16120:0: 'LocalComparison.Sources.Primitives.energy_on_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16121:0: 'LocalComparison.Sources.Primitives.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16224:0: 'LocalComparison.Smooth.source_gradient_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16225:0: 'LocalComparison.Smooth.source_value_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16303:0: 'LocalComparison.Smooth.RadialEstimate.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16304:0: 'LocalComparison.Smooth.sourcePotential_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16323:0: 'LocalComparison.Sources.radial_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16324:0: 'LocalComparison.Sources.radial_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16383:0: 'LocalComparison.Sources.Chart.affine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16498:0: 'LocalComparison.Sources.Primitives.vanishingFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16583:0: 'LocalComparison.Smooth.VanishingFlux.edges_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16624:0: @trial_of_primitives : ∀ {α : Type u_1} {β : Type u_2} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β]
+  {μ : Measure α} {ν : Measure β} [IsFiniteMeasure μ] [IsFiniteMeasure ν] {p : Sources μ ν} {c : ℝ} {S : Set Point}
+  (a : p.Chart c),
+  p.Model →
+    p.Planar S → ∀ (b : Primitives a), Integrable b.Φ plane → ∫ (z : ℝ × ℝ), b.Φ z ∂plane ≤ 0 → Nonempty (Trial S c)
+info: Erdos509.lean:16625:0: 'LocalComparison.Sources.Chart.trial_of_primitives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16677:0: 'LocalComparison.Sources.chart_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16678:0: 'LocalComparison.Sources.hasTrials' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16715:0: 'Erdos509.trialConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16716:0: 'Erdos509.fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16717:0: 'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16718:0: 'Erdos509.polynomial_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16719:0: theorem Erdos509.erdos_509 : PolynomialCovering :=
+polynomialCovering_of_fiberSplit fiberSplit
+info: Erdos509.lean:16720:0: polynomial_covering : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k ≤ p.natDegree,
+            ∃ c r,
+              (∀ (i : Fin k), 0 < r i) ∧
+                ∑ i, r i < 2 * ε ∧
+                  ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, z ∈ Metric.closedBall (c i) (r i)
+info: Erdos509.lean:16772:0: def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : ℂ[X]),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((eval z p).re ^ 2 + (eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+info: Erdos509.lean:16773:0: Erdos509.polynomialCovering_literal_iff : PolynomialCovering ↔ LiteralCovering
+info: Erdos509.lean:16774:0: 'Erdos509.polynomialCovering_literal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16817:0: 'Erdos509.polynomialCovering_root_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16913:0: 'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16945:0: def Erdos509.closedSublevel : Polynomial ℂ → ℝ → Set ℂ :=
+fun p ε => {z | ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree}
+info: Erdos509.lean:16946:0: def Erdos509.HasDiskCover : Set ℂ → ℕ → ℝ → Prop :=
+fun K n budget =>
+  ∃ k ≤ n, ∃ c r, (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < budget ∧ ∀ z ∈ K, ∃ i, z ∈ Metric.closedBall (c i) (r i)
+info: Erdos509.lean:16947:0: def Erdos509.PolynomialCovering : Prop :=
+∀ (p : Polynomial ℂ),
+  p.Monic → 1 ≤ p.natDegree → ∀ (ε : ℝ), 0 < ε → HasDiskCover (closedSublevel p ε) p.natDegree (2 * ε)
+info: Erdos509.lean:16948:0: def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : Polynomial ℂ),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((Polynomial.eval z p).re ^ 2 + (Polynomial.eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+info: Erdos509.lean:16949:0: def Erdos509.RootCovering : Prop :=
+∀ (n : ℕ),
+  0 < n →
+    ∀ (a : Fin n → ℂ) (ε : ℝ),
+      0 < ε →
+        ∃ k,
+          0 < k ∧
+            k ≤ n ∧
+              ∃ c r,
+                (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ∏ i, ‖z - a i‖ ≤ ε ^ n → ∃ i, ‖z - c i‖ ≤ r i
+info: Erdos509.lean:16950:0: polynomial_covering_norm : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k,
+            1 ≤ k ∧
+              k ≤ p.natDegree ∧
+                ∃ c r,
+                  (∀ (i : Fin k), 0 < r i) ∧
+                    ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, ‖z - c i‖ ≤ r i
+info: Erdos509.lean:16951:0: unit_scale_sharp : ∀ C < 2,
+  ∃ p,
+    p.Monic ∧
+      1 ≤ p.natDegree ∧
+        ∀ (k : ℕ) (c : Fin k → ℂ) (r : Fin k → ℝ),
+          (∀ (i : Fin k), 0 < r i) → (∀ z ∈ closedSublevel p 1, ∃ i, z ∈ Metric.closedBall (c i) (r i)) → C < ∑ i, r i
+info: Erdos509.lean:16952:0: 'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16953:0: 'Erdos509.polynomial_covering_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16954:0: 'Erdos509.root_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16955:0: 'Erdos509.polynomial_covering_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:16956:0: 'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6471/6475] Ran Erdos509:irArts
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Stieltjes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.LevyProkhorovMetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyPathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.Ring.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Radon` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Arcosh` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.DerivativeTest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6473/6475] Built Official509 (3.5s)
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Stieltjes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.LevyProkhorovMetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyPathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.Ring.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Radon` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Arcosh` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.DerivativeTest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Stieltjes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.LevyProkhorovMetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyPathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.Ring.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Radon` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Arcosh` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.DerivativeTest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Official509.lean:97:0: 'Erdos509.Official.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Official509.lean:98:0: 'Erdos509.Official.erdos_509_Cartan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Official509.lean:99:0: 'Erdos509.Official.erdos_509_Pommerenke_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Official509.lean:100:0: 'Erdos509.Official.erdos_509_Pommerenke_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Official509.lean:101:0: erdos_509 : ∀ (f : ℂ[X]), f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+⚠ [6474/6475] Ran Official509:irArts
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Stieltjes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.LevyProkhorovMetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyPathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.Ring.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Radon` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Arcosh` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.DerivativeTest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.Polynomial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Stieltjes` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Layercake` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Probability.Distributions.Cauchy` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Function` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.LevyProkhorovMetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Support` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Jensen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.NegMulLog` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Complex.OpenMapping` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Topology.Connected.LocallyPathConnected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Circle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.Ring.GeomSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Order.Interval.Set.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Sigma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Radon` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.FDeriv.Symmetric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Convex.SpecificFunctions.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ParametricIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.Arcosh` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.ContDiff.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.DerivativeTest` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.SpecialFunctions.SmoothTransition` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Geometry.Manifold.PartitionOfUnity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos509.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6475 jobs).

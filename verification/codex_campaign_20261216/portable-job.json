@@ -1,0 +1,20 @@
+{
+  "start": "2026-12-16T18:30:42.581982+00:00",
+  "cmd": [
+    "lean",
+    "-j1",
+    "-R",
+    "<CAMPAIGN>/verify/portable",
+    "-o",
+    "<CAMPAIGN>/verify/portable/lib/Erdos509.olean",
+    "<CAMPAIGN>/verify/portable/Erdos509.lean"
+  ],
+  "source": "96e0f7d5a33f5e2cd0ff8522215152093911ab18f91c69f5c185ec36817b13a8",
+  "pid": 10,
+  "limit": 1800,
+  "exit": 0,
+  "same": true,
+  "elapsed": 257.22,
+  "end": "2026-12-16T18:35:05.257561+00:00",
+  "olean": "a441c52ef0bee895f23f916369bd9db2d611ed611c3ecec029463d46cf025bd6"
+}

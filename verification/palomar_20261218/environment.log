@@ -1,0 +1,11 @@
+date: 2026-12-18T00:45:14+08:00
+Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+lean: Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+lake: Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+bwrap: bubblewrap 0.9.0
+Python 3.13.11
+ruby 3.2.3 (2024-01-18 revision 52bb2ac0a6) [x86_64-linux-gnu]
+8
+               total        used        free      shared  buff/cache   available
+Mem:            7840         992        4947           3        2094        6847
+C:\             953G  918G   35G  97% /mnt/c

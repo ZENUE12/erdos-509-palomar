@@ -1,0 +1,1778 @@
+{
+  "Target": {
+    "file": "work/Target.lean",
+    "sha256": "10b628a7c2c810e1abf4d2a9f3a000729b8d794237942b60065423c041e267bd",
+    "local": [],
+    "imports": [
+      "Mathlib.Analysis.Complex.Polynomial.Basic",
+      "Mathlib.Topology.MetricSpace.Basic"
+    ],
+    "lines": 23
+  },
+  "Certificate": {
+    "file": "work/Certificate.lean",
+    "sha256": "3e5b05069fb2f073bad747eb5a54925b74117a2ce988d43b8ebc994342a9d3b8",
+    "local": [
+      "Target"
+    ],
+    "imports": [
+      "Target",
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+    ],
+    "lines": 29
+  },
+  "Normalized": {
+    "file": "work/Normalized.lean",
+    "sha256": "c7201edd30b66bc8adc484e1d33b52b35985b839b0471d8dce1158f5e3a5677f",
+    "local": [
+      "Certificate"
+    ],
+    "imports": [
+      "Certificate"
+    ],
+    "lines": 20
+  },
+  "Fiber": {
+    "file": "work/Fiber.lean",
+    "sha256": "2013d32485b8a68293d2770875a6b85ad1870463ebacbd34f2cf67b7d573857f",
+    "local": [
+      "Normalized"
+    ],
+    "imports": [
+      "Normalized"
+    ],
+    "lines": 30
+  },
+  "Obstacle": {
+    "file": "inputs/preR1/Obstacle.lean",
+    "sha256": "f566c325f02d0f83a2923a59c6d80385ce7df4c0ea41694c731bc3d17073f512",
+    "local": [],
+    "imports": [
+      "Mathlib.Analysis.Convex.Deriv",
+      "Mathlib.MeasureTheory.Measure.Stieltjes",
+      "Mathlib.MeasureTheory.Integral.Layercake",
+      "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "Mathlib.MeasureTheory.Integral.Prod",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+      "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+      "Mathlib.Probability.Distributions.Cauchy",
+      "Mathlib.Analysis.Convex.Function",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "lines": 1369
+  },
+  "Kernel": {
+    "file": "work/Kernel.lean",
+    "sha256": "532c989c0945a3784843a62658080081efde5fdfebdd0f07711a8cc2d539d359",
+    "local": [
+      "Obstacle"
+    ],
+    "imports": [
+      "Obstacle"
+    ],
+    "lines": 121
+  },
+  "HeightAverage": {
+    "file": "work/HeightAverage.lean",
+    "sha256": "37bf62f7d94d12b60e693e2bc5fbe36b64a092a93f44bc2e93f5c7906825affe",
+    "local": [
+      "Kernel"
+    ],
+    "imports": [
+      "Kernel"
+    ],
+    "lines": 75
+  },
+  "MixedAverage": {
+    "file": "work/MixedAverage.lean",
+    "sha256": "5dd21f8604a2caf493fd6d201e88a9444f693213bc4a8373a413b8935bbe25e0",
+    "local": [
+      "HeightAverage"
+    ],
+    "imports": [
+      "HeightAverage"
+    ],
+    "lines": 74
+  },
+  "MeanLog": {
+    "file": "work/MeanLog.lean",
+    "sha256": "cccb881dc574f1db4442c88e28a83decfe0fe48511e4cab762caee7df3663ec8",
+    "local": [
+      "MixedAverage"
+    ],
+    "imports": [
+      "MixedAverage"
+    ],
+    "lines": 84
+  },
+  "RecoverLog": {
+    "file": "work/RecoverLog.lean",
+    "sha256": "3b19fe984697d3277d0f3c28121b8e9d159f9fe35daa22e4ffade5769c656559",
+    "local": [
+      "MeanLog"
+    ],
+    "imports": [
+      "MeanLog"
+    ],
+    "lines": 115
+  },
+  "TruePotential": {
+    "file": "work/TruePotential.lean",
+    "sha256": "4f708d9d179f2d1ee0d9cebf54b86e5919e31560a1232b1c11366f6af97d2dd9",
+    "local": [
+      "RecoverLog"
+    ],
+    "imports": [
+      "RecoverLog"
+    ],
+    "lines": 97
+  },
+  "MatchWeak": {
+    "file": "matching/MatchWeak.lean",
+    "sha256": "2c31acf2c5229f23a2bcde5f446c12b46b5d4a80a60460023ffe52825042ca02",
+    "local": [
+      "Obstacle"
+    ],
+    "imports": [
+      "Obstacle",
+      "Mathlib.MeasureTheory.Measure.Prokhorov",
+      "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric"
+    ],
+    "lines": 119
+  },
+  "ObstacleLimit": {
+    "file": "work/ObstacleLimit.lean",
+    "sha256": "ad08b151d8bf6c25d9b27d96c99a31f791c1315e53d2a7f2cd74616a82a87ffb",
+    "local": [
+      "TruePotential",
+      "MatchWeak"
+    ],
+    "imports": [
+      "TruePotential",
+      "MatchWeak"
+    ],
+    "lines": 106
+  },
+  "RealObstacle": {
+    "file": "work/RealObstacle.lean",
+    "sha256": "d67f9939b97be6796f54bef29ec22ef6fc56cb1d0f96a5e5f8bffdf4e722a431",
+    "local": [
+      "ObstacleLimit"
+    ],
+    "imports": [
+      "ObstacleLimit"
+    ],
+    "lines": 85
+  },
+  "FlatBarrier": {
+    "file": "work/FlatBarrier.lean",
+    "sha256": "3581ebbb4147b672b9bbc17b06576f7a3b23bef466544f2ea9f241dcceba170a",
+    "local": [
+      "RealObstacle"
+    ],
+    "imports": [
+      "RealObstacle"
+    ],
+    "lines": 97
+  },
+  "ExistReal": {
+    "file": "work/ExistReal.lean",
+    "sha256": "047faf7688765395387e31b87be4dc5c1c60fe6b5160ff15c1a253559957927a",
+    "local": [
+      "FlatBarrier"
+    ],
+    "imports": [
+      "FlatBarrier"
+    ],
+    "lines": 88
+  },
+  "PaperSource": {
+    "file": "work/PaperSource.lean",
+    "sha256": "4a89fbaca2a86704d43b2b4c3b191cc3724c139696d5d62ebbfb065af335bfec",
+    "local": [
+      "Fiber",
+      "ExistReal"
+    ],
+    "imports": [
+      "Fiber",
+      "ExistReal"
+    ],
+    "lines": 31
+  },
+  "MatchConvex": {
+    "file": "matching/MatchConvex.lean",
+    "sha256": "408162b8f263eb08bbf19f2aaeaaf4d3d7967d5824a7c9f244764c2abbbb72ef",
+    "local": [
+      "Obstacle"
+    ],
+    "imports": [
+      "Obstacle"
+    ],
+    "lines": 209
+  },
+  "MatchGap": {
+    "file": "matching/MatchGap.lean",
+    "sha256": "e78a1d7cb0f7e24cb8f4614c6536a656665a3576de4c5f7b7a455b0d4d2eca70",
+    "local": [
+      "MatchConvex"
+    ],
+    "imports": [
+      "MatchConvex",
+      "Mathlib.MeasureTheory.Measure.Support"
+    ],
+    "lines": 213
+  },
+  "MatchIntervals": {
+    "file": "matching/MatchIntervals.lean",
+    "sha256": "5192beac139c2c5a1a8686bdcf00d56c5f1de1e0bd52c38fd74e123b6d112576",
+    "local": [
+      "MatchGap"
+    ],
+    "imports": [
+      "MatchGap"
+    ],
+    "lines": 100
+  },
+  "MatchOpen": {
+    "file": "matching/MatchOpen.lean",
+    "sha256": "fb932a1b21b8fcbea6b9b6785544f3eb30344987f4a53c81509ad9dda707bf48",
+    "local": [
+      "MatchIntervals"
+    ],
+    "imports": [
+      "MatchIntervals",
+      "Mathlib.Topology.Connected.LocallyConnected",
+      "Mathlib.Analysis.Convex.Jensen"
+    ],
+    "lines": 139
+  },
+  "MatchClosed": {
+    "file": "matching/MatchClosed.lean",
+    "sha256": "bf7b6bc6c35431eabf5f74ba32fe6c1aaec667c563030d81dc765167d21e7734",
+    "local": [
+      "MatchOpen"
+    ],
+    "imports": [
+      "MatchOpen"
+    ],
+    "lines": 116
+  },
+  "MatchComponents": {
+    "file": "matching/MatchComponents.lean",
+    "sha256": "6abd617dda56359a89ddc0a1bbda5a0746d7a0a98e596357b38cc7fabaf968ea",
+    "local": [
+      "MatchClosed"
+    ],
+    "imports": [
+      "MatchClosed"
+    ],
+    "lines": 66
+  },
+  "MatchArcBasic": {
+    "file": "matching/MatchArcBasic.lean",
+    "sha256": "e39e59381f8e12161a13795ad3a5a7331a977dd3d5b5cda75cc454f1bf67a0f5",
+    "local": [
+      "Obstacle"
+    ],
+    "imports": [
+      "Obstacle",
+      "Mathlib.Analysis.SpecialFunctions.Integrals.Log",
+      "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic"
+    ],
+    "lines": 147
+  },
+  "MatchArcKernel": {
+    "file": "matching/MatchArcKernel.lean",
+    "sha256": "7734c23dbc4b361b6e21c6d7ba6cc78e9d54a04b488c2d0c81841b07a40d628d",
+    "local": [
+      "MatchArcBasic"
+    ],
+    "imports": [
+      "MatchArcBasic"
+    ],
+    "lines": 136
+  },
+  "MatchArcFubini": {
+    "file": "matching/MatchArcFubini.lean",
+    "sha256": "5ba64860b6d99de66ff1ff65ebdd263f237407202d2b60f5346d96d5ad2b148a",
+    "local": [
+      "MatchArcKernel"
+    ],
+    "imports": [
+      "MatchArcKernel"
+    ],
+    "lines": 186
+  },
+  "MatchCompress": {
+    "file": "matching/MatchCompress.lean",
+    "sha256": "66cd919d431da94aa8731d4705620de0b416101755dc84ae9b66bb30b9fd7007",
+    "local": [
+      "MatchComponents",
+      "MatchArcFubini"
+    ],
+    "imports": [
+      "MatchComponents",
+      "MatchArcFubini"
+    ],
+    "lines": 83
+  },
+  "MatchLength": {
+    "file": "matching/MatchLength.lean",
+    "sha256": "2d89f03d0d74c14f359d8f506a6963ee4c9eec70cb566b83e7b71100d6383b31",
+    "local": [
+      "MatchCompress"
+    ],
+    "imports": [
+      "MatchCompress"
+    ],
+    "lines": 91
+  },
+  "MatchEndpoints": {
+    "file": "matching/MatchEndpoints.lean",
+    "sha256": "c029ffba1199df7f73984e6fd7a5b65b23eb1692fe57ccebee10ff9b9bd26c75",
+    "local": [
+      "ObstacleLimit",
+      "MatchLength"
+    ],
+    "imports": [
+      "ObstacleLimit",
+      "MatchLength"
+    ],
+    "lines": 119
+  },
+  "MatchPotential": {
+    "file": "matching/MatchPotential.lean",
+    "sha256": "7e23a0632233466e6c8df1f3004f732af31539cb0d7aba2d7234591ef5e44300",
+    "local": [
+      "MatchEndpoints"
+    ],
+    "imports": [
+      "MatchEndpoints"
+    ],
+    "lines": 128
+  },
+  "AuditSimilarity": {
+    "file": "audit/AuditSimilarity.lean",
+    "sha256": "b7dec601467a84df8f58491f2f367d36c660e1b67afd43ccfb5b66e5b40f1707",
+    "local": [
+      "Normalized"
+    ],
+    "imports": [
+      "Normalized"
+    ],
+    "lines": 53
+  },
+  "AuditMargin": {
+    "file": "audit/AuditMargin.lean",
+    "sha256": "6e8e7c590c1f022b5534869db0f9a295f26a70903e197f24ef805bb2aa30edd0",
+    "local": [
+      "AuditSimilarity"
+    ],
+    "imports": [
+      "AuditSimilarity"
+    ],
+    "lines": 49
+  },
+  "AuditStatement": {
+    "file": "audit/AuditStatement.lean",
+    "sha256": "953677da46b110d419b00372983c49ecb7344915ab1d81435d5f30164db8717e",
+    "local": [
+      "Target"
+    ],
+    "imports": [
+      "Target"
+    ],
+    "lines": 36
+  },
+  "AuditScale": {
+    "file": "audit/AuditScale.lean",
+    "sha256": "c0b76a3e5172096421a31ddeea2f714969d79ca473d95ac0ae84f9435f3f8661",
+    "local": [
+      "AuditStatement"
+    ],
+    "imports": [
+      "AuditStatement"
+    ],
+    "lines": 76
+  },
+  "AuditPoly": {
+    "file": "audit/AuditPoly.lean",
+    "sha256": "25690449cc0936223d4eebc80d14c2ea9a137b91ce64660a51b24bb67a89913b",
+    "local": [
+      "AuditScale"
+    ],
+    "imports": [
+      "AuditScale",
+      "Mathlib.Analysis.Complex.OpenMapping",
+      "Mathlib.Topology.Connected.LocallyConnected"
+    ],
+    "lines": 113
+  },
+  "AuditCut": {
+    "file": "audit/AuditCut.lean",
+    "sha256": "714e7387caa591d06d9622184e8fb8f7914b042d40e94b02da6a8a75f2a9e17d",
+    "local": [
+      "AuditPoly"
+    ],
+    "imports": [
+      "AuditPoly",
+      "Mathlib.Topology.Connected.LocallyPathConnected",
+      "Mathlib.Analysis.InnerProductSpace.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Complex.Circle"
+    ],
+    "lines": 159
+  },
+  "AuditPower": {
+    "file": "audit/AuditPower.lean",
+    "sha256": "d0dfa3378f688c7668e8057d0bd58305022ffb00f4d8717b3a489eb3a170f56d",
+    "local": [
+      "AuditCut"
+    ],
+    "imports": [
+      "AuditCut",
+      "Mathlib.Algebra.Ring.GeomSum",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "lines": 118
+  },
+  "AuditRegular": {
+    "file": "audit/AuditRegular.lean",
+    "sha256": "ee785389b47e4ec75d58b0d072f472b388f9284604ccc52b1a075f6828528fb2",
+    "local": [
+      "AuditPower"
+    ],
+    "imports": [
+      "AuditPower",
+      "Mathlib.Order.Interval.Set.Infinite",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+    ],
+    "lines": 80
+  },
+  "AuditDisk": {
+    "file": "audit/AuditDisk.lean",
+    "sha256": "ccad055ec8e6e05c9c4db669643448ab73d0eedff3eed4ad047e8fe23a828a22",
+    "local": [
+      "Target"
+    ],
+    "imports": [
+      "Target",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Sigma"
+    ],
+    "lines": 69
+  },
+  "AuditMerge": {
+    "file": "audit/AuditMerge.lean",
+    "sha256": "0386f9ba98002bd14dafe1ea915626b3564a1b2b61c574dc8a140cff640f600a",
+    "local": [
+      "AuditDisk"
+    ],
+    "imports": [
+      "AuditDisk"
+    ],
+    "lines": 133
+  },
+  "AuditHelly": {
+    "file": "audit/AuditHelly.lean",
+    "sha256": "d485e3fe4f39efd8fb3b7dde1c5501cfdd13fb8594581eddb16e0d3f25a0646a",
+    "local": [
+      "AuditMerge"
+    ],
+    "imports": [
+      "AuditMerge",
+      "Mathlib.Analysis.Convex.Radon"
+    ],
+    "lines": 149
+  },
+  "AuditAssembly": {
+    "file": "audit/AuditAssembly.lean",
+    "sha256": "5ddc2a74607cdb7b04c0659a001c7431dc3643e4f5fb5bfbfd637f44241f1813",
+    "local": [
+      "AuditRegular",
+      "AuditHelly"
+    ],
+    "imports": [
+      "AuditRegular",
+      "AuditHelly"
+    ],
+    "lines": 26
+  },
+  "AuditProduct": {
+    "file": "audit/AuditProduct.lean",
+    "sha256": "6fa227e94dfcc8389248ee632c2e85021026293b2d2e29157b9d0d60ad59e104",
+    "local": [
+      "AuditPoly",
+      "Certificate"
+    ],
+    "imports": [
+      "AuditPoly",
+      "Certificate"
+    ],
+    "lines": 45
+  },
+  "AuditInduction": {
+    "file": "audit/AuditInduction.lean",
+    "sha256": "78812d55b239dfdaee3bf1d693ac14362e9e4e45134bac5a4a92da238031a3d4",
+    "local": [
+      "AuditAssembly",
+      "AuditProduct"
+    ],
+    "imports": [
+      "AuditAssembly",
+      "AuditProduct"
+    ],
+    "lines": 118
+  },
+  "AuditOrient": {
+    "file": "audit/AuditOrient.lean",
+    "sha256": "d88184ce9f75acf61bb03723ec71f1164975b4328d7d3d6ad44953dd4550110e",
+    "local": [
+      "AuditMargin",
+      "AuditInduction"
+    ],
+    "imports": [
+      "AuditMargin",
+      "AuditInduction"
+    ],
+    "lines": 95
+  },
+  "AuditAssign": {
+    "file": "audit/AuditAssign.lean",
+    "sha256": "582f2444d5e7c86c42f99c91d06157e3dd73cdaf8991f4a13251f3d1ae44f607",
+    "local": [
+      "AuditOrient"
+    ],
+    "imports": [
+      "AuditOrient"
+    ],
+    "lines": 48
+  },
+  "AuditFiberBasics": {
+    "file": "audit/AuditFiberBasics.lean",
+    "sha256": "4ae0ebbf51a77ff7b5a284b61e15e0195b5727ea13bc4fb7fdc6b31982bf29fc",
+    "local": [
+      "Fiber"
+    ],
+    "imports": [
+      "Fiber"
+    ],
+    "lines": 52
+  },
+  "AuditSweep": {
+    "file": "audit/AuditSweep.lean",
+    "sha256": "d02e0526fb123593a0f90bd683ba7e742c4e58632b892f91c36406bd0a0dca0a",
+    "local": [
+      "AuditAssign",
+      "AuditFiberBasics"
+    ],
+    "imports": [
+      "AuditAssign",
+      "AuditFiberBasics"
+    ],
+    "lines": 62
+  },
+  "AuditFiber": {
+    "file": "audit/AuditFiber.lean",
+    "sha256": "5f4f2fac1b02122af8c81c7fd99e9c9d26d8c4bea8357fbc3c432b1e352ba02d",
+    "local": [
+      "AuditSweep"
+    ],
+    "imports": [
+      "AuditSweep"
+    ],
+    "lines": 53
+  },
+  "Comparison": {
+    "file": "inputs/preR1/Comparison.lean",
+    "sha256": "db29ba202462fb3f0f45535eb8179e86c809250876cf80704060fa32b9c39597",
+    "local": [],
+    "imports": [
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Analysis.Convex.Deriv",
+      "Mathlib.Analysis.Convex.Continuous",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+      "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv",
+      "Mathlib.MeasureTheory.Integral.Prod",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+      "Mathlib.Tactic.LinearCombination",
+      "Mathlib.Tactic.Positivity",
+      "Mathlib.MeasureTheory.Integral.IntegralEqImproper",
+      "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap"
+    ],
+    "lines": 1292
+  },
+  "ColData": {
+    "file": "columns/ColData.lean",
+    "sha256": "d9925bcc64b9a53e245daf15b65f90803ea07f2c7f4dcf62d209bbf281bea00c",
+    "local": [
+      "Comparison"
+    ],
+    "imports": [
+      "Comparison"
+    ],
+    "lines": 85
+  },
+  "GreenBox": {
+    "file": "work/GreenBox.lean",
+    "sha256": "58b671677ed82327303ff967446170643af157cd2dde975c652dd01ed0ca21ca",
+    "local": [
+      "ColData"
+    ],
+    "imports": [
+      "ColData"
+    ],
+    "lines": 72
+  },
+  "ColDeriv": {
+    "file": "columns/ColDeriv.lean",
+    "sha256": "1e60947a27a2dd92628e727a214283f7a25c46751c30b276d5be5176d1b7f897",
+    "local": [
+      "ColData"
+    ],
+    "imports": [
+      "ColData",
+      "Mathlib.Analysis.Calculus.FDeriv.Symmetric"
+    ],
+    "lines": 151
+  },
+  "RadialProfile": {
+    "file": "work/RadialProfile.lean",
+    "sha256": "2adeb64687e67ed892acf3e2765c644deb5e67e4a54f8a7ca415a63241f537f6",
+    "local": [
+      "GreenBox",
+      "ColDeriv"
+    ],
+    "imports": [
+      "GreenBox",
+      "ColDeriv"
+    ],
+    "lines": 126
+  },
+  "RadialLog": {
+    "file": "work/RadialLog.lean",
+    "sha256": "d368eef968c69d94b160d1c542614762b862e96b3b2a0c424dc094e701b256f0",
+    "local": [
+      "RadialProfile"
+    ],
+    "imports": [
+      "RadialProfile"
+    ],
+    "lines": 170
+  },
+  "GreenPair": {
+    "file": "work/GreenPair.lean",
+    "sha256": "0c23f19f67b0b931fe13311f1738727f1f0ae6143682b66333d453c083122a35",
+    "local": [
+      "GreenBox",
+      "ColDeriv"
+    ],
+    "imports": [
+      "GreenBox",
+      "ColDeriv"
+    ],
+    "lines": 96
+  },
+  "BoundaryFlux": {
+    "file": "work/BoundaryFlux.lean",
+    "sha256": "474b57bc76aeb273948ddd97f5fdc8d0dd16a584be40c065e7d6cf285fd81ea4",
+    "local": [
+      "RadialLog",
+      "GreenPair"
+    ],
+    "imports": [
+      "RadialLog",
+      "GreenPair"
+    ],
+    "lines": 85
+  },
+  "FluxLimit": {
+    "file": "work/FluxLimit.lean",
+    "sha256": "fea490042e46aca40c06fde83902180bd53d94a12f8bc368df1226375c954623",
+    "local": [
+      "BoundaryFlux"
+    ],
+    "imports": [
+      "BoundaryFlux"
+    ],
+    "lines": 131
+  },
+  "RadialTails": {
+    "file": "work/RadialTails.lean",
+    "sha256": "1ea871e4fcd4a12e3614fcac9f7322076e489dfd980c3454e7a9752052789f83",
+    "local": [
+      "FluxLimit"
+    ],
+    "imports": [
+      "FluxLimit"
+    ],
+    "lines": 91
+  },
+  "GreenCharge": {
+    "file": "work/GreenCharge.lean",
+    "sha256": "74c3ea2c4b487e20e8633d8129fc43c6e49780d01e9b43807aac5e10a0ef0dd8",
+    "local": [
+      "RadialTails"
+    ],
+    "imports": [
+      "RadialTails"
+    ],
+    "lines": 109
+  },
+  "ChargeMean": {
+    "file": "work/ChargeMean.lean",
+    "sha256": "260dfa7ab80825473647bd50bbf8b5101353ee79449f6c19165e4569276b3942",
+    "local": [
+      "GreenCharge"
+    ],
+    "imports": [
+      "GreenCharge"
+    ],
+    "lines": 92
+  },
+  "DiscreteEnergy": {
+    "file": "work/DiscreteEnergy.lean",
+    "sha256": "621a7b8dfa0b2463a7102195d42cf45eb348c412862a82b5543f66c77d66561f",
+    "local": [
+      "ChargeMean"
+    ],
+    "imports": [
+      "ChargeMean"
+    ],
+    "lines": 75
+  },
+  "TrialProduct": {
+    "file": "work/TrialProduct.lean",
+    "sha256": "5af9e40ca9dcee33ac5974d23feb2cb0141e947e18371e1a0638dadc48ca24f4",
+    "local": [
+      "DiscreteEnergy",
+      "Certificate"
+    ],
+    "imports": [
+      "DiscreteEnergy",
+      "Certificate"
+    ],
+    "lines": 88
+  },
+  "Alignment": {
+    "file": "work/Alignment.lean",
+    "sha256": "0ae51e1fb0dcd049d94a5e2dfc2404ac3953280cd2aec5ad8b6453e6025dafa9",
+    "local": [
+      "PaperSource",
+      "MatchPotential",
+      "AuditFiber",
+      "TrialProduct"
+    ],
+    "imports": [
+      "PaperSource",
+      "MatchPotential",
+      "AuditFiber",
+      "TrialProduct"
+    ],
+    "lines": 131
+  },
+  "ProjectionGap": {
+    "file": "work/ProjectionGap.lean",
+    "sha256": "30a41b8a7d0e0eaf8277cd53e4dbdb369282aeaa11c5f6d85e0b969f5b5bf923",
+    "local": [
+      "Alignment"
+    ],
+    "imports": [
+      "Alignment",
+      "Mathlib.Analysis.Convex.SpecificFunctions.Basic"
+    ],
+    "lines": 114
+  },
+  "LocalPair": {
+    "file": "work/LocalPair.lean",
+    "sha256": "aa197bd5602331cce3d085321572680f985a613772367561885a85797801e37e",
+    "local": [
+      "ProjectionGap"
+    ],
+    "imports": [
+      "ProjectionGap"
+    ],
+    "lines": 125
+  },
+  "RealModel": {
+    "file": "work/RealModel.lean",
+    "sha256": "95cc7f711330bcc4a0749cc7d472296fb86a807b1e49fcb230a2204f265a85d7",
+    "local": [
+      "LocalPair"
+    ],
+    "imports": [
+      "LocalPair"
+    ],
+    "lines": 124
+  },
+  "PlanarModel": {
+    "file": "work/PlanarModel.lean",
+    "sha256": "c9364238eabd842230eda03e735eb0bd58b905f04c4057ee12cfc2602754b117",
+    "local": [
+      "RealModel"
+    ],
+    "imports": [
+      "RealModel"
+    ],
+    "lines": 103
+  },
+  "Assemble": {
+    "file": "work/Assemble.lean",
+    "sha256": "14d3d87e791aad3ae0a69f072537151787c3f24aaed33345c54c749561d69ae9",
+    "local": [
+      "PlanarModel"
+    ],
+    "imports": [
+      "PlanarModel"
+    ],
+    "lines": 37
+  },
+  "AuditHeight": {
+    "file": "audit/AuditHeight.lean",
+    "sha256": "6f90b09edec11e631614fe1db2e2db255e450ba21ebc62384bbee79bcdaf3fe8",
+    "local": [
+      "PaperSource"
+    ],
+    "imports": [
+      "PaperSource"
+    ],
+    "lines": 55
+  },
+  "AuditMixture": {
+    "file": "audit/AuditMixture.lean",
+    "sha256": "fec89bef41dae05ce79b830c7189b0b29e2a1d5185123b8f8d45c50582252231",
+    "local": [
+      "PaperSource",
+      "AuditFiberBasics"
+    ],
+    "imports": [
+      "PaperSource",
+      "AuditFiberBasics"
+    ],
+    "lines": 70
+  },
+  "AuditSegmentBasics": {
+    "file": "audit/AuditSegmentBasics.lean",
+    "sha256": "a725f96ae790f2ecb2b45de5d0344f632dc8ef6a7f734c097ff80f8cbb1fd161",
+    "local": [
+      "AuditMixture"
+    ],
+    "imports": [
+      "AuditMixture"
+    ],
+    "lines": 66
+  },
+  "AuditSegment": {
+    "file": "audit/AuditSegment.lean",
+    "sha256": "dffa18a660267116f7422039ee91546de16623502f191c01c5f6b2d9c911d1db",
+    "local": [
+      "AuditHeight",
+      "AuditSegmentBasics"
+    ],
+    "imports": [
+      "AuditHeight",
+      "AuditSegmentBasics"
+    ],
+    "lines": 85
+  },
+  "AuditSegmentBounds": {
+    "file": "audit/AuditSegmentBounds.lean",
+    "sha256": "b8466df39a544aca606846d361e822e1f9387506972321838cdf524f4dbf5aef",
+    "local": [
+      "AuditSegment"
+    ],
+    "imports": [
+      "AuditSegment"
+    ],
+    "lines": 90
+  },
+  "AuditSource": {
+    "file": "audit/AuditSource.lean",
+    "sha256": "c3c1e6f48d5fe841f996ded07dca157aff7caf9154b2586d25b4b848889fa83a",
+    "local": [
+      "AuditSegmentBounds"
+    ],
+    "imports": [
+      "AuditSegmentBounds"
+    ],
+    "lines": 107
+  },
+  "ColMix": {
+    "file": "columns/ColMix.lean",
+    "sha256": "79c5ff51d04dee55ccb437fb97c7257b43f378b5e1fc9ad64df8d88a11539a7b",
+    "local": [
+      "ColDeriv"
+    ],
+    "imports": [
+      "ColDeriv",
+      "Mathlib.Analysis.Calculus.ParametricIntegral"
+    ],
+    "lines": 172
+  },
+  "ColScale": {
+    "file": "columns/ColScale.lean",
+    "sha256": "670d7b9c6ddb51adb11d6e10df8c4dfdc5ef093b63d92673090edeebaf0a2d32",
+    "local": [
+      "Comparison"
+    ],
+    "imports": [
+      "Comparison"
+    ],
+    "lines": 136
+  },
+  "ColFrame": {
+    "file": "columns/ColFrame.lean",
+    "sha256": "1df179a7c98465518cad0ffacbbddb075a93351865a97f40683cdff74cef0b3b",
+    "local": [
+      "ColScale"
+    ],
+    "imports": [
+      "ColScale"
+    ],
+    "lines": 117
+  },
+  "ColStrip": {
+    "file": "columns/ColStrip.lean",
+    "sha256": "bac6c13c635bb2e0a865dcab31271f8c6b46dd770805c62209e6cacc0951cf05",
+    "local": [
+      "Comparison"
+    ],
+    "imports": [
+      "Comparison"
+    ],
+    "lines": 105
+  },
+  "ColRegular": {
+    "file": "columns/ColRegular.lean",
+    "sha256": "51382e1a22b3b0687ad3188fc7f2c9b75cdd4219a80885f0d7fc0a999f9ce752",
+    "local": [
+      "ColFrame",
+      "ColStrip"
+    ],
+    "imports": [
+      "ColFrame",
+      "ColStrip",
+      "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals"
+    ],
+    "lines": 132
+  },
+  "ColConcave": {
+    "file": "columns/ColConcave.lean",
+    "sha256": "3da8c13d20799763082cd30f6bd566bb52cf217e6dd2f2f6ade2fd0f09d605f4",
+    "local": [
+      "ColRegular"
+    ],
+    "imports": [
+      "ColRegular"
+    ],
+    "lines": 109
+  },
+  "ColExterior": {
+    "file": "columns/ColExterior.lean",
+    "sha256": "12a5ee16e06588e7ae7fdbb05727696bf60ae7a63f2d5334656c216fa40e4e07",
+    "local": [
+      "ColConcave",
+      "ColData"
+    ],
+    "imports": [
+      "ColConcave",
+      "ColData"
+    ],
+    "lines": 175
+  },
+  "ColHarmonic": {
+    "file": "columns/ColHarmonic.lean",
+    "sha256": "8d05a6835c79db4ad52f2ac3f98ae73a6be58efa0da1dadef0e9df074e67ed7c",
+    "local": [
+      "ColMix",
+      "ColExterior"
+    ],
+    "imports": [
+      "ColMix",
+      "ColExterior"
+    ],
+    "lines": 112
+  },
+  "ColPotential": {
+    "file": "columns/ColPotential.lean",
+    "sha256": "4f10ff3d01da8809a078e44a47454aab43e500ebf54b62b84bbe5275bad36233",
+    "local": [
+      "ColHarmonic"
+    ],
+    "imports": [
+      "ColHarmonic"
+    ],
+    "lines": 136
+  },
+  "ColChart": {
+    "file": "columns/ColChart.lean",
+    "sha256": "758cab6d3956aa05c8c9dc7082e2125450f833fc06cd07e94f89c14425fea2ef",
+    "local": [
+      "ColPotential"
+    ],
+    "imports": [
+      "ColPotential"
+    ],
+    "lines": 69
+  },
+  "ColEllipse": {
+    "file": "columns/ColEllipse.lean",
+    "sha256": "36814bb84ef407b83a574b7ae29388f4ad55d4b19cedf9ab0508c8675845e95c",
+    "local": [
+      "ColChart"
+    ],
+    "imports": [
+      "ColChart"
+    ],
+    "lines": 48
+  },
+  "ColLap": {
+    "file": "columns/ColLap.lean",
+    "sha256": "356e82ee7e72edda40a5706c968365fb3466d2aa4d47b3b58d112e537952cf4c",
+    "local": [
+      "ColPotential"
+    ],
+    "imports": [
+      "ColPotential"
+    ],
+    "lines": 103
+  },
+  "ColFocus": {
+    "file": "columns/ColFocus.lean",
+    "sha256": "cd3273f4a63ca18d95438b5909d2659a51ae1fc3b5a08302c6ce620b76166d89",
+    "local": [
+      "ColEllipse",
+      "ColLap"
+    ],
+    "imports": [
+      "ColEllipse",
+      "ColLap",
+      "Mathlib.Analysis.SpecialFunctions.Arcosh"
+    ],
+    "lines": 161
+  },
+  "ColScalar": {
+    "file": "columns/ColScalar.lean",
+    "sha256": "bd5d4c31e6526d1466c423ff01d0a630034e834bd766252677c41a92d7f01028",
+    "local": [
+      "ColFocus"
+    ],
+    "imports": [
+      "ColFocus",
+      "Mathlib.Analysis.Calculus.ContDiff.Deriv"
+    ],
+    "lines": 116
+  },
+  "ColMixed": {
+    "file": "columns/ColMixed.lean",
+    "sha256": "a0e0d42a6c6b51e4e302023ef711df32ea0205fc15cc2d628cf2df84bc035826",
+    "local": [
+      "ColDeriv"
+    ],
+    "imports": [
+      "ColDeriv"
+    ],
+    "lines": 53
+  },
+  "AuditComposite": {
+    "file": "audit/AuditComposite.lean",
+    "sha256": "da6a67faec5732f0f70255fae17319811fe2210f1867881893d91748b959c222",
+    "local": [
+      "ColChart",
+      "ColLap",
+      "GreenBox"
+    ],
+    "imports": [
+      "ColChart",
+      "ColLap",
+      "GreenBox"
+    ],
+    "lines": 44
+  },
+  "ColChain": {
+    "file": "columns/ColChain.lean",
+    "sha256": "05efd9a51ffc8cbf920069b823ff6217b2452aa5494701df4afeadef37903077",
+    "local": [
+      "ColScalar",
+      "ColMixed",
+      "AuditComposite"
+    ],
+    "imports": [
+      "ColScalar",
+      "ColMixed",
+      "AuditComposite"
+    ],
+    "lines": 119
+  },
+  "ColCut": {
+    "file": "columns/ColCut.lean",
+    "sha256": "5184e8088ac936a3ff986bc1699d99e83e533a6dc7506d4f7eedfe8a7844b2f1",
+    "local": [
+      "ColChart"
+    ],
+    "imports": [
+      "ColChart"
+    ],
+    "lines": 30
+  },
+  "ColInverse": {
+    "file": "columns/ColInverse.lean",
+    "sha256": "c8b8f12d72058a532f506b3b46b067a62ced86efbfac05a76fbc56076a76dcc7",
+    "local": [
+      "ColPotential"
+    ],
+    "imports": [
+      "ColPotential"
+    ],
+    "lines": 31
+  },
+  "ColUncut": {
+    "file": "columns/ColUncut.lean",
+    "sha256": "1288832542d746efcc0452cebc50ef26a98d4e4589534481d56db3253fbc9e76",
+    "local": [
+      "ColFocus",
+      "ColInverse"
+    ],
+    "imports": [
+      "ColFocus",
+      "ColInverse"
+    ],
+    "lines": 35
+  },
+  "ColProfiles": {
+    "file": "columns/ColProfiles.lean",
+    "sha256": "4e099bdc820fb8dc38555139f98bddd4a82cc4f0b948725d3b1c7477a70c9fb4",
+    "local": [
+      "ColChain",
+      "ColCut",
+      "ColUncut"
+    ],
+    "imports": [
+      "ColChain",
+      "ColCut",
+      "ColUncut"
+    ],
+    "lines": 37
+  },
+  "ColTangential": {
+    "file": "columns/ColTangential.lean",
+    "sha256": "282ddf36e236227435127572eb4b32b1fcf24c4f0a86f5abcb1a72e79a8ecee4",
+    "local": [
+      "ColProfiles"
+    ],
+    "imports": [
+      "ColProfiles"
+    ],
+    "lines": 132
+  },
+  "ColHessian": {
+    "file": "columns/ColHessian.lean",
+    "sha256": "eeb303df86bf0ca79f7783e95948632c968ecffb3b8a5a32e01b0a6987f26178",
+    "local": [
+      "ColTangential"
+    ],
+    "imports": [
+      "ColTangential"
+    ],
+    "lines": 131
+  },
+  "ColCurvature": {
+    "file": "columns/ColCurvature.lean",
+    "sha256": "0745046e4282e67e041791faa8db7fd1d7bdd7573242521484be550f1e8165c8",
+    "local": [
+      "ColHessian"
+    ],
+    "imports": [
+      "ColHessian"
+    ],
+    "lines": 83
+  },
+  "ColMaximum": {
+    "file": "columns/ColMaximum.lean",
+    "sha256": "e7c54efbc153db8ba459ffc8af967d6b3d276a03e47af7c670ebccd60f0c8010",
+    "local": [
+      "ColLap"
+    ],
+    "imports": [
+      "ColLap",
+      "Mathlib.Analysis.Calculus.DerivativeTest"
+    ],
+    "lines": 129
+  },
+  "ColJoukowsky": {
+    "file": "columns/ColJoukowsky.lean",
+    "sha256": "336876bf7ead39602b9c472e9c469da690f79221cb3a3fa003e788e727621581",
+    "local": [
+      "ColMaximum"
+    ],
+    "imports": [
+      "ColMaximum"
+    ],
+    "lines": 124
+  },
+  "ColLift": {
+    "file": "columns/ColLift.lean",
+    "sha256": "7c1803bf82a48a638018292f0f39985cd55538dc9b18e98001c1c94658badab7",
+    "local": [
+      "ColJoukowsky"
+    ],
+    "imports": [
+      "ColJoukowsky"
+    ],
+    "lines": 117
+  },
+  "ColCharge": {
+    "file": "columns/ColCharge.lean",
+    "sha256": "984fecd688a745446d3eda68ac1acd24d8a42e7aeebf45cfddcca2782cac8f7a",
+    "local": [
+      "ColLift"
+    ],
+    "imports": [
+      "ColLift"
+    ],
+    "lines": 140
+  },
+  "ColCharges": {
+    "file": "columns/ColCharges.lean",
+    "sha256": "102274e96c43c49ae831a2dce8c309355403b549d6269dee4ef6e38308133e5c",
+    "local": [
+      "ColCharge"
+    ],
+    "imports": [
+      "ColCharge"
+    ],
+    "lines": 86
+  },
+  "ColRepresentation": {
+    "file": "columns/ColRepresentation.lean",
+    "sha256": "a7603d6e461244e739d1abf462acd3a45351c22bd6df694d8628532ce89742cc",
+    "local": [
+      "ColCharges"
+    ],
+    "imports": [
+      "ColCharges"
+    ],
+    "lines": 91
+  },
+  "EHighBase": {
+    "file": "work/EHighBase.lean",
+    "sha256": "b87407b8bde28b0023fcbe130093d92606d74e4f512e471ffe4ff64cff0017d3",
+    "local": [
+      "ColEllipse"
+    ],
+    "imports": [
+      "ColEllipse"
+    ],
+    "lines": 152
+  },
+  "ColOval": {
+    "file": "columns/ColOval.lean",
+    "sha256": "66af2685ffed14a59c70eb8506c1f4708af0e04dd511c73d789e02be45e253ba",
+    "local": [
+      "ColFocus",
+      "ColRepresentation",
+      "EHighBase"
+    ],
+    "imports": [
+      "ColFocus",
+      "ColRepresentation",
+      "EHighBase"
+    ],
+    "lines": 129
+  },
+  "EGreenFoci": {
+    "file": "work/EGreenFoci.lean",
+    "sha256": "e7a4672f4dfa0387f883e6a20bd96b3a64ba91ea91f5c1745820b9fe41feafd6",
+    "local": [
+      "ColScalar"
+    ],
+    "imports": [
+      "ColScalar"
+    ],
+    "lines": 60
+  },
+  "EGreen": {
+    "file": "work/EGreen.lean",
+    "sha256": "a4fbefaf6d7454a3264788e3a6b2f8fac6e62b54fa75309c61a2e0e8d5b2f7f3",
+    "local": [
+      "EGreenFoci"
+    ],
+    "imports": [
+      "EGreenFoci"
+    ],
+    "lines": 79
+  },
+  "ColActive": {
+    "file": "columns/ColActive.lean",
+    "sha256": "aaa4201ff2dcf9c777cfe6f4e2e9dc8fd3cfd326e7792bc48be41581284646b2",
+    "local": [
+      "ColCurvature",
+      "ColOval",
+      "EGreen"
+    ],
+    "imports": [
+      "ColCurvature",
+      "ColOval",
+      "EGreen"
+    ],
+    "lines": 88
+  },
+  "AuditSplice": {
+    "file": "audit/AuditSplice.lean",
+    "sha256": "dfd2fafa9692aaf5c37b5ff7ba5a5a92a5d89fe8e28fffb3f94372b5e6a1d025",
+    "local": [
+      "ColProfiles"
+    ],
+    "imports": [
+      "ColProfiles"
+    ],
+    "lines": 78
+  },
+  "ColPatch": {
+    "file": "columns/ColPatch.lean",
+    "sha256": "80121f1207840f514fa1890bd97586b79e78323a44289c3584f47111f59d575e",
+    "local": [
+      "ColActive",
+      "AuditSplice"
+    ],
+    "imports": [
+      "ColActive",
+      "AuditSplice"
+    ],
+    "lines": 94
+  },
+  "MatchCut": {
+    "file": "matching/MatchCut.lean",
+    "sha256": "db899fdc1653bd130eb9c496c42191423b1cd7e7768a690ce6e0842a0e5ac24a",
+    "local": [
+      "ColCut"
+    ],
+    "imports": [
+      "ColCut",
+      "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+      "Mathlib.Geometry.Manifold.PartitionOfUnity"
+    ],
+    "lines": 143
+  },
+  "AuditGlue": {
+    "file": "audit/AuditGlue.lean",
+    "sha256": "a828dc64cf6a870346495dbac0a8e7afc4efb8a0662d9382ee4ce4a129e03068",
+    "local": [
+      "AuditSplice",
+      "MatchCut"
+    ],
+    "imports": [
+      "AuditSplice",
+      "MatchCut"
+    ],
+    "lines": 100
+  },
+  "EGreenTail": {
+    "file": "work/EGreenTail.lean",
+    "sha256": "29c444b281d132dfe16811ab836d298447858de33f671be88335507dd262e21f",
+    "local": [
+      "ColFocus"
+    ],
+    "imports": [
+      "ColFocus"
+    ],
+    "lines": 56
+  },
+  "ESign": {
+    "file": "work/ESign.lean",
+    "sha256": "598ba93750ad3d47f8492e4c6e927ed3accd0e0517df66f48c45b0668b9a68fb",
+    "local": [
+      "ColProfiles"
+    ],
+    "imports": [
+      "ColProfiles"
+    ],
+    "lines": 61
+  },
+  "ColGlue": {
+    "file": "columns/ColGlue.lean",
+    "sha256": "f5904fe9f26fb8e08203d7d37103b4677248992ff24c4be8d1e853d8f6d03cd1",
+    "local": [
+      "ColPatch",
+      "AuditGlue",
+      "EGreenTail",
+      "ESign"
+    ],
+    "imports": [
+      "ColPatch",
+      "AuditGlue",
+      "EGreenTail",
+      "ESign"
+    ],
+    "lines": 90
+  },
+  "MatchLocalInverse": {
+    "file": "matching/MatchLocalInverse.lean",
+    "sha256": "206048837ef10607c4c75a030c33d04293e19c2f64e56cab2bcc9002229b5513",
+    "local": [
+      "ColInverse",
+      "ColLap"
+    ],
+    "imports": [
+      "ColInverse",
+      "ColLap",
+      "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff"
+    ],
+    "lines": 89
+  },
+  "MatchInverse": {
+    "file": "matching/MatchInverse.lean",
+    "sha256": "276b7ca9670c2c6d533cf530da6c08c05cc404a55957dd2b1de8f5a42d7c4225",
+    "local": [
+      "MatchLocalInverse"
+    ],
+    "imports": [
+      "MatchLocalInverse"
+    ],
+    "lines": 131
+  },
+  "MatchHeight": {
+    "file": "matching/MatchHeight.lean",
+    "sha256": "56e0e642aec2dc319f0bdf8337d656fabeee9267abce0c26826f404cce448096",
+    "local": [
+      "MatchInverse",
+      "ColFocus"
+    ],
+    "imports": [
+      "MatchInverse",
+      "ColFocus"
+    ],
+    "lines": 92
+  },
+  "MatchRaw": {
+    "file": "matching/MatchRaw.lean",
+    "sha256": "9fd83fdb876f07d403ce423dd250eb821a744f890054e3797c5be22216f49711",
+    "local": [
+      "MatchHeight",
+      "ColUncut"
+    ],
+    "imports": [
+      "MatchHeight",
+      "ColUncut"
+    ],
+    "lines": 91
+  },
+  "MatchUncut": {
+    "file": "matching/MatchUncut.lean",
+    "sha256": "65390e07ae4f35ecc2c1f4681359816595fa9a81e7e48bc4bbdbb946eb7c3afe",
+    "local": [
+      "MatchRaw"
+    ],
+    "imports": [
+      "MatchRaw"
+    ],
+    "lines": 30
+  },
+  "EHighDiff": {
+    "file": "work/EHighDiff.lean",
+    "sha256": "78dd3f9962eafb9a637bbaff4443e110a38883ebd1940f10303eb09266a5e75a",
+    "local": [
+      "EHighBase"
+    ],
+    "imports": [
+      "EHighBase"
+    ],
+    "lines": 132
+  },
+  "EHighEstimate": {
+    "file": "work/EHighEstimate.lean",
+    "sha256": "f14e41da7e5bbb5e344bb718e7a54e5cfd6a16e27efe7bd6dccc92219932a491",
+    "local": [
+      "EHighDiff"
+    ],
+    "imports": [
+      "EHighDiff"
+    ],
+    "lines": 95
+  },
+  "EHighMix": {
+    "file": "work/EHighMix.lean",
+    "sha256": "2773d51819786aa8505e02686e9f8b59d9433d433b654e1583ca39ee8530ebdb",
+    "local": [
+      "EHighEstimate"
+    ],
+    "imports": [
+      "EHighEstimate"
+    ],
+    "lines": 81
+  },
+  "EHigh": {
+    "file": "work/EHigh.lean",
+    "sha256": "5a180dbad0692e58407b78e3448e0410221d08e1e62ec2c88b92308fa3e217f6",
+    "local": [
+      "EHighMix"
+    ],
+    "imports": [
+      "EHighMix"
+    ],
+    "lines": 62
+  },
+  "MatchPrimitiveBase": {
+    "file": "matching/MatchPrimitiveBase.lean",
+    "sha256": "506bf81ee30f7372da5eb0bdebb8fcfdc3a99ec366302728e46dde1f82003acd",
+    "local": [
+      "ColChart",
+      "ColMixed"
+    ],
+    "imports": [
+      "ColChart",
+      "ColMixed"
+    ],
+    "lines": 109
+  },
+  "MatchPrimitiveEq": {
+    "file": "matching/MatchPrimitiveEq.lean",
+    "sha256": "d20084bb356877fa38047fdc3559af944bd6f8d9ceaf2e8b376f45369fdf9cf7",
+    "local": [
+      "MatchPrimitiveBase",
+      "ColLap"
+    ],
+    "imports": [
+      "MatchPrimitiveBase",
+      "ColLap"
+    ],
+    "lines": 107
+  },
+  "MatchPrimitiveTail": {
+    "file": "matching/MatchPrimitiveTail.lean",
+    "sha256": "48bf8edbd33f4f81cc9c4196cde3a582941cc0286be304d859e7e950fe7d44e2",
+    "local": [
+      "MatchPrimitiveEq"
+    ],
+    "imports": [
+      "MatchPrimitiveEq"
+    ],
+    "lines": 152
+  },
+  "MatchVertical": {
+    "file": "matching/MatchVertical.lean",
+    "sha256": "563c3c2eae3e9de35fbbef6c8215898b38c374a480775a169a15bfe2094f06f4",
+    "local": [
+      "MatchPrimitiveTail"
+    ],
+    "imports": [
+      "MatchPrimitiveTail"
+    ],
+    "lines": 119
+  },
+  "MatchChart": {
+    "file": "matching/MatchChart.lean",
+    "sha256": "e9f1ea0b509c4e4a3a4be0147e2e63045c4ee03cac6027f5b030bcb43918511e",
+    "local": [
+      "MatchVertical"
+    ],
+    "imports": [
+      "MatchVertical"
+    ],
+    "lines": 73
+  },
+  "MatchPlane": {
+    "file": "matching/MatchPlane.lean",
+    "sha256": "3f5022563c6024508f8b926056068da664ec84ba85418ae1f90d44f2cae261a4",
+    "local": [
+      "MatchChart"
+    ],
+    "imports": [
+      "MatchChart"
+    ],
+    "lines": 78
+  },
+  "MatchPrimitives": {
+    "file": "matching/MatchPrimitives.lean",
+    "sha256": "85da724972695ea1fc59a8d82fbc4ea9fda85c4f1bd8d631f155eb86518b2829",
+    "local": [
+      "MatchChart",
+      "MatchPlane"
+    ],
+    "imports": [
+      "MatchChart",
+      "MatchPlane"
+    ],
+    "lines": 37
+  },
+  "AuditDivergence": {
+    "file": "audit/AuditDivergence.lean",
+    "sha256": "4f11abd8170e7477899ba20195cda9cd1e817ef9a40143d99dc447ec6542e9ab",
+    "local": [
+      "AuditComposite"
+    ],
+    "imports": [
+      "AuditComposite"
+    ],
+    "lines": 156
+  },
+  "AuditEnergy": {
+    "file": "audit/AuditEnergy.lean",
+    "sha256": "8d99c9dbd427507c78ff18eca33da61d2306e89e106fc5125e25db95e989bfbf",
+    "local": [
+      "AuditDivergence"
+    ],
+    "imports": [
+      "AuditDivergence"
+    ],
+    "lines": 50
+  },
+  "AuditSourceTail": {
+    "file": "audit/AuditSourceTail.lean",
+    "sha256": "1a2e300070a27213397c9889216aecc64d34c4bb11ae1a15578d5c752534f7f5",
+    "local": [
+      "AuditComposite"
+    ],
+    "imports": [
+      "AuditComposite"
+    ],
+    "lines": 98
+  },
+  "AuditPotentialTail": {
+    "file": "audit/AuditPotentialTail.lean",
+    "sha256": "bdf69ca74a5ce0be95f4336c441c872deff14418b2ad24c3e607b9a2bf57b57e",
+    "local": [
+      "AuditSourceTail"
+    ],
+    "imports": [
+      "AuditSourceTail"
+    ],
+    "lines": 95
+  },
+  "AuditAffine": {
+    "file": "audit/AuditAffine.lean",
+    "sha256": "4b15cec7aada93b38440e979666f970164f5dd535934e2f3418071ce91d46098",
+    "local": [
+      "AuditPotentialTail"
+    ],
+    "imports": [
+      "AuditPotentialTail"
+    ],
+    "lines": 54
+  },
+  "AuditFluxBound": {
+    "file": "audit/AuditFluxBound.lean",
+    "sha256": "6e039ffc83130c94db229faca0e650452074b1ad1ecf381ffef258ca15737e0c",
+    "local": [
+      "AuditEnergy",
+      "AuditAffine"
+    ],
+    "imports": [
+      "AuditEnergy",
+      "AuditAffine"
+    ],
+    "lines": 111
+  },
+  "AuditEdges": {
+    "file": "audit/AuditEdges.lean",
+    "sha256": "5b9ecc4d329e6b98e73f4a5fdb4d4f6d79730b47747aceb0d9eef9329f818ad9",
+    "local": [
+      "AuditFluxBound"
+    ],
+    "imports": [
+      "AuditFluxBound"
+    ],
+    "lines": 79
+  },
+  "AuditTrial": {
+    "file": "audit/AuditTrial.lean",
+    "sha256": "f107e6f88ac392da2998844a295d2bfbe5a30b520055dbef4319d0640f29828e",
+    "local": [
+      "AuditEdges"
+    ],
+    "imports": [
+      "AuditEdges"
+    ],
+    "lines": 37
+  },
+  "ColTrial": {
+    "file": "columns/ColTrial.lean",
+    "sha256": "1bb95a27941cc4107a6231cb6c23fbc3bdb32cc50ba34b878a36e2fa53c8b7f2",
+    "local": [
+      "ColGlue",
+      "MatchUncut",
+      "EHigh",
+      "MatchPrimitives",
+      "AuditTrial"
+    ],
+    "imports": [
+      "ColGlue",
+      "MatchUncut",
+      "EHigh",
+      "MatchPrimitives",
+      "AuditTrial"
+    ],
+    "lines": 53
+  },
+  "Closed509": {
+    "file": "work/Closed509.lean",
+    "sha256": "a192eae85ac7de26ec0b192d7e69896f6611c62a40ada49b4bd5fd649e8e5402",
+    "local": [
+      "Assemble",
+      "AuditSource",
+      "ColTrial"
+    ],
+    "imports": [
+      "Assemble",
+      "AuditSource",
+      "ColTrial"
+    ],
+    "lines": 37
+  },
+  "AuditLiteral": {
+    "file": "audit/AuditLiteral.lean",
+    "sha256": "f41ae3d7b21af2098692a33612dbbe3bd27bcb68faa6193af352166caa92724f",
+    "local": [
+      "AuditStatement"
+    ],
+    "imports": [
+      "AuditStatement"
+    ],
+    "lines": 49
+  },
+  "RootForm": {
+    "file": "work/RootForm.lean",
+    "sha256": "8b3ecfc7a6e4165bdb43a109e43631335cab0249cce59156ef6538f8efc201b4",
+    "local": [
+      "AuditProduct",
+      "AuditStatement"
+    ],
+    "imports": [
+      "AuditProduct",
+      "AuditStatement"
+    ],
+    "lines": 39
+  },
+  "Sharp": {
+    "file": "work/Sharp.lean",
+    "sha256": "b5e597a9030349eadb5082e015b31d751ffe95a0dc3b28b8f2610e054034caa2",
+    "local": [
+      "Target"
+    ],
+    "imports": [
+      "Target",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "lines": 93
+  },
+  "Scope509": {
+    "file": "work/Scope509.lean",
+    "sha256": "19dbade2b0717109b03640f5cbd91dfc8bce3ae4379dea05e0bb9b687090a273",
+    "local": [
+      "Closed509",
+      "AuditLiteral",
+      "RootForm",
+      "Sharp"
+    ],
+    "imports": [
+      "Closed509",
+      "AuditLiteral",
+      "RootForm",
+      "Sharp"
+    ],
+    "lines": 40
+  }
+}

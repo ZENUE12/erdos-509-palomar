@@ -1,0 +1,17 @@
+'Erdos509.trialConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.fiberSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Erdos509.erdos_509 : PolynomialCovering :=
+polynomialCovering_of_fiberSplit fiberSplit
+polynomial_covering : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k ≤ p.natDegree,
+            ∃ c r,
+              (∀ (i : Fin k), 0 < r i) ∧
+                ∑ i, r i < 2 * ε ∧
+                  ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, z ∈ Metric.closedBall (c i) (r i)
+[20261216T182607.879170Z.Closed509.log pid=890 code=0]

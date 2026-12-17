@@ -1,0 +1,38 @@
+{
+  "build": {
+    "utc": "2026-12-16T18:26:12.085610+00:00",
+    "targets": [
+      "Scope509"
+    ],
+    "modules": 147,
+    "lines": 16272,
+    "warnings": 0,
+    "axiom_reports": 379,
+    "equal_olean_sha256": 147,
+    "unique_axiom_reports": 377,
+    "required_present": [
+      "CoveringAction.Column.transfer",
+      "CoveringObstacle.Exact.averaged_error",
+      "CoveringObstacle.Exact.compact_weak_hinge",
+      "CoveringObstacle.Exact.exists_real_obstacle",
+      "CoveringObstacle.Exact.exists_regularized",
+      "Erdos509.erdos_509",
+      "Erdos509.fiberSplit",
+      "Erdos509.paperSource_of_margin",
+      "LocalComparison.Smooth.HasTrials.productBound",
+      "LocalComparison.Sources.Chart.primitives",
+      "LocalComparison.Sources.hasTrials",
+      "LocalComparison.Sources.regular"
+    ],
+    "local_reachable": 2017
+  },
+  "replay": {
+    "export": "5887c6847dbd7cb06863d447d8d0da89574b45af809cbec20d26ae20e6fa0dec",
+    "verifiers": {
+      "leanchecker": "Lean default kernel accepts the solution",
+      "nanoda": "Checked 63263 declarations with no errors",
+      "leanchecker-paranoid": "Lean default kernel accepts the solution",
+      "lean4lean": "checked 61012 declarations"
+    }
+  }
+}

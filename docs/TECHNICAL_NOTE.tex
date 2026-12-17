@@ -1,0 +1,134 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{newunicodechar}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{ℂ}{\ensuremath{\mathbb{C}}}
+\newunicodechar{ℝ}{\ensuremath{\mathbb{R}}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{≤}{\ensuremath{\le}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{‖}{\ensuremath{\Vert}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A formal proof of Erd\H{o}s Problem 509\\ for monic polynomial sublevel sets}
+\author{Zhu Jiaqi}
+\date{Technical note, version 1.0 (describes the original release candidate, commit \texttt{fce901b}), December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We report a complete proof, checked in Lean~4 with Mathlib, of the following statement. For every monic polynomial $p\in\mathbb{C}[z]$ of degree $n\ge 1$ and every $\varepsilon>0$, the closed set $\{z:|p(z)|\le\varepsilon^n\}$ is covered by at most $n$ closed disks of positive radii with sum of radii strictly less than $2\varepsilon$. The constant $2$ is uniformly sharp. At $\varepsilon=1$ this answers a question of Erd\H{o}s, listed as Problem~509 at erdosproblems.com. The formal proof uses only the standard axioms of Lean. It was rebuilt independently with a byte-identical result, and its export was replayed by four independent proof checkers. This note states the result precisely, outlines the formal argument and records the verification. The work was produced with substantial AI assistance. It has not yet been refereed, and its novelty has not been certified.
+\end{abstract}
+
+\section{The problem}
+
+Let $p\in\mathbb{C}[z]$ be monic of degree $n\ge1$. Cartan's lemma \cite{Cartan} shows that $\{z:|p(z)|\le1\}$ can be covered by disks whose radii sum to at most $2e$. Erd\H{o}s asked whether $2e$ can be replaced by $2$ \cite{Erdos1961,Erdos1976}; see also \cite{EHP1958,HaymanLingham,Bloom509}. Pommerenke proved the bound $2$ when the set is connected \cite{Pommerenke1959}, and the general bound $2.59$ \cite{Pommerenke1960}. The constant $2$ cannot be lowered, as the example of a long segment inside a lemniscate shows. Recent public work includes unrefereed bounds down to $2.172$ \cite{Cooke}. At the time of writing, the problem is listed as open \cite{Bloom509,FormalConjectures}.
+
+\section{Result}
+
+\begin{theorem}\label{thm:main}
+Let $p\in\mathbb{C}[z]$ be monic of degree $n\ge1$ and let $\varepsilon>0$. There are $k\le n$, centres $c_1,\dots,c_k\in\mathbb{C}$ and radii $r_1,\dots,r_k>0$ such that
+\[
+\{z\in\mathbb{C}:|p(z)|\le\varepsilon^n\}\subseteq\bigcup_{i=1}^{k}\overline{D}(c_i,r_i)
+\quad\text{and}\quad
+\sum_{i=1}^{k}r_i<2\varepsilon .
+\]
+Conversely, for every $C<2$ there is a monic $p$ of positive degree such that every finite cover of $\{|p|\le1\}$ by closed disks of positive radii has $\sum_i r_i>C$.
+\end{theorem}
+
+In particular every set $\{|p|\le1\}$ has a disk cover with radius sum at most $2$, which is the affirmative answer to Problem~509.
+
+\paragraph{Formal statement.}
+The Lean proposition is
+\begin{verbatim}
+def PolynomialCovering : Prop :=
+  ∀ p : Polynomial ℂ, p.Monic → 1 ≤ p.natDegree →
+    ∀ ε : ℝ, 0 < ε → HasDiskCover (closedSublevel p ε) p.natDegree (2 * ε)
+\end{verbatim}
+where \texttt{closedSublevel p ε} is $\{z:\|p(z)\|\le\varepsilon^{\deg p}\}$, and \texttt{HasDiskCover K n b} asserts a family indexed by \texttt{Fin k} with $k\le n$, closed balls of positive radii, total radius $<b$, covering $K$. The theorem is \texttt{Erdos509.erdos\_509 : PolynomialCovering}. Sharpness is \texttt{Erdos509.unit\_scale\_sharp}. A separate file proves the Formal Conjectures statement \cite{FormalConjectures} \texttt{erdos\_509} from \texttt{erdos\_509}, using a transcription of its \texttt{BoundedDiscCover} structure.
+
+\paragraph{Scope.}
+The informal manuscript that preceded the formalisation also proposes $H(K)\le 2\,\mathrm{cap}(K)$ for every compact $K\subset\mathbb{C}$, where $H$ is the infimal radius sum of finite disk covers. That general statement is \emph{not} formalised and is not claimed here.
+
+\section{Outline of the formal proof}
+
+The formal proof avoids general logarithmic capacity theory (for which see e.g.\ \cite{Saff}). It replaces capacity with finite product certificates and replaces singular Green-energy limits with a comparison between smooth functions.
+
+\paragraph{1. Product certificates.}
+For compact $K$ and $l\in\mathbb{R}$, say $K$ has a \emph{product bound at level $l$} if for every $\delta>0$ there are $m\ge1$ and points $z_1,\dots,z_m\in K$ with
+\[
+\prod_{i=1}^{m}|w-z_i|\le e^{m(l+\delta)}\qquad(w\in K).
+\]
+On $\{|p|\le1\}$ the roots of $p$, listed with multiplicity, give level $0$. The sublevel set is the union of at most $n$ closed connected pieces, each containing a root.
+
+\paragraph{2. Induction by splitting.}
+Fix a budget $b>2e^l$. Either a single disk about the mean of the certificate points suffices, or, after a rigid motion, some point projects beyond $2e^{L}$ on the real axis for a level $L$ slightly above $l$. In the second case the pieces are split into groups, as follows. A projected probability measure is built from horizontal segments through the certificate points, and its logarithmic potential is strictly below $L$ on the projection.
+
+\paragraph{3. Matching with an interval equilibrium.}
+A regularised obstacle problem is solved at positive scale with an explicit flat barrier. Integrated kernel estimates, with error at most $\pi\delta/2$, allow passage to the limit $\delta\to0$. Compact weak extraction and uniform convergence of hinge functions (in the spirit of the convex-order comparisons of \cite{BLP}) yield a probability $\sigma$ on a finite union of intervals. Its potential is exactly $L$ where it dominates the projection. On each interval the projection is dominated by $\sigma$ in convex order, and the interval lengths sum to at most $4e^{L}$. At least two intervals occur, and each interval receives a nonempty group of pieces.
+
+\paragraph{4. Smooth energy comparison on expanding squares.}
+For one group, normalised so that its interval is $[-1,1]$, the planar potential $u$ satisfies $u(x,y)<v(x,0)$ on the swept group, where $v$ is the potential of the real model. A smooth chart $F(x,s)$ is built from the Green function of $[-1,1]$, expressed in confocal-ellipse coordinates, together with smooth lower and upper cutoffs. Put $f=F(x,u)$ and $g=F(x,v)$. Then $f$ vanishes near the group, $g\Delta g\ge0$, and
+\[
+\lim_{R\to\infty}\int_{[-R,R]^2}\big(|\nabla f|^2-|\nabla g|^2\big)\,dA\le0 .
+\]
+This follows from a convex vertical transfer: a scalar action $J$ with $J_{ss}=2(F_{xs}^2-F_{xx}F_{ss})\ge0$ is integrated against the convex-order comparison on every vertical line, and the remaining terms form a divergence whose boundary contributions vanish on squares. The charts may be chosen with asymptotic constant arbitrarily close to $\log2$.
+
+\paragraph{5. Transfer back to finite products.}
+For poles $w_j$ in the group, smoothed logarithms $P_w$ (equal to $\log|z-w|$ outside a fixed small radius, with nonnegative Laplacian of mass $2\pi$) and Green's identity give
+\[
+\sum_{i,j=1}^{N}P_{w_j}(w_i)\le-cN^2 ,
+\]
+with $c$ close to $\log 2$. A greedy argument then produces a product certificate for the group at level $-\log2$. Undoing the normalisation gives each group a budget equal to half its interval length, and these budgets sum to at most $2e^{L}$. Strong induction on the number of pieces closes the argument, giving covers of cost below every $b>2$.
+
+\paragraph{6. Strictness, count and scale.}
+Planar Helly witnesses fix the minimal enclosing radii of all subfamilies of pieces. A small cap is cut from the \emph{value} disk, and an explicit auxiliary monic polynomial is composed with $p$. This turns the weak estimate into a strict one. Merging intersecting disks gives a disjoint family with at most $n$ members. Rescaling handles general $\varepsilon$.
+
+\paragraph{7. Sharpness.}
+For $0<a<1$, iterate $P_0=z$, $P_{j+1}=P_j^2-2a^{j+2}$. For large $j$ the unit sublevel set of $P_j$ contains $[-2a,2a]$, so projecting any disk cover onto the real axis forces total radius at least $2a$.
+
+\section{Verification}
+
+\begin{itemize}
+\item Lean 4.37.0-rc1 \cite{Lean4} and Mathlib \cite{Mathlib} commit \texttt{31ce06ea}. The standalone file has 16{,}959 lines and SHA-256 \texttt{96e0f7d5\ldots13a8}.
+\item Clean build of all 147 modules with zero warnings. The standalone file compiled twice, independently, to byte-identical objects.
+\item All 379 \texttt{\#print axioms} reports list only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The sources contain no \texttt{sorry} and no custom axioms.
+\item The proof export was replayed by \texttt{leanchecker}, \texttt{leanchecker-paranoid}, \texttt{lean4lean} and Nanoda, and all four accepted it.
+\item The target definitions were proved equivalent to a real-coordinate formulation and to a root-list formulation.
+\end{itemize}
+These checks concern the original release candidate. The Palomar snapshot ports the same 147 modules to Lean's module system, with eight documented extra imports and two documented equivalent proof repairs in \texttt{MatchPrimitiveTail} (explicit arguments to \texttt{deriv\_const}; no statement changes; see \texttt{PROOF\_PRESERVATION\_REPORT.md}); its verification (build, \texttt{lake comparator} with the Lean kernel, con-ron and NanoDa, axiom audit, statement comparison) is recorded in \texttt{PALOMAR\_VERIFICATION\_REPORT.md}, and the original records in \texttt{docs/ORIGINAL\_VERIFICATION\_REPORT.md}.
+
+\section{Status and disclosure}
+
+The proof and the formalisation were produced with substantial assistance from AI systems: OpenAI Codex wrote the proof and the Lean development, and Anthropic Claude carried out the independent review, the rebuild and the bridge. The author directed the work and is responsible for this release. No human specialist has yet refereed the argument. The literature search was not exhaustive, so we claim no priority. A conventional mathematical manuscript is in preparation.
+
+\begin{thebibliography}{99}
+\bibitem{Bloom509} T.~F.~Bloom, Erd\H{o}s Problem \#509, \url{https://www.erdosproblems.com/509}.
+\bibitem{BLP} A.~Baernstein~II, R.~S.~Laugesen, I.~E.~Pritsker, Moment inequalities for equilibrium measures in the plane, \emph{Pure Appl. Math. Q.} 7 (2011), 47--82.
+\bibitem{Cartan} H.~Cartan, Sur les syst\`emes de fonctions holomorphes \`a vari\'et\'es lin\'eaires lacunaires et leurs applications, \emph{Ann. Sci. \'Ec. Norm. Sup.} (3) 45 (1928), 255--346.
+\bibitem{Cooke} K.~Cooke, Erdos-509 (repository), \url{https://github.com/kmcooke22/Erdos-509}, accessed 16 December 2026.
+\bibitem{EHP1958} P.~Erd\H{o}s, F.~Herzog, G.~Piranian, Metric properties of polynomials, \emph{J. Analyse Math.} 6 (1958), 125--148.
+\bibitem{Erdos1961} P.~Erd\H{o}s, Some unsolved problems, \emph{Magyar Tud. Akad. Mat. Kutat\'o Int. K\"ozl.} 6 (1961), 221--254.
+\bibitem{Erdos1976} P.~Erd\H{o}s, Extremal problems on polynomials, in \emph{Approximation Theory II}, Academic Press, 1976, 347--355.
+\bibitem{FormalConjectures} Google DeepMind et al., Formal Conjectures, \texttt{FormalConjectures/ErdosProblems/509.lean}, \url{https://github.com/google-deepmind/formal-conjectures}.
+\bibitem{HaymanLingham} W.~K.~Hayman, E.~F.~Lingham, \emph{Research Problems in Function Theory}, arXiv:1809.07200, Problem 4.7.
+\bibitem{Lean4} L.~de~Moura, S.~Ullrich, The Lean 4 theorem prover and programming language, \emph{CADE-28}, LNCS 12699 (2021), 625--635.
+\bibitem{Mathlib} The mathlib Community, The Lean mathematical library, \emph{CPP 2020}, 367--381.
+\bibitem{Pommerenke1959} Ch.~Pommerenke, On some problems by Erd\H{o}s, Herzog and Piranian, \emph{Michigan Math. J.} 6 (1959), 221--225.
+\bibitem{Pommerenke1960} Ch.~Pommerenke, Einige S\"atze \"uber die Kapazit\"at ebener Mengen, \emph{Math. Ann.} 141 (1960), 143--152.
+\bibitem{Saff} E.~B.~Saff, Logarithmic potential theory with applications to approximation theory, arXiv:1010.3760.
+\end{thebibliography}
+
+\end{document}

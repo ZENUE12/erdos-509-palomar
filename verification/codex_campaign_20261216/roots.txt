@@ -1,0 +1,9 @@
+Erdos509.erdos_509
+Erdos509.polynomial_covering
+Erdos509.polynomial_covering_norm
+Erdos509.polynomial_covering_literal
+Erdos509.root_covering
+Erdos509.unit_scale_sharp
+Erdos509.polynomialCovering_explicit_iff
+Erdos509.polynomialCovering_literal_iff
+Erdos509.polynomialCovering_root_iff

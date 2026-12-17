@@ -1,0 +1,58 @@
+def Erdos509.closedSublevel : Polynomial ℂ → ℝ → Set ℂ :=
+fun p ε => {z | ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree}
+def Erdos509.HasDiskCover : Set ℂ → ℕ → ℝ → Prop :=
+fun K n budget =>
+  ∃ k ≤ n, ∃ c r, (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < budget ∧ ∀ z ∈ K, ∃ i, z ∈ Metric.closedBall (c i) (r i)
+def Erdos509.PolynomialCovering : Prop :=
+∀ (p : Polynomial ℂ),
+  p.Monic → 1 ≤ p.natDegree → ∀ (ε : ℝ), 0 < ε → HasDiskCover (closedSublevel p ε) p.natDegree (2 * ε)
+def Erdos509.LiteralCovering : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    ∀ (p : Polynomial ℂ),
+      p.leadingCoeff = 1 →
+        p.degree = ↑n →
+          ∀ (ε : ℝ),
+            0 < ε →
+              ∃ k,
+                1 ≤ k ∧
+                  k ≤ n ∧
+                    ∃ a b r,
+                      (∀ (i : Fin k), 0 < r i) ∧
+                        ∑ i, r i < 2 * ε ∧
+                          ∀ (z : ℂ),
+                            √((Polynomial.eval z p).re ^ 2 + (Polynomial.eval z p).im ^ 2) ≤ ε ^ n →
+                              ∃ i, (z.re - a i) ^ 2 + (z.im - b i) ^ 2 ≤ r i ^ 2
+def Erdos509.RootCovering : Prop :=
+∀ (n : ℕ),
+  0 < n →
+    ∀ (a : Fin n → ℂ) (ε : ℝ),
+      0 < ε →
+        ∃ k,
+          0 < k ∧
+            k ≤ n ∧
+              ∃ c r,
+                (∀ (i : Fin k), 0 < r i) ∧ ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ∏ i, ‖z - a i‖ ≤ ε ^ n → ∃ i, ‖z - c i‖ ≤ r i
+polynomial_covering_norm : ∀ (p : Polynomial ℂ),
+  p.Monic →
+    1 ≤ p.natDegree →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ k,
+            1 ≤ k ∧
+              k ≤ p.natDegree ∧
+                ∃ c r,
+                  (∀ (i : Fin k), 0 < r i) ∧
+                    ∑ i, r i < 2 * ε ∧ ∀ (z : ℂ), ‖Polynomial.eval z p‖ ≤ ε ^ p.natDegree → ∃ i, ‖z - c i‖ ≤ r i
+unit_scale_sharp : ∀ C < 2,
+  ∃ p,
+    p.Monic ∧
+      1 ≤ p.natDegree ∧
+        ∀ (k : ℕ) (c : Fin k → ℂ) (r : Fin k → ℝ),
+          (∀ (i : Fin k), 0 < r i) → (∀ z ∈ closedSublevel p 1, ∃ i, z ∈ Metric.closedBall (c i) (r i)) → C < ∑ i, r i
+'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_covering_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.root_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.polynomial_covering_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.unit_scale_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+[20261216T182610.378874Z.Scope509.log pid=896 code=0]

@@ -1,0 +1,71 @@
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision '31ce06eaadf4a200c0e1407c5f10953cf606b8f8' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision '31ce06eaadf4a200c0e1407c5f10953cf606b8f8'
+info: plausible: materializing new dependency
+info: plausible: fetching revision '0d8633efc105d6b15b59a8103614ae0291ee8827' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '0d8633efc105d6b15b59a8103614ae0291ee8827'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision '146200e1ecbf7397e361475b5c0905adc5fe0670' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '146200e1ecbf7397e361475b5c0905adc5fe0670'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision 'cf947504529b8e2ee114e852133d13e4ac923e9b' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'cf947504529b8e2ee114e852133d13e4ac923e9b'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision '197b8bdfd8bbfea6dff6ac04170a710b231c3aaa' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '197b8bdfd8bbfea6dff6ac04170a710b231c3aaa'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '637fdbb8689a3387a82568b07355231f892144d7' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '637fdbb8689a3387a82568b07355231f892144d7'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'ad0c9f87cfe7b41b93446472004724a1646a22f4' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'ad0c9f87cfe7b41b93446472004724a1646a22f4'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '87486d547af639cb39c01f0d2f8025aa47d7dde1' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '87486d547af639cb39c01f0d2f8025aa47d7dde1'
+info: Cli: materializing new dependency
+info: Cli: fetching revision 'c830de39b67d5d447d854a4e390fff9bb0a9c897' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'c830de39b67d5d447d854a4e390fff9bb0a9c897'
+✔ [4/11] Built Cache.Cli (300ms)
+✔ [6/11] Built Cache.Lean (356ms)
+✔ [14/65] Built Cache.Env (290ms)
+✔ [16/65] Built Cache.Infra (365ms)
+✔ [18/65] Built Cache.Cli:c.o (734ms)
+✔ [19/65] Built Cache.Lean:c.o (754ms)
+✔ [20/65] Built Cache.Env:c.o (455ms)
+✔ [21/65] Built Cache.Infra:c.o (254ms)
+✔ [22/65] Built Cache.Location (412ms)
+✔ [24/65] Built Cache.Location:c.o (361ms)
+✔ [25/65] Built Cache.IO (1.7s)
+✔ [27/65] Built Batteries.Tactic.OpenPrivate:c.o (1.0s)
+✔ [28/65] Built Cache.Hashing (492ms)
+✔ [30/65] Built Cache.Hashing:c.o (765ms)
+✔ [31/65] Built Cache.IO:c.o (2.0s)
+✔ [32/65] Built Cache.Requests (1.9s)
+✔ [34/65] Built Cache.Marker (259ms)
+✔ [36/65] Built Cache.Marker:c.o (191ms)
+✔ [37/65] Built Cache.Upload.Curl (387ms)
+✔ [39/65] Built Cache.Upload.Rclone (435ms)
+✔ [41/65] Built Cache.Query (508ms)
+✔ [43/65] Built Cache.Upload.Azure (352ms)
+✔ [45/65] Built Cache.Upload.Curl:c.o (337ms)
+✔ [46/65] Built Cache.Upload.Rclone:c.o (445ms)
+✔ [47/65] Built Cache.Upload.S3 (530ms)
+✔ [49/65] Built Cache.Warning (525ms)
+✔ [51/65] Built Cache.Upload.Azure:c.o (220ms)
+✔ [52/65] Built Cache.Query:c.o (487ms)
+✔ [53/65] Built Cache.Upload.Defs (316ms)
+✔ [55/65] Built Cache.Upload.S3:c.o (374ms)
+✔ [56/65] Built Cache.Upload (248ms)
+✔ [58/65] Built Cache.Upload.Defs:c.o (217ms)
+✔ [59/65] Built Cache.Warning:c.o (419ms)
+✔ [60/65] Built Cache.Upload:c.o (126ms)
+✔ [61/65] Built Cache.Main (869ms)
+✔ [63/65] Built Cache.Main:c.o (1.2s)
+✔ [64/65] Built Cache.Requests:c.o (3.8s)
+✔ [65/65] Built cache:exe (3.1s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 8946 already-cached file(s) (187 already decompressed)
+No files to download
+Decompressed 8946 already-cached file(s)
+Completed successfully in 94308 ms!

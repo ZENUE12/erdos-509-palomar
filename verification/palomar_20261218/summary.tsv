@@ -1,0 +1,11 @@
+step	command	exit	seconds	start
+B1-integrity	sha256sum -c SHA256SUMS	0	0	2026-12-18T00:45:15+08:00
+B2-check-lean-sources	python3 scripts/check-lean-sources.py	0	1	2026-12-18T00:45:15+08:00
+B3-cache-get	lake exe cache get	0	22	2026-12-18T00:45:16+08:00
+B4-build	bash -c /usr/bin/time -v nice -n 10 lake build 2>&1	0	88	2026-12-18T00:45:38+08:00
+B5-axiom-audit	./scripts/axiom-audit.sh	0	13	2026-12-18T00:47:06+08:00
+B6-port-fidelity	python3 scripts/check_port_fidelity.py <ORIGINAL> .	0	0	2026-12-18T00:47:19+08:00
+B7-compare-statements	./scripts/compare-statements.sh <ORIGINAL_BUILD>	0	25	2026-12-18T00:47:19+08:00
+B8-validate-metadata	ruby scripts/validate-formalization.rb	0	0	2026-12-18T00:47:44+08:00
+B9-validator-tests	ruby test/validate_formalization_test.rb	0	1	2026-12-18T00:47:44+08:00
+C-verify-comparator	./scripts/verify-comparator.sh	0	336	2026-12-18T00:47:45+08:00

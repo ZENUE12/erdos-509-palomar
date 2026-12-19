@@ -60,7 +60,7 @@ theorem erdos_509 (f : ℂ[X]) (hf : f.Monic) (hdeg : 0 < f.natDegree)
 - The hypotheses can be satisfied, for example by `f = X` and `ε = 1`.
 - The sublevel set always contains a root of f (fundamental theorem of algebra), so it is nonempty. Hence k ≥ 1 in every witness, and the cover is not empty.
 
-Reviewer 1 proved this nonemptiness in Lean, along with the other facts in section 3, while reviewing development commit `4994350`. The same probe is rerun mechanically by `scripts/statement-equivalence.sh`.
+Reviewer 1 proved this nonemptiness in Lean while reviewing development commit `4994350`, together with the equivalence with `PolynomialCovering` and the implication to Formal Conjectures (section 3, rows 1 and 3). The same probe is rerun mechanically by `scripts/statement-equivalence.sh`.
 
 ## 3. Logical relationships proved in Lean
 
@@ -85,7 +85,7 @@ So the Challenge has **the same mathematical strength** as the original verified
 
 ## 5. Bridge to Formal Conjectures
 
-- The bridge transcribes the upstream structure and the four statements. Their Lean code is identical to upstream (Reviewer 1 diffed it against upstream with `gh api` while reviewing development commit `4994350`; the bridge's Lean code has not changed since).
+- The bridge transcribes the upstream structure and the four statements. The code of `BoundedDiscCover` and `erdos_509` is identical to upstream. The three variants are renamed (`erdos_509_Cartan_bound`, `erdos_509_Pommerenke_bound`, `erdos_509_Pommerenke_connected`; upstream `erdos_509.variants.…`), and upstream's `rexp 1` is written `Real.exp 1`. Reviewer 1 diffed the bridge against upstream with `gh api` while reviewing development commit `4994350`. Since then only the bridge's leading comment has changed.
 - Differences: the namespace is `Erdos509.Official`, the `@[category]`/`@[AMS]` attributes are removed, the docstrings are paraphrased, and upstream's API lemmas are omitted.
 - Formal Conjectures pins a different Lean and Mathlib, so the bridge has **not** been built inside the upstream repository. It is a proof of a transcription, and Comparator does not check it.
 

@@ -45,7 +45,7 @@ Independent rebuilds confirm that the stated theorem is proved in Lean's logic. 
 
 ## 5. Limitations
 
-* All verification so far was carried out by AI systems (OpenAI Codex for the formalisation and its internal reviews; Anthropic Claude for the independent rebuild and the bridge). No human specialist has reviewed the Lean development or the statement.
+* At the time of this report, all verification had been carried out by AI systems (OpenAI Codex for the formalisation and its internal reviews; Anthropic Claude for the independent rebuild and the bridge). No human specialist has reviewed the Lean development or the statement.
 * Lean 4.37.0-rc1 is a release candidate. The external checkers reduce, but do not eliminate, reliance on the elaborator and kernel of that version.
 * The bridge is checked against a transcription of the upstream definition, not inside the upstream repository (which pins Lean v4.33.1).
 * The proof route (smooth energy comparison on expanding squares, finite product certificates) differs in several places from an earlier informal manuscript (R1, not included here); see `docs/PROOF_GUIDE.md` and `docs/ASSUMPTIONS.md`.

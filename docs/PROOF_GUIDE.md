@@ -11,7 +11,7 @@ For every monic complex polynomial \(p\) of degree \(n\ge1\), and every real \(\
 \[
 \{z\in\mathbb C: |p(z)|\le\varepsilon^n\}
 \]
-with total radius strictly less than \(2\varepsilon\). The constant is best possible uniformly over degrees.
+with total radius strictly less than \(2\varepsilon\). The constant is best possible uniformly over degrees, for finite covers.
 
 ## 1. A quantity that survives splitting
 

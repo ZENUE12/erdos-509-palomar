@@ -4,9 +4,9 @@ This report covers the snapshot's Lean sources and configuration, which are byte
 - S1 was exported from development commit `6d256f46a7780252ced27fe54749a0251cb74517` of the author's private development repository, which is not part of this repository's public history;
 - its git tree is `e907f64200039a489d59167249c2c26ecf86ee5a`.
 
-Every later snapshot, including the published commits, changed only documentation and metadata. Its Lean sources and configuration are byte-identical to S1's.
+Every later snapshot, including `5c3881bf` and this commit, leaves every `.lean` file, `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` and `comparator.json` byte-identical to S1's. The other changes were documentation, metadata, logs, a comment in the CI workflow, and the added `scripts/statement-equivalence.sh`.
 
-**All checks in this report are mechanical verification, not editorial review.** The AI reviews are described separately in `INDEPENDENT_REVIEW_REPORT.md`; they examined an earlier development commit.
+**All checks in this report are mechanical verification, not editorial review.** The AI reviews are described separately in `INDEPENDENT_REVIEW_REPORT.md`, with the revision each one examined.
 
 The verification ran on 2026-12-18 on S1. The sanitised logs are in [`verification/palomar_20261218/`](verification/palomar_20261218/).
 
@@ -43,7 +43,9 @@ The verification ran on 2026-12-18 on S1. The sanitised logs are in [`verificati
 **Notes on run C.**
 - **Precondition.** Run C started with the dependency packages present and no project build (`C-precondition.log`), which is the state Palomar's CI is in after `lake exe cache get`.
 - **The sandbox was real.** `C-bwrap-samples.log` holds 306 process samples showing `/usr/bin/bwrap --ro-bind / / --tmpfs /home … --clearenv …` during the Solution build. The script was the unmodified template script, and `--inadvisably-no-sandbox` was not used.
-- **Metadata schema.** `formalization.yaml` was also validated against the `formalization.yaml` v0.4 JSON schema, with 0 errors, and its arXiv and MSC codes were checked against PalomarSubmission's taxonomy snapshots. Independent Reviewer 3 did this; see `INDEPENDENT_REVIEW_REPORT.md`.
+- **Metadata schema.**
+  - At development commit `4994350`, Reviewer 3 validated that revision's `formalization.yaml` against the v0.4 JSON schema (0 errors) and checked its arXiv and MSC codes against PalomarSubmission's taxonomy snapshots.
+  - The file has changed since. The current file is validated mechanically before publication: the v0.4 schema through `jsonschema`, and the template validator (B8 above). That record is kept outside the snapshot.
 
 ## Earlier runs (development history)
 
@@ -59,9 +61,13 @@ The verification ran on 2026-12-18 on S1. The sanitised logs are in [`verificati
 | `5c3881bffb3409efac485bda5703b140e66a5538` (tree `c6aa2e842004aec4aa026b5fb5ab75c6348c2b83`) | locally, on the exported tree before publication (full run as above, including `lake comparator`) | all steps exit 0; "Your solution is okay!" (Lean kernel, con-ron, NanoDa) |
 | same | GitHub CI (this repository's workflow) | all four jobs succeeded |
 | same | Palomar mechanical verification, PalomarSubmission Actions run 50172676473 | succeeded |
-| this commit | locally, on its exported tree | recorded outside the snapshot, which cannot contain its own final verification record. GitHub CI and Palomar rerun these checks on the pushed commit. |
+| this commit | locally, on its exported tree, before publication (the full run, including `lake comparator`) | recorded outside the snapshot, which cannot contain its own verification record. GitHub CI and Palomar rerun their checks on the pushed commit. |
 
-Local runs, this repository's GitHub CI and Palomar's own verification are separate executions of the same mechanical checks. None of them is an editorial review or Palomar acceptance.
+Local runs, this repository's GitHub CI and Palomar's own verification are separate executions of overlapping mechanical checks:
+- Comparator, the build and the metadata validation run in all of them;
+- the port-fidelity and statement comparisons against the private original run only locally.
+
+None of them is an editorial review or Palomar acceptance.
 
 ## What these checks do not establish
 

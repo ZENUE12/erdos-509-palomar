@@ -66,7 +66,8 @@ has not been checked inside the upstream repository.
 | `scripts/` | Palomar's template checks (`check-lean-sources.py`, `verify-comparator.sh`, `validate-formalization.rb`) and this project's checks (`check_port_fidelity.py`, `axiom-audit.sh`, `compare-statements.sh`, `port_modules.py`) |
 | `docs/` | Proof guide, polynomial reduction, hypothesis ledger, technical note (`.tex`), original verification report |
 | `verification/` | Sanitised logs of local checks on snapshot S1, whose Lean sources and configuration are identical to this snapshot's, and the records of the original release candidate |
-| `PALOMAR_VERIFICATION_REPORT.md`, `PROOF_PRESERVATION_REPORT.md`, `STATEMENT_FIDELITY_REPORT.md`, `INDEPENDENT_REVIEW_REPORT.md` | Reports on this snapshot |
+| `PALOMAR_VERIFICATION_REPORT.md`, `PROOF_PRESERVATION_REPORT.md`, `STATEMENT_FIDELITY_REPORT.md` | Reports on this snapshot's Lean content and its verification |
+| `INDEPENDENT_REVIEW_REPORT.md` | AI reviews, each with the revision it examined (mainly development commit `4994350`), and the changes made after them |
 | `AI_DISCLOSURE.md`, `CITATION.cff`, `LICENSE`, `NOTICE` | Disclosure, citation, Apache-2.0 licence, attribution |
 
 ## Verification
@@ -81,7 +82,7 @@ Toolchain `leanprover/lean4:v4.37.0-rc1` with Mathlib `31ce06eaadf4a200c0e1407c5
 
 Full details are in [PALOMAR_VERIFICATION_REPORT.md](PALOMAR_VERIFICATION_REPORT.md) and [REPRODUCE.md](REPRODUCE.md).
 
-These are mechanical checks, not editorial review. The AI reviews are described in [INDEPENDENT_REVIEW_REPORT.md](INDEPENDENT_REVIEW_REPORT.md): four reviewer passes examined an earlier development commit, not the published commits.
+These are mechanical checks, not editorial review. The AI reviews are described in [INDEPENDENT_REVIEW_REPORT.md](INDEPENDENT_REVIEW_REPORT.md): each review is listed with the revision it examined, and none examined this exact commit.
 
 **Versions.** Release v1.1.1 corrects metadata and documentation only. The Lean development, the toolchain and dependency pins, and the Lake package version (`1.1.0` in `lakefile.toml`) are unchanged from v1.1.0.
 

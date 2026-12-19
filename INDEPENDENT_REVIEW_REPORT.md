@@ -1,4 +1,6 @@
-# Independent review report
+# AI review report
+
+This report is a summary written by the implementing agent (Claude Code). The verbatim reviewer reports are kept privately by the author.
 
 **These are AI reviews of a development commit, not of the submitted commits.** No human specialist has reviewed this work.
 
@@ -11,19 +13,22 @@
 - **Reviewers.**
   - Four separate Anthropic Claude subagents (Claude Opus 5.5), launched by the implementing Claude Code session. They are of the same model family as the implementing agent.
   - Each had a self-contained, read-only brief that named commit `4994350`. None had performed the conversion.
-  - Each had to give explicit PASS/FAIL findings with evidence, and was told not to approve by default.
+  - Each had to give explicit PASS/FAIL findings with evidence, and was told not to rubber-stamp.
 - **Working tree during the reviews.**
   - All four started on a clean checkout of `4994350`.
   - While they were running, the implementing agent:
     - appended two lines to `.gitignore` (16:02:48 UTC);
-    - once Reviewer 1 had reported, applied fixes for its findings to nine tracked files (16:04:14 UTC).
-  - Reviewers 2, 3 and 4 noticed these uncommitted changes in the last minute of their runs (finding R2-1).
+    - once Reviewer 1 had reported, applied fixes for its findings to eight tracked files (16:04:14 UTC), nine modified files in total with `.gitignore`.
+  - Reviewers 2, 3 and 4 noticed these uncommitted changes in the final two minutes of their runs (finding R2-1).
+  - Reviewer 2 ran its line-fidelity comparison both on an archive of `4994350` and on the working tree at that point.
   - Their verdicts refer to `4994350`.
 - **Fixes.**
   - Every finding was addressed afterwards by **the implementing agent, not by the reviewers**, in later commits of the private development repository.
   - **No reviewer re-examined the fixes or any later revision**, including the submitted commits.
   - The "Remediation" and "Resolution" entries below record what the implementing agent changed. They are not reviewer approvals.
-- **Later checks.** Section 6 lists them. They were mechanical, not editorial reviews.
+- **Later checks.**
+  - Section 6 lists one limited AI documentation check of an earlier archive, and the mechanical verification.
+  - Section 7 records a pre-submission AI review of commit `7e6cf0ea859828a7db5bce018fdfe89adcc9c018`.
 
 ## Verdicts
 
@@ -85,7 +90,10 @@ All passed.
 | ID | Finding | Resolution |
 |---|---|---|
 | R2-1 | The working tree changed during the review | the changes were the implementing agent's fixes for Reviewer 1's findings and a `.gitignore` edit. They were committed, and all later checks were rerun mechanically on exported snapshots. |
-| R2-2 | The Comparator log does not record its commit | the final runs record the snapshot tree hash; Comparator was rerun on the exact final snapshot |
+| R2-2 | The Comparator log does not record its commit | later runs record the snapshot tree hash. Comparator was rerun locally on snapshots S1–S4, S4 being the tree of `5c3881bf` (`c6aa2e84…`) |
+| R2-3 | note: the `_proof_N` auxiliary-name difference is harmless and already existed in the original campaign | none needed |
+| R2-4 | note: the bridge imports `Erdos509Proof.Closed509` instead of the standalone file; statements match in `pp.all` | already documented |
+| R2-5 | note: all 8 extra imports and both repairs are structural or equivalent (closure analysis and `pp.all` identity) | none needed |
 
 ## 3. Palomar compliance (Reviewer 3)
 
@@ -117,7 +125,7 @@ The reviewer fetched PalomarPolicy `CONTRIBUTING.md`, `docs/specification.md` an
 
 Checks passed:
 - **Pins.** All 9 packages match the manifest. `lean-toolchain` and `lake-manifest.json` are identical to the original.
-- **Privacy.** There are no paths, e-mail addresses, tokens or private URLs in the exported files.
+- **Privacy.** At `4994350`, Reviewer 4 found no home paths, e-mail addresses, tokens or private URLs in the files to be exported. A 2026-12-19 check later found Windows `PATH` entries in a published verification log; they are redacted from this revision onwards (section 7).
 - **Licence and attribution.**
 - **Scripts.** `compare-statements.sh` and `axiom-audit.sh` are sound.
 
@@ -141,14 +149,53 @@ Reviewer 1 wrote this probe while reviewing `4994350`. It is kept as `scripts/st
 
 None of the items below is a re-review by Reviewers 1–4.
 
-1. **Wording corrections.** A review of an earlier publication archive, arranged by the author, reported two wording inconsistencies:
-   - statements that the module bodies were ported byte for byte did not mention the two `MatchPrimitiveTail` repairs;
-   - the account of Aider's role was incomplete.
-
-   The implementing agent corrected both before commit `5c3881bffb3409efac485bda5703b140e66a5538`. They were not re-reviewed.
+1. **Limited AI documentation check of an earlier archive.**
+   - Reviewer: OpenAI ChatGPT (GPT-6.2 Sol), arranged by the author.
+   - What it examined: the first submission archive (git tree `f1b92dbe666caf38c51c300876d2b1e25ac975f2`, exported from development commit `aaff911`).
+   - Scope: limited to documentation accuracy and provenance consistency. It was not a proof review, and not a review of a submitted commit.
+   - Outcome: it reported two wording issues. Statements that the module bodies were ported byte for byte did not mention the two `MatchPrimitiveTail` repairs, and the account of Aider's role was incomplete.
+   - The implementing agent investigated and corrected both before commit `5c3881bffb3409efac485bda5703b140e66a5538`. The corrections were not re-reviewed.
 2. **Mechanical verification of exported snapshots** (local; see `PALOMAR_VERIFICATION_REPORT.md`): builds, axiom audits, port-fidelity and statement checks, the equivalence probe, and `lake comparator` with the Lean kernel, con-ron and NanoDa.
 3. **GitHub CI** on `5c3881bffb3409efac485bda5703b140e66a5538`: all four jobs succeeded. These were the Comparator job, the build, metadata and licence detection, and the README submission link.
 4. **Palomar**, for `5c3881bffb3409efac485bda5703b140e66a5538`:
    - mechanical verification (PalomarSubmission Actions run 50172676473) succeeded;
    - Challenge rendering passed, as reported on the submission's status page;
-   - Palomar's automated editorial review asked that the metadata attribute these four passes to `4994350` and describe the scope of any follow-up review. That correction is made in the commits that follow `5c3881bf`.
+   - Palomar's automated editorial review asked that the metadata attribute these four passes to `4994350` and describe the scope of any follow-up review. The corrections were made after `5c3881bf`; see section 7.
+
+## 7. Pre-submission review of commit `7e6cf0ea859828a7db5bce018fdfe89adcc9c018` (2026-12-19)
+
+- **Revision reviewed.** Commit `7e6cf0ea859828a7db5bce018fdfe89adcc9c018` (git tree `6ade4adfb5fde416392e85335d1cee8269dab9fa`). It is the child of `5c3881bf` and carries the first version of the attribution correction. It changes no Lean or proof-configuration file.
+- **Reviewers and briefs.**
+  - Four Anthropic Claude reviewer subagents (Claude Opus 5.5), launched by the implementing Claude Code session.
+  - They are of the same model family as the implementing agent, and are not human.
+  - Each had a separate read-only brief containing Palomar's verbatim editorial feedback on `5c3881bf`. Reviewers A and D also had the provenance evidence for the 2026-12-17 reviews.
+- **Scopes and verdicts.**
+
+| Reviewer | Scope | Verdict |
+|---|---|---|
+| A | historical review attribution and provenance | FAIL (one blocking finding) |
+| B | metadata schema (real v0.4 validation: 0 errors), AI disclosure, licensing, consistency | FAIL (the same blocking finding) |
+| C | formal theorems against the informal claims; Lean and configuration files byte-identical to `5c3881bf` | PASS WITH MINOR FINDINGS |
+| D | adversarial check against Palomar's editorial rubric and prompts | FAIL (the same blocking finding) |
+
+- **Blocking finding, shared by A, B and D.** The limited ChatGPT documentation check of an earlier archive was mentioned without its reviewer, revision or scope, and the notes then said that every later revision received mechanical verification only.
+- **Fixes made after this review.** All were made by the implementing agent, in the commit that follows `7e6cf0ea`. **They were not re-examined by Reviewers A–D.**
+  - The limited ChatGPT check is now identified: reviewer, archive tree and scope, from the author's account. The contradictory sentence is removed, and the review entries are shortened.
+  - This pre-submission review is recorded, in this section and in `formalization.yaml`.
+  - `PALOMAR_VERIFICATION_REPORT.md`:
+    - Reviewer 3's 2026-12-17 schema check is no longer credited to the current metadata file;
+    - the local verification of this commit is described as run before publication;
+    - local, GitHub CI and Palomar runs are described as overlapping, not identical, checks;
+    - the scope of the snapshot changes is stated exactly.
+  - `README.md`: the AI review report is no longer listed among reports on this snapshot.
+  - This report:
+    - it is identified as the implementing agent's summary;
+    - the file counts and the timing of the in-progress edits are corrected;
+    - Reviewer 2's working-tree comparison and its notes R2-3 to R2-5 are added;
+    - section 6 is rewritten.
+  - The sharpness theorem is stated "for finite covers" throughout.
+  - The renamed bridge variants are stated.
+  - The independence of the original proof checkers is no longer overstated.
+  - A status note says that the historical conditional endpoints in `docs/REDUCTION.md` are discharged.
+  - Smaller wording clarifications, including that commits named in the reports are private.
+  - Windows `PATH` entries in `verification/palomar_20261218/C-bwrap-samples.log` are redacted to `<WINDOWS_PATH_ENTRIES>`. They remain in the already published `5c3881bf`.

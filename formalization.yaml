@@ -32,7 +32,7 @@ classification:
 
 sources:
   - title: >-
-      Lean proof, first presented in this repository, of the polynomial
+      Original Lean proof, presented in this repository, of the polynomial
       disk-covering theorem answering Erdős Problem 509 with the strict
       bound 2ε and at most deg f disks
     type: original-proof
@@ -136,7 +136,7 @@ status:
     there are k ≤ natDegree f closed balls in ℂ with positive radii, total radius
     < 2ε, covering {z | ‖f.eval z‖ ≤ ε ^ natDegree f}
     (ErdosProblem509.erdos_509, checked by Comparator). Also proved in the
-    development: uniform sharpness of the constant 2 (Erdos509.unit_scale_sharp),
+    development: uniform sharpness of the constant 2 for finite covers (Erdos509.unit_scale_sharp),
     equivalent coordinate and root-list formulations, and the transcribed
     Formal Conjectures statement with its three variants. Not formalized and not
     claimed: the inequality H(K) ≤ 2·cap(K) for general compact K, and the
@@ -202,27 +202,22 @@ review:
   status: "agent-reviewed"
   reviewers:
     - "ChatGPT (OpenAI): audit of the informal proof candidate, before the Lean formalisation"
-    - "Anthropic Claude (Claude Code, with three sub-reviewers): independent review of the informal proof candidate (2026-12-16); Claude Code also rebuilt the original release candidate independently"
-    - "Four Anthropic Claude reviewer subagents (Claude Opus 5.5; separate read-only briefs; none performed the conversion) on development commit 4994350d3588ba426824066c0f02401107db07c7, 2026-12-17 16:00-16:06 UTC: (1) statement fidelity: PASS WITH MINOR FINDINGS; (2) proof preservation: PASS WITH MINOR FINDINGS; (3) Palomar compliance: FAIL, editorial and packaging findings, no mechanical blocker; (4) reproducibility and hygiene: FAIL, packaging and checker-anchoring findings. These passes did not examine any later revision, including the submitted commits."
+    - "Anthropic Claude (Claude Code, with three sub-reviewers), 2026-12-16: independent review of the informal proof candidate"
+    - "Four Anthropic Claude reviewer subagents (Claude Opus 5.5), 2026-12-17: review of private development commit 4994350d3588ba426824066c0f02401107db07c7 only. Verdicts: statement fidelity PASS WITH MINOR FINDINGS; proof preservation PASS WITH MINOR FINDINGS; Palomar compliance FAIL (editorial and packaging); reproducibility and hygiene FAIL (packaging, checker anchoring). The implementing agent fixed the findings afterwards; the fixes were not re-reviewed."
+    - "OpenAI ChatGPT (GPT-6.2 Sol), arranged by the author: limited check of documentation accuracy and provenance consistency in the first submission archive (git tree f1b92dbe666caf38c51c300876d2b1e25ac975f2). It reported two wording issues (the byte-for-byte preservation claim and Aider's role), which the implementing agent corrected without re-review. Not a proof review and not a review of a submitted commit."
+    - "Four Anthropic Claude reviewer subagents (Claude Opus 5.5), 2026-12-19: pre-submission editorial review of commit 7e6cf0ea859828a7db5bce018fdfe89adcc9c018 (provenance; metadata and disclosure; statements versus claims; adversarial check against Palomar's rubric). Three reported FAIL on one shared blocking metadata finding and one reported PASS WITH MINOR FINDINGS. The implementing agent then made the corrections listed in INDEPENDENT_REVIEW_REPORT.md section 7, which these reviewers did not re-examine."
   notes: >-
-    Commit 4994350d3588ba426824066c0f02401107db07c7 is in the author's private
-    development repository and is not part of this repository's public
-    history. INDEPENDENT_REVIEW_REPORT.md records the four passes, every
-    finding and its resolution. Late in their runs, Reviewers 2-4 also saw
-    uncommitted fixes for Reviewer 1's findings. All findings were then fixed
-    by the implementing agent (Claude Code), not by the reviewers, and no
-    reviewer re-examined the fixes. Two later wording corrections (the
-    MatchPrimitiveTail repairs and Aider's limited role), reported by a review
-    of an earlier archive arranged by the author, were also applied without
-    re-review. Every later revision received mechanical verification only,
-    which is not editorial review: local builds, axiom audits, port-fidelity
-    and statement checks and lake comparator runs; GitHub CI; and Palomar's
-    mechanical verification of commit 5c3881bffb3409efac485bda5703b140e66a5538
-    (PalomarSubmission Actions run 50172676473). Palomar's automated editorial
-    review of that commit asked for this attribution to be corrected. The
-    statement was audited by AI systems against erdosproblems.com/509 and the
-    Formal Conjectures statement. No external human specialist review has been
-    completed. Palomar registration is not peer review.
+    Commit 4994350 and the other development commits named in the reports are
+    in the author's private development repository; this repository's public
+    history starts at 5c3881bffb3409efac485bda5703b140e66a5538.
+    INDEPENDENT_REVIEW_REPORT.md gives each review's revision, scope and
+    verdicts and the changes made after it. All other checks of later
+    revisions were mechanical verification, not editorial review: local
+    builds, axiom audits, port-fidelity and statement checks and lake
+    comparator runs; GitHub CI; and Palomar's mechanical verification of
+    5c3881bf (PalomarSubmission Actions run 50172676473). No external human
+    specialist review has been completed. Palomar registration is not peer
+    review.
 
 alignment:
   namespace: "ErdosProblem509"
@@ -238,7 +233,7 @@ alignment:
       lean: "Erdos509.Official.erdos_509"
       module: "Erdos509Proof.FormalConjecturesBridge"
       status: "proved (transcribed statement; not compared by Comparator)"
-      note: "Transcription of the upstream definitions, proved from the main theorem at ε = 1."
+      note: "Transcription of the upstream definitions, proved from the main theorem at ε = 1. Variants: Erdos509.Official.erdos_509_Cartan_bound, erdos_509_Pommerenke_bound, erdos_509_Pommerenke_connected."
     - source: "Uniform sharpness of the constant 2"
       lean: "Erdos509.unit_scale_sharp"
       module: "Erdos509Proof.Sharp"

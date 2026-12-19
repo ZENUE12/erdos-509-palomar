@@ -1,6 +1,6 @@
 # Proof preservation report
 
-This report compares the Palomar snapshot with the original verified release candidate of the Erdős 509 development. The original is commit `fce901b42913707a3e28e608769837403f3a750f`. Its toolchain is Lean `v4.37.0-rc1`, with Mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`.
+This report compares the Palomar snapshot with the original verified release candidate of the Erdős 509 development. The original is commit `fce901b42913707a3e28e608769837403f3a750f`, in the author's private repository (not public). Its toolchain is Lean `v4.37.0-rc1`, with Mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`.
 
 **Conclusion.** The snapshot keeps the proof of the original development. The conversion made three kinds of change:
 
@@ -46,12 +46,12 @@ There are two, both in `Erdos509Proof/MatchPrimitiveTail.lean` and recorded in `
 
 | Lemma | Original term | Repaired term |
 |---|---|---|
-| `derivs` | `(Dx_congr hw).trans (deriv_const _ _)` | `(Dx_congr hw).trans (deriv_const w.1 (w.2 / m + c))` |
+| `derivs` | `(Dx_congr hw).trans (deriv_const _ _)` | `(Dx_congr hw).trans (deriv_const w.1 (w.2 / m + c))`; the binder `_` of the enclosing `fun` is also named `w` |
 | `dx_Q_horizontal` | `(Dx_congr hn).trans (deriv_const _ _)` | `(Dx_congr hn).trans (deriv_const x ((s - L) * (1 / m) ^ 2))` |
 
 **Why.** Under the module system, `fderiv` is `@[no_expose]`. Inferring the two arguments of `deriv_const` by unification would require unfolding it, and Lean reports 118 failed unfolding attempts.
 
-**Why the repair is equivalent.** `Dx F z` is defined as `deriv (fun t => F (t, z.2)) z.1`, so the arguments written in the repair are the only ones that typecheck. They are exactly what unification inferred in the original build. A `pp.all` print of the statements of both lemmas is byte-identical between the original standalone build and the snapshot (Reviewer 2 checked this independently).
+**Why the repair is equivalent.** `Dx F z` is defined as `deriv (fun t => F (t, z.2)) z.1`, so the arguments written in the repair are the only ones that typecheck. They are exactly what unification inferred in the original build. A `pp.all` print of the statements of both lemmas is byte-identical between the original standalone build and the snapshot (Reviewer 2 checked this independently at development commit `4994350`; both lemmas are unchanged since).
 
 ### Substantive mathematical changes
 

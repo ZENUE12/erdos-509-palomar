@@ -1,7 +1,7 @@
 # Verification logs of the Palomar snapshot (2026-12-18)
 
 These logs were produced on snapshot S1:
-- exported from commit `6d256f46a7780252ced27fe54749a0251cb74517`;
+- exported from development commit `6d256f46a7780252ced27fe54749a0251cb74517` (private development repository, not public);
 - git tree `e907f64200039a489d59167249c2c26ecf86ee5a`.
 
 S1's `.lean` files, `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` and `comparator.json` are byte-identical to those of this snapshot. The driver was `final_verify_inplace.sh`, which ran the steps sequentially in one directory.

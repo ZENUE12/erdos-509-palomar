@@ -5,6 +5,8 @@
 > **File layout in this snapshot.** Module `work/X.lean` of the original campaign is `Erdos509Proof/X.lean` here (Lean module `Erdos509Proof.X`). The bodies are unchanged apart from the documented items in `provenance/`.
 
 
+> **Status.** The conditional endpoints below are historical stages. All their premises are discharged in `Erdos509Proof/Closed509.lean` (`trialConstruction`, `fiberSplit`), so `Erdos509.erdos_509 : PolynomialCovering` is unconditional; see `docs/ASSUMPTIONS.md`.
+
 The statement `Erdos509.polynomialCovering_of_productSplit : ProductSplit → PolynomialCovering` was checked in `AuditInduction.lean`. This is a conditional result. The argument replaces the compact-set approximation, attainment and arc-deletion steps of R1 Section 7 for the polynomial target. No claim of priority or independent human verification is made.
 
 ## Obtaining weak unit-scale covers

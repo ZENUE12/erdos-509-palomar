@@ -113,7 +113,7 @@ The reviewer fetched PalomarPolicy `CONTRIBUTING.md`, `docs/specification.md` an
 | F1–F3 | major | Missing reports and logs; stale `SHA256SUMS` | added; regenerated |
 | F4 | major | Literature account too thin for a famous open problem | 7 background sources added (Erdős–Herzog–Piranian 1958, Erdős 1961 and 1976, Pommerenke 1959 and 1960, Hayman–Lingham Problem 4.7, Cooke's unrefereed repository); README literature paragraph |
 | F5 | minor | The Palomar entry PALOMAR-2026-12-13-000005 (Cartan variant) was not mentioned | added to `related_formalizations` |
-| F6 | minor | Aider use not disclosed | disclosed in `AI_DISCLOSURE.md` and `formalization.yaml`: one failed and one successful API connectivity test, then two short sessions whose proposed script was created empty; no mathematical or other substantive contribution is used (wording corrected 2026-12-18 after a later review) |
+| F6 | minor | Aider use not disclosed | disclosed in `AI_DISCLOSURE.md` and `formalization.yaml`: one failed and one successful API connectivity test, then two short sessions whose proposed script was created empty; no mathematical or other substantive contribution is used (wording corrected 2026-12-17 21:48 UTC, commit time, after the limited documentation check in section 6) |
 | F7 | minor | `reviewers: []` | the AI reviewing systems are listed |
 | F8 | minor | The "1.5 h" figure is credible only with a source | attributed to the session records |
 | F9 | minor | The Challenge says Formal Conjectures "follows" | now says this is proved in the bridge and not compared |
@@ -150,9 +150,10 @@ Reviewer 1 wrote this probe while reviewing `4994350`. It is kept as `scripts/st
 None of the items below is a re-review by Reviewers 1–4.
 
 1. **Limited AI documentation check of an earlier archive.**
-   - Reviewer: OpenAI ChatGPT (GPT-6.2 Sol), arranged by the author.
-   - What it examined: an earlier, superseded release archive, `Erdos509_Palomar_Submission.zip` (git tree `f1b92dbe666caf38c51c300876d2b1e25ac975f2`, exported from development commit `aaff911`). It was never published.
-   - When: between the archive's creation (2026-12-17 17:04 UTC) and the corrections (21:48 UTC); the exact time was not recorded.
+   - Reviewer: OpenAI ChatGPT, arranged by the author. The model, GPT-6.2 Sol, is as reported by the author; no independent record of it is available.
+   - Basis of this account: the author's statement of 2026-12-19, which gives the reviewer, the archive and the scope. The two reported issues match the corrections in the development history.
+   - What it examined (as identified by the author): an earlier, superseded release archive, `Erdos509_Palomar_Submission.zip` (git tree `f1b92dbe666caf38c51c300876d2b1e25ac975f2`, exported from development commit `aaff911`). It was never published.
+   - When: not recorded. It is inferred to lie between the archive's creation (2026-12-17 17:04 UTC, the archive file's modification time) and the corrections (commit time 21:48 UTC).
    - Scope: limited to documentation accuracy and provenance consistency. It was not a proof review, and not a review of a submitted commit.
    - Outcome: it reported two wording issues. Statements that the module bodies were ported byte for byte did not mention the two `MatchPrimitiveTail` repairs, and the account of Aider's role was incomplete.
    - The implementing agent investigated and corrected both before commit `5c3881bffb3409efac485bda5703b140e66a5538`. That check did not re-examine the corrections.
@@ -236,4 +237,9 @@ None of the items below is a re-review by Reviewers 1–4.
   - The `PATH` redaction is completed: in `C-bwrap-samples.log` every host `PATH` entry outside the verification checkout is replaced by `<HOST_PATH>`. The placeholder is documented in `verification/palomar_20261218/README.md`.
   - This section, and the matching entries in `formalization.yaml` and `AI_DISCLOSURE.md`.
   - `SHA256SUMS` regenerated.
-- **Local verification.** The full local verification (`PALOMAR_VERIFICATION_REPORT.md`) is run on the export of the commit that follows `14baee8b`, after these fixes. It is mechanical, not a review.
+- **Qualification added at the author's pre-publication check.** In the next commit, the author's pre-publication check asked that every attribution that cannot be established independently be qualified. That commit marks:
+  - the ChatGPT model, archive and scope as reported by the author;
+  - the date and time window of that check as inferred.
+
+  It also gives the correction time in the F6 row of section 3 in UTC. It changes only `formalization.yaml`, this report, `AI_DISCLOSURE.md` and `SHA256SUMS`. No reviewer examined it.
+- **Local verification.** The full local verification (`PALOMAR_VERIFICATION_REPORT.md`) is run on the export of the final commit, after all these changes. It is mechanical, not a review.

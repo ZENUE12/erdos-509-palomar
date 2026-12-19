@@ -1,17 +1,38 @@
 # Independent review report
 
-Four reviewer passes were run on commit `4994350` on 2026-12-17/18. Each was a separate AI subagent (Anthropic Claude) that had not done the corresponding implementation. Each received a self-contained, read-only brief. Each had to give explicit PASS/FAIL findings with evidence, and was told not to approve by default.
+**These are AI reviews of a development commit, not of the submitted commits.** No human specialist has reviewed this work.
 
-**These are AI reviews.** No human specialist has reviewed this work.
+## Scope and provenance
+
+- **Revision reviewed.** All four passes examined development commit `4994350d3588ba426824066c0f02401107db07c7`. It is in the author's private development repository and is **not part of this public repository's history**. The public commits came later: they contain the fixes listed below and later packaging.
+- **When.**
+  - Launched on 2026-12-17 between 16:00:37 and 16:01:24 UTC.
+  - Reports delivered at 16:03:25 (Reviewer 1), 16:05:11 (Reviewer 4), 16:05:21 (Reviewer 2) and 16:05:46 (Reviewer 3) UTC.
+- **Reviewers.**
+  - Four separate Anthropic Claude subagents (Claude Opus 5.5), launched by the implementing Claude Code session. They are of the same model family as the implementing agent.
+  - Each had a self-contained, read-only brief that named commit `4994350`. None had performed the conversion.
+  - Each had to give explicit PASS/FAIL findings with evidence, and was told not to approve by default.
+- **Working tree during the reviews.**
+  - All four started on a clean checkout of `4994350`.
+  - While they were running, the implementing agent:
+    - appended two lines to `.gitignore` (16:02:48 UTC);
+    - once Reviewer 1 had reported, applied fixes for its findings to nine tracked files (16:04:14 UTC).
+  - Reviewers 2, 3 and 4 noticed these uncommitted changes in the last minute of their runs (finding R2-1).
+  - Their verdicts refer to `4994350`.
+- **Fixes.**
+  - Every finding was addressed afterwards by **the implementing agent, not by the reviewers**, in later commits of the private development repository.
+  - **No reviewer re-examined the fixes or any later revision**, including the submitted commits.
+  - The "Remediation" and "Resolution" entries below record what the implementing agent changed. They are not reviewer approvals.
+- **Later checks.** Section 6 lists them. They were mechanical, not editorial reviews.
 
 ## Verdicts
 
-| Reviewer | Scope | Verdict at 4994350 | After the fixes |
+| Reviewer | Scope | Verdict on `4994350` | Remediation (by the implementing agent; not re-reviewed) |
 |---|---|---|---|
-| 1 | Mathematical statement fidelity | PASS WITH MINOR FINDINGS | all findings resolved |
-| 2 | Proof preservation | PASS WITH MINOR FINDINGS | resolved; final reruns in `PALOMAR_VERIFICATION_REPORT.md` |
-| 3 | Palomar compliance | FAIL (editorial and packaging; no mechanical blocker) | all findings resolved |
-| 4 | Reproducibility and publication hygiene | FAIL (packaging items not yet done; checker anchoring) | all findings resolved; R5 remains a disclosed limitation |
+| 1 | Mathematical statement fidelity | PASS WITH MINOR FINDINGS | every finding addressed |
+| 2 | Proof preservation | PASS WITH MINOR FINDINGS | addressed; mechanical reruns in `PALOMAR_VERIFICATION_REPORT.md` |
+| 3 | Palomar compliance | FAIL (editorial and packaging; no mechanical blocker) | every finding addressed |
+| 4 | Reproducibility and publication hygiene | FAIL (packaging items not yet done; checker anchoring) | every finding addressed; R5 remains a disclosed limitation |
 
 ## 1. Statement fidelity (Reviewer 1)
 
@@ -63,7 +84,7 @@ All passed.
 
 | ID | Finding | Resolution |
 |---|---|---|
-| R2-1 | The working tree changed during the review | all changes committed; final reruns done on the exported snapshot |
+| R2-1 | The working tree changed during the review | the changes were the implementing agent's fixes for Reviewer 1's findings and a `.gitignore` edit. They were committed, and all later checks were rerun mechanically on exported snapshots. |
 | R2-2 | The Comparator log does not record its commit | the final runs record the snapshot tree hash; Comparator was rerun on the exact final snapshot |
 
 ## 3. Palomar compliance (Reviewer 3)
@@ -107,11 +128,27 @@ Checks passed:
 | R5 | major | The original release candidate is private, so third parties cannot rerun the preservation checks | **disclosed limitation** (REPRODUCE.md, PROOF_PRESERVATION_REPORT.md); publishing it is the author's decision |
 | R6 | minor | The technical note's version line described the snapshot | now labelled as describing the original; it points to this snapshot's reports |
 | R7 | minor | Broken historical links in the docs | marked historical; repointed where possible |
-| R8 | minor | Version and model naming inconsistent | aligned (1.1.0; Claude Opus 5.5 for the conversion) |
+| R8 | minor | Version and model naming inconsistent | aligned at the time (1.1.0; Claude Opus 5.5 for the conversion) |
 | R9 | minor | `axiom-audit.sh` printed no diagnostics on failure | it now prints them |
 | R10 | note | Stale comment in the port script; root-import check | fixed |
 | R11 | note | A plain push of the working branch would publish `campaign/` and its history | `.gitattributes` `export-ignore`; the recommendation is a fresh single-commit repository |
 
 ## 5. Reviewer 1's Lean probe
 
-The probe is kept as `scripts/statement-equivalence.sh`. Its result on this snapshot is in `verification/palomar_20261218/statement-equivalence.log`.
+Reviewer 1 wrote this probe while reviewing `4994350`. It is kept as `scripts/statement-equivalence.sh` and is rerun mechanically. The logged result is in `verification/palomar_20261218/statement-equivalence.log`, for snapshot S1, whose Lean sources and configuration are identical to this commit's.
+
+## 6. Checks after these reviews (mechanical, or limited in scope)
+
+None of the items below is a re-review by Reviewers 1–4.
+
+1. **Wording corrections.** A review of an earlier publication archive, arranged by the author, reported two wording inconsistencies:
+   - statements that the module bodies were ported byte for byte did not mention the two `MatchPrimitiveTail` repairs;
+   - the account of Aider's role was incomplete.
+
+   The implementing agent corrected both before commit `5c3881bffb3409efac485bda5703b140e66a5538`. They were not re-reviewed.
+2. **Mechanical verification of exported snapshots** (local; see `PALOMAR_VERIFICATION_REPORT.md`): builds, axiom audits, port-fidelity and statement checks, the equivalence probe, and `lake comparator` with the Lean kernel, con-ron and NanoDa.
+3. **GitHub CI** on `5c3881bffb3409efac485bda5703b140e66a5538`: all four jobs succeeded. These were the Comparator job, the build, metadata and licence detection, and the README submission link.
+4. **Palomar**, for `5c3881bffb3409efac485bda5703b140e66a5538`:
+   - mechanical verification (PalomarSubmission Actions run 50172676473) succeeded;
+   - Challenge rendering passed, as reported on the submission's status page;
+   - Palomar's automated editorial review asked that the metadata attribute these four passes to `4994350` and describe the scope of any follow-up review. That correction is made in the commits that follow `5c3881bf`.

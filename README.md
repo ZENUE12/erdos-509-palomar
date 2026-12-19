@@ -65,7 +65,7 @@ has not been checked inside the upstream repository.
 | `provenance/` | Hashes of the original sources; the original-to-port map; every documented import addition and proof repair |
 | `scripts/` | Palomar's template checks (`check-lean-sources.py`, `verify-comparator.sh`, `validate-formalization.rb`) and this project's checks (`check_port_fidelity.py`, `axiom-audit.sh`, `compare-statements.sh`, `port_modules.py`) |
 | `docs/` | Proof guide, polynomial reduction, hypothesis ledger, technical note (`.tex`), original verification report |
-| `verification/` | Sanitised logs of this snapshot's checks, and the records of the original release candidate |
+| `verification/` | Sanitised logs of local checks on snapshot S1, whose Lean sources and configuration are identical to this snapshot's, and the records of the original release candidate |
 | `PALOMAR_VERIFICATION_REPORT.md`, `PROOF_PRESERVATION_REPORT.md`, `STATEMENT_FIDELITY_REPORT.md`, `INDEPENDENT_REVIEW_REPORT.md` | Reports on this snapshot |
 | `AI_DISCLOSURE.md`, `CITATION.cff`, `LICENSE`, `NOTICE` | Disclosure, citation, Apache-2.0 licence, attribution |
 
@@ -80,6 +80,10 @@ Toolchain `leanprover/lean4:v4.37.0-rc1` with Mathlib `31ce06eaadf4a200c0e1407c5
 * **Proof preservation:** `scripts/check_port_fidelity.py` re-derives every module from the original sources. `scripts/compare-statements.sh` shows that the elaborated statements of the 19 root declarations, and the 5 statement definitions, equal those of the original standalone build. See [PROOF_PRESERVATION_REPORT.md](PROOF_PRESERVATION_REPORT.md).
 
 Full details are in [PALOMAR_VERIFICATION_REPORT.md](PALOMAR_VERIFICATION_REPORT.md) and [REPRODUCE.md](REPRODUCE.md).
+
+These are mechanical checks, not editorial review. The AI reviews are described in [INDEPENDENT_REVIEW_REPORT.md](INDEPENDENT_REVIEW_REPORT.md): four reviewer passes examined an earlier development commit, not the published commits.
+
+**Versions.** Release v1.1.1 corrects metadata and documentation only. The Lean development, the toolchain and dependency pins, and the Lake package version (`1.1.0` in `lakefile.toml`) are unchanged from v1.1.0.
 
 ## How the proof works
 

@@ -1,12 +1,16 @@
 # Palomar verification report
 
-This report covers the snapshot's Lean sources and configuration, which are byte-identical to the verified snapshot S1:
-- S1 was exported from commit `6d256f46a7780252ced27fe54749a0251cb74517`;
+This report covers the snapshot's Lean sources and configuration, which are byte-identical to those of the verified snapshot S1:
+- S1 was exported from development commit `6d256f46a7780252ced27fe54749a0251cb74517` of the author's private development repository, which is not part of this repository's public history;
 - its git tree is `e907f64200039a489d59167249c2c26ecf86ee5a`.
+
+Every later snapshot, including the published commits, changed only documentation and metadata. Its Lean sources and configuration are byte-identical to S1's.
+
+**All checks in this report are mechanical verification, not editorial review.** The AI reviews are described separately in `INDEPENDENT_REVIEW_REPORT.md`; they examined an earlier development commit.
 
 The verification ran on 2026-12-18 on S1. The sanitised logs are in [`verification/palomar_20261218/`](verification/palomar_20261218/).
 
-**Scope of these results.** They are local verification results. They are **not** Palomar acceptance. Palomar runs its own mechanical verification and editorial review after submission; registration happens only if that process ends with `neutral` and the author then chooses to register.
+**Scope of these results.** They are local verification results. They are **not** Palomar acceptance. Palomar runs its own mechanical verification and editorial review after submission; registration is offered only if Palomar's review finds no blocking problem, and happens only if the author then chooses to register.
 
 ## Environment
 
@@ -48,9 +52,16 @@ The verification ran on 2026-12-18 on S1. The sanitised logs are in [`verificati
 | Comparator run 1 | commit `ad15a9d` (same Lean declarations; it differs from this snapshot only in the Challenge module docstring, a comment before the bridge's `module` header, the lakefile `version` string, documentation, and files later removed from the snapshot) | exit 0, 14 min 30 s, the same three kernels accepted, "Your solution is okay!" |
 | Full build in the working repository | commit `ad15a9d` | 6775 jobs, exit 0, 383 standard-axiom reports |
 
-## Comparator on the exact final snapshot
+## Verification of the published commits
 
-Comparator was also run on the exact final snapshot, the files of this commit. The result and that snapshot's git tree hash are recorded outside the snapshot, in the release readiness report delivered with the submission archive. They cannot be recorded inside the snapshot without changing it. Palomar reruns this check itself on the submitted commit.
+| Commit | Where verified | Result |
+|---|---|---|
+| `5c3881bffb3409efac485bda5703b140e66a5538` (tree `c6aa2e842004aec4aa026b5fb5ab75c6348c2b83`) | locally, on the exported tree before publication (full run as above, including `lake comparator`) | all steps exit 0; "Your solution is okay!" (Lean kernel, con-ron, NanoDa) |
+| same | GitHub CI (this repository's workflow) | all four jobs succeeded |
+| same | Palomar mechanical verification, PalomarSubmission Actions run 50172676473 | succeeded |
+| this commit | locally, on its exported tree | recorded outside the snapshot, which cannot contain its own final verification record. GitHub CI and Palomar rerun these checks on the pushed commit. |
+
+Local runs, this repository's GitHub CI and Palomar's own verification are separate executions of the same mechanical checks. None of them is an editorial review or Palomar acceptance.
 
 ## What these checks do not establish
 

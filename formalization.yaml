@@ -203,17 +203,20 @@ review:
   reviewers:
     - "ChatGPT (OpenAI): audit of the informal proof candidate, before the Lean formalisation"
     - "Anthropic Claude (Claude Code, with three sub-reviewers), 2026-12-16: independent review of the informal proof candidate"
-    - "Four Anthropic Claude reviewer subagents (Claude Opus 5.5), 2026-12-17: review of private development commit 4994350d3588ba426824066c0f02401107db07c7 only. Verdicts: statement fidelity PASS WITH MINOR FINDINGS; proof preservation PASS WITH MINOR FINDINGS; Palomar compliance FAIL (editorial and packaging); reproducibility and hygiene FAIL (packaging, checker anchoring). The implementing agent fixed the findings afterwards; the fixes were not re-reviewed."
-    - "OpenAI ChatGPT (GPT-6.2 Sol), arranged by the author: limited check of documentation accuracy and provenance consistency in the first submission archive (git tree f1b92dbe666caf38c51c300876d2b1e25ac975f2). It reported two wording issues (the byte-for-byte preservation claim and Aider's role), which the implementing agent corrected without re-review. Not a proof review and not a review of a submitted commit."
+    - "Four Anthropic Claude reviewer subagents (Claude Opus 5.5), 2026-12-17: review of private development commit 4994350d3588ba426824066c0f02401107db07c7 only. Verdicts: statement fidelity PASS WITH MINOR FINDINGS; proof preservation PASS WITH MINOR FINDINGS; Palomar compliance FAIL (editorial and packaging); reproducibility and hygiene FAIL (packaging, checker anchoring). The implementing agent fixed the findings afterwards; these four reviewers did not re-examine the fixes or any later revision."
+    - "OpenAI ChatGPT (GPT-6.2 Sol), arranged by the author: limited check of documentation accuracy and provenance consistency in an earlier, superseded release archive (Erdos509_Palomar_Submission.zip, git tree f1b92dbe666caf38c51c300876d2b1e25ac975f2; never published). It reported two wording issues (the byte-for-byte preservation claim and Aider's role), which the implementing agent then corrected; that check did not re-examine the corrections. Not a proof review and not a review of a submitted commit."
     - "Four Anthropic Claude reviewer subagents (Claude Opus 5.5), 2026-12-19: pre-submission editorial review of commit 7e6cf0ea859828a7db5bce018fdfe89adcc9c018 (provenance; metadata and disclosure; statements versus claims; adversarial check against Palomar's rubric). Three reported FAIL on one shared blocking metadata finding and one reported PASS WITH MINOR FINDINGS. The implementing agent then made the corrections listed in INDEPENDENT_REVIEW_REPORT.md section 7, which these reviewers did not re-examine."
+    - "Two Anthropic Claude reviewer subagents (Claude Opus 5.5), 2026-12-19: read-only confirmatory review of commit 14baee8b7e1d5ccf24e6db8cc4ecf81b6c7b1110 (an adversarial check against Palomar's rubric, and a fact check of review and verification claims against the evidence; no builds). Both reported PASS WITH MINOR FINDINGS. The corrections listed in INDEPENDENT_REVIEW_REPORT.md section 8 were made afterwards and were not re-examined by these reviewers."
   notes: >-
     Commit 4994350 and the other development commits named in the reports are
     in the author's private development repository; this repository's public
     history starts at 5c3881bffb3409efac485bda5703b140e66a5538.
-    INDEPENDENT_REVIEW_REPORT.md gives each review's revision, scope and
-    verdicts and the changes made after it. All other checks of later
-    revisions were mechanical verification, not editorial review: local
-    builds, axiom audits, port-fidelity and statement checks and lake
+    INDEPENDENT_REVIEW_REPORT.md gives, for each review of the Lean
+    repository, the revision examined, the scope, the verdicts and the changes
+    made afterwards. Apart from these reviews and Palomar's automated
+    editorial review of 5c3881bf, which requested this attribution
+    correction, all checks of later revisions were mechanical verification:
+    local builds, axiom audits, port-fidelity and statement checks and lake
     comparator runs; GitHub CI; and Palomar's mechanical verification of
     5c3881bf (PalomarSubmission Actions run 50172676473). No external human
     specialist review has been completed. Palomar registration is not peer

@@ -2,7 +2,7 @@
 
 This report is a summary written by the implementing agent (Claude Code). The verbatim reviewer reports are kept privately by the author.
 
-**These are AI reviews of a development commit, not of the submitted commits.** No human specialist has reviewed this work.
+**Sections 1–5 are AI reviews of development commit `4994350`. Sections 6–8 record later, limited reviews: a documentation check of an earlier archive, and pre-submission reviews of commits `7e6cf0ea` and `14baee8b`. No review examined a commit submitted to Palomar, or the commit that contains this sentence.** No human specialist has reviewed this work.
 
 ## Scope and provenance
 
@@ -24,11 +24,11 @@ This report is a summary written by the implementing agent (Claude Code). The ve
   - Their verdicts refer to `4994350`.
 - **Fixes.**
   - Every finding was addressed afterwards by **the implementing agent, not by the reviewers**, in later commits of the private development repository.
-  - **No reviewer re-examined the fixes or any later revision**, including the submitted commits.
+  - **None of Reviewers 1–4 re-examined the fixes or any later revision**, including the submitted commits. The later, limited reviews are in sections 6–8.
   - The "Remediation" and "Resolution" entries below record what the implementing agent changed. They are not reviewer approvals.
 - **Later checks.**
-  - Section 6 lists one limited AI documentation check of an earlier archive, and the mechanical verification.
-  - Section 7 records a pre-submission AI review of commit `7e6cf0ea859828a7db5bce018fdfe89adcc9c018`.
+  - Section 6 lists one limited AI documentation check of an earlier archive, the mechanical verification, and Palomar's automated editorial review of `5c3881bf`.
+  - Sections 7 and 8 record pre-submission AI reviews of commits `7e6cf0ea859828a7db5bce018fdfe89adcc9c018` and `14baee8b7e1d5ccf24e6db8cc4ecf81b6c7b1110`.
 
 ## Verdicts
 
@@ -125,7 +125,7 @@ The reviewer fetched PalomarPolicy `CONTRIBUTING.md`, `docs/specification.md` an
 
 Checks passed:
 - **Pins.** All 9 packages match the manifest. `lean-toolchain` and `lake-manifest.json` are identical to the original.
-- **Privacy.** At `4994350`, Reviewer 4 found no home paths, e-mail addresses, tokens or private URLs in the files to be exported. A 2026-12-19 check later found Windows `PATH` entries in a published verification log; they are redacted from this revision onwards (section 7).
+- **Privacy.** At `4994350`, Reviewer 4 found no home paths, e-mail addresses, tokens or private URLs in the files to be exported. Reviewer B of the pre-submission review (section 7) later found host-specific `PATH` entries in a published verification log; they are redacted from commit `14baee8b` onwards (sections 7 and 8).
 - **Licence and attribution.**
 - **Scripts.** `compare-statements.sh` and `axiom-audit.sh` are sound.
 
@@ -151,10 +151,11 @@ None of the items below is a re-review by Reviewers 1–4.
 
 1. **Limited AI documentation check of an earlier archive.**
    - Reviewer: OpenAI ChatGPT (GPT-6.2 Sol), arranged by the author.
-   - What it examined: the first submission archive (git tree `f1b92dbe666caf38c51c300876d2b1e25ac975f2`, exported from development commit `aaff911`).
+   - What it examined: an earlier, superseded release archive, `Erdos509_Palomar_Submission.zip` (git tree `f1b92dbe666caf38c51c300876d2b1e25ac975f2`, exported from development commit `aaff911`). It was never published.
+   - When: between the archive's creation (2026-12-17 17:04 UTC) and the corrections (21:48 UTC); the exact time was not recorded.
    - Scope: limited to documentation accuracy and provenance consistency. It was not a proof review, and not a review of a submitted commit.
    - Outcome: it reported two wording issues. Statements that the module bodies were ported byte for byte did not mention the two `MatchPrimitiveTail` repairs, and the account of Aider's role was incomplete.
-   - The implementing agent investigated and corrected both before commit `5c3881bffb3409efac485bda5703b140e66a5538`. The corrections were not re-reviewed.
+   - The implementing agent investigated and corrected both before commit `5c3881bffb3409efac485bda5703b140e66a5538`. That check did not re-examine the corrections.
 2. **Mechanical verification of exported snapshots** (local; see `PALOMAR_VERIFICATION_REPORT.md`): builds, axiom audits, port-fidelity and statement checks, the equivalence probe, and `lake comparator` with the Lean kernel, con-ron and NanoDa.
 3. **GitHub CI** on `5c3881bffb3409efac485bda5703b140e66a5538`: all four jobs succeeded. These were the Comparator job, the build, metadata and licence detection, and the README submission link.
 4. **Palomar**, for `5c3881bffb3409efac485bda5703b140e66a5538`:
@@ -193,9 +194,46 @@ None of the items below is a re-review by Reviewers 1–4.
     - the file counts and the timing of the in-progress edits are corrected;
     - Reviewer 2's working-tree comparison and its notes R2-3 to R2-5 are added;
     - section 6 is rewritten.
-  - The sharpness theorem is stated "for finite covers" throughout.
+  - The sharpness theorem is stated "for finite covers" wherever the formal theorem is stated.
   - The renamed bridge variants are stated.
   - The independence of the original proof checkers is no longer overstated.
   - A status note says that the historical conditional endpoints in `docs/REDUCTION.md` are discharged.
-  - Smaller wording clarifications, including that commits named in the reports are private.
+  - New rows in `AI_DISCLOSURE.md` for the documentation check and this review.
+  - This report's new title, the rewritten R2-2 resolution (snapshots S1–S4), and the revision qualifier on the privacy check.
+  - `PROOF_PRESERVATION_REPORT.md`: the binder note, the revision qualifier on Reviewer 2's check, and the statement that the original commit is private.
+  - `STATEMENT_FIDELITY_REPORT.md`: the four results of Reviewer 1's probe are named.
+  - `THEOREM_STATEMENT.md`: the `sorry` placeholder in `Challenge.lean` is acknowledged.
+  - `formalization.yaml`: the source title no longer reads as a priority claim, and the variant names are listed.
+  - `docs/ORIGINAL_VERIFICATION_REPORT.md`: "at the time of this report".
+  - `verification/palomar_20261218/README.md`: commit `6d256f46` is marked private.
+  - `SHA256SUMS` regenerated.
   - Windows `PATH` entries in `verification/palomar_20261218/C-bwrap-samples.log` are redacted to `<WINDOWS_PATH_ENTRIES>`. They remain in the already published `5c3881bf`.
+  - The commit message of `7e6cf0ea` repeats the sentence about later checks that this review corrected. The message is superseded by this section.
+
+## 8. Confirmatory review of commit `14baee8b7e1d5ccf24e6db8cc4ecf81b6c7b1110` (2026-12-19)
+
+- **Revision reviewed.** Commit `14baee8b7e1d5ccf24e6db8cc4ecf81b6c7b1110` (git tree `c3293ca7277e1c1407ceab5bf2f7ac62f28194b8`), the child of `7e6cf0ea`, which contains the fixes listed in section 7.
+- **Reviewers.**
+  - Two further Anthropic Claude reviewer subagents (Claude Opus 5.5), launched by the implementing session. They had read-only briefs and ran no builds.
+  - The briefs included Palomar's feedback, the reports of Reviewers A–D and the provenance evidence.
+- **Scopes and verdicts.**
+
+| Reviewer | Scope | Verdict |
+|---|---|---|
+| E | adversarial check against Palomar's editorial rubric and prompts; whether Palomar's request and the findings of A–D are resolved | PASS WITH MINOR FINDINGS |
+| F | fact check of every review, verification and change claim against the evidence; byte identity of Lean, configuration, scripts and CI with `5c3881bf`; checksums; schema; privacy | PASS WITH MINOR FINDINGS |
+
+- **Findings.** Neither reviewer found a blocking problem. Both found that:
+  - some "not re-reviewed" statements were absolute although later reviews are listed;
+  - the metadata notes no longer mentioned Palomar's own editorial review of `5c3881bf`.
+
+  They also noted that the local verification of the final commit had still to be run.
+- **Fixes made after this review.** All were made by the implementing agent, in the commit that follows `14baee8b`. **They were not re-examined by Reviewers E and F.**
+  - Each "not re-reviewed" statement now names the reviewers it refers to.
+  - The metadata notes mention Palomar's editorial review of `5c3881bf`.
+  - The archive of the documentation check is described as an earlier, superseded and never published archive. Its time window is given in UTC, as inferred from file and commit times.
+  - `AI_DISCLOSURE.md` says where the ChatGPT model name of that check comes from.
+  - The `PATH` redaction is completed: in `C-bwrap-samples.log` every host `PATH` entry outside the verification checkout is replaced by `<HOST_PATH>`. The placeholder is documented in `verification/palomar_20261218/README.md`.
+  - This section, and the matching entries in `formalization.yaml` and `AI_DISCLOSURE.md`.
+  - `SHA256SUMS` regenerated.
+- **Local verification.** The full local verification (`PALOMAR_VERIFICATION_REPORT.md`) is run on the export of the commit that follows `14baee8b`, after these fixes. It is mechanical, not a review.

@@ -13,7 +13,8 @@ Machine-specific paths are replaced by placeholders:
 - `<ELAN_HOME>`: the elan installation;
 - `<HOME>`: the user's home directory;
 - `<TMP>`: temporary directories;
-- `<ORIGINAL>` and `<ORIGINAL_BUILD>`: the original release candidate and its build.
+- `<ORIGINAL>` and `<ORIGINAL_BUILD>`: the original release candidate and its build;
+- `<HOST_PATH>`: the host's `PATH` entries outside the verification checkout. This placeholder was added on 2026-12-19 in `C-bwrap-samples.log`; the log is otherwise unchanged.
 
 | Log | Content |
 |---|---|
